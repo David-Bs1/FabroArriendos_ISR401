@@ -43,8 +43,6 @@
 {\large\bfseries\color{petroleo}}
 {\thesubsection.}{0.5em}{}
 
-% Encabezados de requisitos corregidos
-
 \titleformat{\paragraph}[block]
 {\normalsize\bfseries\color{petroleo}}
 {}{0pt}{}
@@ -65,6 +63,9 @@
 
 \renewcommand{\arraystretch}{1.35}
 \setlength{\parskip}{5pt}
+\setlength{\LTcapwidth}{\textwidth}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{6pt}
 
 \begin{document}
 
@@ -244,6 +245,10 @@ de la primera entrega.
 \begin{longtable}{
 |p{1.3cm}|p{3.4cm}|p{6.3cm}|p{3.2cm}|}
 
+\caption{Registro de actualizaciones realizadas
+a la primera entrega.}
+\label{tab:actualizaciones-e1}\\
+
 \hline
 \rowcolor{petroleo}
 \textcolor{white}{\textbf{ID}} &
@@ -304,10 +309,6 @@ Evidencias &
 Organización del manifiesto de evidencias
 e incorporación de huellas SHA-256. &
 22/12/2026 \\ \hline
-
-\caption{Registro de actualizaciones realizadas
-a la primera entrega.}
-\label{tab:actualizaciones-e1}
 
 \end{longtable}
 
@@ -506,6 +507,9 @@ Grabación y transcripción de la entrevista
 
 \begin{longtable}{|p{1.5cm}|p{8cm}|p{4.5cm}|}
 
+\caption{Registro de actividades realizadas.}
+\label{tab:actividades-elicitacion}\\
+
 \hline
 \rowcolor{petroleo}
 \textcolor{white}{\textbf{ID}} &
@@ -541,9 +545,6 @@ inicial de requisitos a partir de la
 transcripción. &
 22/12/2026 \\ \hline
 
-\caption{Registro de actividades realizadas.}
-\label{tab:actividades-elicitacion}
-
 \end{longtable}
 
 La entrevista PI-01 constituye un antecedente
@@ -561,6 +562,10 @@ relacionados con los procesos administrativos
 y las necesidades de la propietaria.
 
 \begin{longtable}{|p{1.4cm}|p{9.3cm}|p{3.2cm}|}
+
+\caption{Hallazgos identificados en la
+entrevista PI-01.}
+\label{tab:hallazgos}\\
 
 \hline
 \rowcolor{petroleo}
@@ -646,10 +651,6 @@ Necesidad potencial de registrar incidentes
 relacionados con la convivencia. &
 17:53--18:23 \\ \hline
 
-\caption{Hallazgos identificados en la
-entrevista PI-01.}
-\label{tab:hallazgos}
-
 \end{longtable}
 
 \noindent
@@ -663,6 +664,9 @@ mediante códigos únicos con el propósito de
 facilitar su organización y verificación.
 
 \begin{longtable}{|p{1.5cm}|p{5cm}|p{5.5cm}|p{2cm}|}
+
+\caption{Inventario inicial de evidencias.}
+\label{tab:evidencias-elicitacion}\\
 
 \hline
 \rowcolor{petroleo}
@@ -709,9 +713,6 @@ Transcripción de la entrevista &
 Facilitar el análisis y la identificación
 de fragmentos relevantes. &
 Restringido \\ \hline
-
-\caption{Inventario inicial de evidencias.}
-\label{tab:evidencias-elicitacion}
 
 \end{longtable}
 
@@ -982,6 +983,10 @@ las evidencias que respaldan su formulación.
 \begin{longtable}{
 |p{1.5cm}|p{5cm}|p{2cm}|p{2.2cm}|p{3cm}|}
 
+\caption{Matriz inicial de trazabilidad
+entre requisitos y evidencias.}
+\label{tab:trazabilidad-requisitos}\\
+
 \hline
 \rowcolor{petroleo}
 \textcolor{white}{\textbf{RF}} &
@@ -1023,10 +1028,6 @@ Consultar historial de pagos &
 PI-01 &
 H-12, H-13 &
 16:20--16:26 y 17:01--17:23 \\ \hline
-
-\caption{Matriz inicial de trazabilidad
-entre requisitos y evidencias.}
-\label{tab:trazabilidad-requisitos}
 
 \end{longtable}
 
