@@ -337,17 +337,530 @@ realizados por el equipo.
 % FUNDAMENTACIÓN CONCEPTUAL
 % ==========================================
 
+
+% ==================================================
+% FUNDAMENTACIÓN CONCEPTUAL
+% ==================================================
+
 \section{Fundamentación conceptual}
+
+La ingeniería de requerimientos constituye una disciplina
+fundamental dentro del desarrollo de sistemas de software,
+debido a que permite comprender las necesidades de las
+partes interesadas y establecer las características que
+deberá satisfacer una solución tecnológica. Sus actividades
+comprenden la elicitación, el análisis, la especificación,
+la validación y la gestión de los requisitos durante el
+ciclo de vida del sistema.
+
+La norma ISO/IEC/IEEE 29148:2018 proporciona un marco de
+referencia para los procesos de ingeniería de requerimientos,
+estableciendo orientaciones relacionadas con la calidad de
+los requisitos y los elementos de información necesarios
+para su especificación \cite{ieee29148}.
+
+En el proyecto FabroArriendos, estos fundamentos permiten
+organizar las necesidades relacionadas con la administración
+de habitaciones, arrendatarios, contratos, pagos, servicios
+básicos y solicitudes de mantenimiento, procurando que las
+funcionalidades propuestas respondan a las necesidades
+reales de las partes interesadas.
+
+% --------------------------------------------------
 
 \subsection{Elicitación de requisitos}
 
-\subsection{Especificación de requisitos según IEEE 29148}
+La elicitación de requisitos es el proceso mediante el cual
+se obtiene información de las partes interesadas para
+comprender el contexto de una organización, sus procesos,
+problemas, expectativas y necesidades. Esta actividad
+constituye una de las bases para determinar el alcance y
+las características de un sistema de software.
+
+La recopilación de información no consiste únicamente en
+preguntar qué funcionalidades desean los usuarios, sino
+también en comprender las actividades que realizan,
+identificar dificultades y reconocer las restricciones
+presentes en su entorno de trabajo. La información
+obtenida debe analizarse antes de transformarse en
+requisitos del sistema \cite{ieee29148}.
+
+\subsubsection{Entrevista semiestructurada}
+
+La entrevista semiestructurada es una técnica cualitativa
+que combina preguntas previamente planificadas con la
+posibilidad de formular preguntas adicionales durante
+la conversación.
+
+Su flexibilidad permite profundizar en situaciones que
+no fueron consideradas inicialmente, obtener aclaraciones
+y conocer las experiencias de los participantes desde
+su perspectiva.
+
+En FabroArriendos, la entrevista PI-01 constituye una
+fuente primaria de información. Mediante esta técnica
+se recopilaron datos relacionados con la administración
+actual de los arriendos y las dificultades que experimenta
+la propietaria durante sus actividades.
+
+La información obtenida permite identificar necesidades
+asociadas con el registro de pagos, la disponibilidad
+de habitaciones, el control de contratos, la comunicación
+con los arrendatarios y el seguimiento de reparaciones.
+
+\subsubsection{Cuestionario complementario}
+
+El cuestionario es una técnica de recopilación de
+información que utiliza un conjunto organizado de
+preguntas para conocer opiniones, experiencias y
+preferencias de los participantes.
+
+Las preguntas cerradas facilitan la organización y
+comparación de las respuestas, mientras que las preguntas
+abiertas permiten identificar necesidades adicionales
+que podrían no haber sido consideradas durante el diseño
+del instrumento.
+
+Para FabroArriendos se ha elaborado el cuestionario
+complementario CC-01, dirigido a personas adultas que
+actualmente arriendan, han arrendado anteriormente
+o buscan arrendar habitaciones.
+
+Este instrumento busca complementar la perspectiva de
+la propietaria con las necesidades de los arrendatarios.
+Sus resultados permitirán contrastar los hallazgos de
+la entrevista y aportar información para el análisis
+y la priorización de los requisitos candidatos.
+
+Al encontrarse en proceso de recolección, sus resultados
+no se consideran definitivos en esta etapa del documento.
+
+\subsubsection{Importancia de las evidencias}
+
+Las evidencias de elicitación permiten conservar el
+respaldo de la información utilizada durante la
+formulación de requisitos.
+
+Entre estas evidencias pueden incluirse grabaciones,
+transcripciones, documentos, consentimientos informados,
+cuestionarios y registros de reuniones.
+
+En FabroArriendos, las evidencias se identifican mediante
+códigos únicos y se registran en un manifiesto. Además,
+se emplea el algoritmo SHA-256 para comprobar si los
+archivos originales han sido modificados respecto
+de la versión registrada.
+
+Los hashes permiten verificar la integridad de los
+archivos, pero no constituyen por sí solos una prueba
+de la autenticidad de los testimonios ni de la exactitud
+de la información recopilada.
+
+% --------------------------------------------------
+
+\subsection{Especificación de requisitos}
+
+La especificación de requisitos consiste en representar
+de manera organizada y comprensible las necesidades
+identificadas durante la elicitación.
+
+La norma ISO/IEC/IEEE 29148:2018 establece características
+que orientan la formulación de requisitos de calidad,
+favoreciendo su comprensión, análisis y verificación
+\cite{ieee29148}.
+
+Una especificación adecuada permite establecer una
+base común de comunicación entre las partes interesadas
+y el equipo encargado del desarrollo del sistema.
+
+\subsubsection{Requisitos funcionales}
+
+Los requisitos funcionales describen las capacidades,
+servicios y comportamientos que debe proporcionar un
+sistema para satisfacer las necesidades identificadas.
+
+Estos requisitos representan acciones concretas que
+el sistema deberá ejecutar o permitir realizar a sus
+usuarios.
+
+En el contexto de FabroArriendos, los requisitos
+funcionales pueden asociarse con la gestión de
+habitaciones, el registro de arrendatarios, el control
+de contratos, la administración de pagos y el
+seguimiento de solicitudes de mantenimiento.
+
+La formulación de estos requisitos debe evitar
+descripciones excesivamente generales que dificulten
+determinar si una funcionalidad ha sido implementada
+correctamente.
+
+\subsubsection{Características de calidad de los requisitos}
+
+Para favorecer la calidad de la especificación, los
+requisitos candidatos deben considerar las siguientes
+características \cite{ieee29148}:
+
+\begin{itemize}
+    \item \textbf{Claridad:} expresar la necesidad
+    de manera comprensible para las partes interesadas.
+
+    \item \textbf{Ausencia de ambigüedad:} evitar
+    interpretaciones contradictorias de un mismo
+    requisito.
+
+    \item \textbf{Completitud:} incluir la información
+    necesaria para comprender la funcionalidad y sus
+    condiciones relevantes.
+
+    \item \textbf{Consistencia:} mantener compatibilidad
+    con los demás requisitos del sistema.
+
+    \item \textbf{Viabilidad:} considerar las capacidades
+    técnicas, los recursos y las restricciones del proyecto.
+
+    \item \textbf{Verificabilidad:} permitir comprobar
+    objetivamente el cumplimiento del requisito.
+
+    \item \textbf{Trazabilidad:} conservar la relación
+    entre el requisito y los elementos que explican
+    su origen y evolución.
+\end{itemize}
+
+En FabroArriendos se asigna un identificador único
+a cada requisito funcional candidato, acompañado
+de su descripción, fuente, hallazgo, criterio de
+verificación, responsable, prioridad y estado.
+
+La condición de candidato indica que el requisito
+todavía puede ser refinado, modificado o descartado
+como resultado del análisis y la validación posterior.
+
+% --------------------------------------------------
 
 \subsection{Análisis de requisitos}
 
-\subsection{Método MoSCoW}
+El análisis de requisitos permite examinar la información
+obtenida durante la elicitación con el propósito de
+identificar inconsistencias, necesidades incompletas,
+dependencias y posibles conflictos entre las partes
+interesadas.
 
-\subsection{Casos de uso y notación UML}
+Este proceso contribuye a reducir la incertidumbre
+antes del diseño y desarrollo del sistema. También
+permite determinar si los requisitos formulados
+responden al problema identificado y si pueden
+implementarse dentro de las restricciones del proyecto
+\cite{ieee29148}.
+
+\subsubsection{Identificación y resolución de conflictos}
+
+Los conflictos de requisitos pueden surgir cuando
+diferentes partes interesadas presentan necesidades
+o expectativas incompatibles, o cuando la satisfacción
+de un requisito afecta negativamente el cumplimiento
+de otro.
+
+Su resolución requiere identificar las necesidades
+involucradas, analizar las alternativas disponibles,
+evaluar sus consecuencias y documentar los acuerdos
+alcanzados.
+
+En un sistema de gestión de arriendos, podrían surgir
+diferencias relacionadas con la flexibilidad de las
+fechas de pago, los mecanismos de recordatorio, las
+condiciones de los contratos o la distribución de
+los costos de servicios básicos.
+
+Estas situaciones representan posibles escenarios
+de conflicto que deben contrastarse con las evidencias
+y validarse con las partes interesadas antes de
+registrarse como conflictos resueltos.
+
+\subsubsection{Dependencias entre requisitos}
+
+Una dependencia existe cuando el cumplimiento de un
+requisito requiere la disponibilidad o ejecución
+previa de otro.
+
+La identificación de dependencias permite comprender
+la relación entre las funcionalidades y establecer
+un orden de implementación coherente.
+
+Por ejemplo, para registrar un pago asociado con
+un arrendatario, el sistema podría requerir que
+previamente exista un registro del arrendatario
+y de su obligación de pago.
+
+Ignorar estas relaciones puede generar inconsistencias
+en los procesos y afectar la planificación del
+desarrollo del sistema.
+
+\subsubsection{Análisis de completitud}
+
+La completitud consiste en evaluar si los requisitos
+contienen información suficiente para representar
+las necesidades comprendidas dentro del alcance
+establecido.
+
+Su análisis permite identificar datos faltantes,
+reglas de negocio no definidas, condiciones
+excepcionales y funcionalidades que requieren
+información adicional.
+
+En FabroArriendos se debe revisar la cobertura de
+los procesos identificados durante la elicitación,
+contrastando los requisitos candidatos con los
+hallazgos y objetivos del proyecto.
+
+El análisis de completitud no implica asumir que
+todas las necesidades han sido identificadas, sino
+reconocer los vacíos existentes y establecer las
+acciones necesarias para resolverlos.
+
+% --------------------------------------------------
+
+\subsection{Priorización mediante MoSCoW}
+
+La priorización de requisitos permite establecer
+el nivel de importancia de las funcionalidades
+considerando los objetivos de negocio, las
+restricciones del proyecto y los recursos disponibles.
+
+MoSCoW es una técnica que clasifica los requisitos
+en cuatro categorías, facilitando la toma de decisiones
+respecto al alcance de una entrega o incremento
+del sistema \cite{moscow}.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3cm}|X|}
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Categoría}} &
+\textcolor{white}{\textbf{Descripción}} \\ \hline
+
+Must Have (M) &
+Requisitos indispensables para alcanzar los objetivos
+esenciales de la entrega. Su ausencia comprometería
+la viabilidad de la solución prevista. \\ \hline
+
+Should Have (S) &
+Requisitos importantes que aportan valor considerable,
+pero cuya implementación puede aplazarse cuando
+existe una alternativa aceptable. \\ \hline
+
+Could Have (C) &
+Requisitos deseables que proporcionan beneficios
+adicionales y pueden incorporarse si existen
+recursos suficientes. \\ \hline
+
+Won't Have (W) &
+Requisitos que no serán implementados dentro de
+la entrega considerada, sin descartar su incorporación
+en versiones futuras. \\ \hline
+
+\end{tabularx}
+\caption{Categorías de priorización mediante MoSCoW.}
+\label{tab:categorias-moscow}
+\end{table}
+
+\subsubsection{Valor de negocio y riesgo}
+
+El valor de negocio representa la contribución de
+una funcionalidad al cumplimiento de los objetivos
+de la organización.
+
+En FabroArriendos, este valor puede relacionarse
+con la reducción del tiempo administrativo,
+la organización de la información, el control
+de pagos y la mejora de la comunicación entre
+la propietaria y los arrendatarios.
+
+El riesgo considera las posibles consecuencias
+asociadas con la ausencia, retraso o implementación
+incorrecta de una funcionalidad.
+
+La priorización debe considerar ambos factores,
+además de las dependencias entre requisitos, para
+evitar asignar categorías únicamente a partir
+de preferencias individuales.
+
+Asimismo, la clasificación MoSCoW puede modificarse
+cuando se incorporan nuevas evidencias o cambian
+las condiciones del proyecto.
+
+% --------------------------------------------------
+
+\subsection{Modelado de casos de uso}
+
+El Lenguaje Unificado de Modelado, conocido como
+UML, proporciona elementos gráficos para representar
+diferentes aspectos de un sistema de software
+\cite{uml251}.
+
+Entre sus diagramas se encuentra el diagrama de
+casos de uso, orientado a representar las interacciones
+entre los actores externos y las funcionalidades
+que ofrece el sistema.
+
+\subsubsection{Actores y límite del sistema}
+
+Un actor representa un rol externo que interactúa
+con el sistema para alcanzar un objetivo determinado.
+
+El límite del sistema permite distinguir las
+funcionalidades comprendidas dentro de la solución
+de aquellos participantes o elementos que pertenecen
+a su entorno.
+
+Esta separación facilita la comprensión del alcance
+y evita incorporar como funcionalidades internas
+actividades que no corresponden al sistema.
+
+\subsubsection{Relaciones entre casos de uso}
+
+El modelado UML permite establecer diferentes
+relaciones entre actores y casos de uso \cite{uml251}.
+
+\begin{itemize}
+    \item \textbf{Asociación:} representa la interacción
+    entre un actor y un caso de uso.
+
+    \item \textbf{Inclusión (\texttt{include}):}
+    representa la incorporación del comportamiento
+    de un caso de uso dentro de otro.
+
+    \item \textbf{Extensión (\texttt{extend}):}
+    representa la incorporación de comportamiento
+    adicional bajo determinadas condiciones.
+
+    \item \textbf{Generalización:} representa una
+    relación de especialización entre actores
+    o entre casos de uso.
+\end{itemize}
+
+Estas relaciones deben utilizarse cuando exista una
+justificación funcional, evitando conexiones que
+no representen adecuadamente el comportamiento
+del sistema.
+
+\subsubsection{Especificación textual de casos de uso}
+
+La representación gráfica puede complementarse
+mediante una especificación textual que describa
+el comportamiento esperado durante la interacción
+entre los actores y el sistema.
+
+Para FabroArriendos se considera una estructura
+de especificación compuesta por:
+
+\begin{itemize}
+    \item Identificador único del caso de uso.
+    \item Nombre y descripción.
+    \item Actor principal.
+    \item Requisitos funcionales asociados.
+    \item Precondiciones.
+    \item Flujo principal de eventos.
+    \item Flujos alternativos o excepcionales.
+    \item Postcondiciones.
+\end{itemize}
+
+Las precondiciones establecen las condiciones
+que deben cumplirse antes de iniciar el caso de uso.
+
+El flujo principal describe la secuencia esperada
+para alcanzar el objetivo del actor, mientras que
+los flujos alternativos representan variaciones
+o situaciones excepcionales que pueden presentarse.
+
+Finalmente, las postcondiciones permiten establecer
+el estado esperado del sistema después de finalizar
+la interacción.
+
+% --------------------------------------------------
+
+\subsection{Trazabilidad de requisitos}
+
+La trazabilidad permite establecer y conservar
+relaciones entre los requisitos y los elementos
+asociados a su origen, especificación, implementación
+y verificación \cite{ieee29148}.
+
+Su aplicación facilita el seguimiento de los cambios,
+la identificación de requisitos sin respaldo y
+la evaluación del impacto que puede ocasionar una
+modificación durante el desarrollo del sistema.
+
+\subsubsection{Trazabilidad hacia el origen}
+
+La trazabilidad hacia el origen permite relacionar
+un requisito con la necesidad, evidencia o parte
+interesada que motivó su formulación.
+
+En FabroArriendos, esta relación se establece
+mediante la identificación de las fuentes de
+elicitación, los códigos de evidencia, los
+hallazgos y los intervalos temporales de la
+entrevista cuando corresponda.
+
+\subsubsection{Trazabilidad hacia elementos posteriores}
+
+La trazabilidad hacia elementos posteriores permite
+relacionar los requisitos con los modelos, casos
+de uso y mecanismos de verificación que representan
+su desarrollo.
+
+Esta relación ayuda a comprobar que las funcionalidades
+especificadas se encuentran contempladas en el
+modelado del sistema.
+
+\subsubsection{Matriz de trazabilidad}
+
+La matriz de trazabilidad constituye un instrumento
+de organización que facilita la identificación
+de relaciones entre los diferentes elementos
+del proyecto.
+
+Para FabroArriendos se establece una matriz que
+relaciona las evidencias de elicitación, los hallazgos,
+los requisitos funcionales y los casos de uso.
+
+Su actualización permitirá identificar necesidades
+que todavía no cuentan con requisitos asociados,
+así como requisitos cuya formulación requiere
+evidencia adicional.
+
+% --------------------------------------------------
+
+\subsection{Consideraciones éticas de la elicitación}
+
+La recopilación de información debe realizarse
+respetando la participación voluntaria, la privacidad
+y las condiciones bajo las cuales los participantes
+proporcionaron sus testimonios.
+
+El consentimiento informado permite comunicar
+el propósito académico de la actividad y establecer
+las condiciones de participación y utilización
+de la información recopilada.
+
+En FabroArriendos, la identificación de participantes
+mediante códigos contribuye a reducir la exposición
+innecesaria de información personal.
+
+La presentación de los resultados debe diferenciar
+los testimonios originales, los hallazgos obtenidos,
+las interpretaciones del equipo y las decisiones
+adoptadas durante el análisis de requisitos.
+
+Asimismo, los resultados de los instrumentos
+de elicitación deben corresponder a información
+real, conservando su respaldo y evitando presentar
+suposiciones como evidencia obtenida de los
+participantes.
+
 
 % ==========================================
 % ELICITACIÓN Y EVIDENCIAS
@@ -1100,8 +1613,6 @@ actividades complementarias.
 \renewcommand{\refname}{Referencias}
 \phantomsection
 \addcontentsline{toc}{section}{Referencias}
-
-\nocite{*}
 
 \bibliographystyle{IEEEtran}
 \bibliography{referencias}
