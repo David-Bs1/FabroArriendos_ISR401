@@ -1,0 +1,277 @@
+\documentclass[12pt,a4paper]{article}
+
+% ==========================================
+% PAQUETES
+% ==========================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage{float}
+\usepackage[hidelinks]{hyperref}
+
+% ==========================================
+% CONFIGURACIÓN GENERAL
+% ==========================================
+
+\geometry{margin=2.5cm}
+\onehalfspacing
+
+\definecolor{petroleo}{HTML}{164E63}
+\definecolor{terracota}{HTML}{B86B4B}
+\definecolor{fondo}{HTML}{F1F5F9}
+\definecolor{gris}{HTML}{64748B}
+
+\titleformat{\section}
+{\Large\bfseries\color{petroleo}}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\large\bfseries\color{petroleo}}
+{\thesubsection.}{0.5em}{}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small ISR-401 | TA-PFC-02}
+\fancyhead[R]{\small FabroArriendos}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+
+\renewcommand{\arraystretch}{1.35}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+
+% ==========================================
+% PORTADA
+% ==========================================
+
+\begin{titlepage}
+\thispagestyle{empty}
+\centering
+\singlespacing
+\setlength{\parskip}{0pt}
+
+{\Large\bfseries
+UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
+
+\vspace{0.4cm}
+
+{\large Carrera de Ingeniería de Software\par}
+
+\vspace{0.8cm}
+
+{\color{petroleo}\rule{\textwidth}{1.5pt}}
+
+\vspace{0.5cm}
+
+{\Huge\bfseries FabroArriendos\par}
+
+\vspace{0.35cm}
+
+{\Large Proyecto Fin de Curso -- Entrega 2\par}
+
+\vspace{0.3cm}
+
+{\large Elicitación con evidencias, análisis,
+priorización y casos de uso\par}
+
+\vspace{0.3cm}
+
+{\large TA-PFC-02 -- SUM\par}
+
+\vspace{0.5cm}
+
+{\color{petroleo}\rule{\textwidth}{1.5pt}}
+
+\vspace{0.7cm}
+
+\textbf{Asignatura}\\[2pt]
+Ingeniería de Requerimientos -- ISR-401
+
+\vspace{0.4cm}
+
+\textbf{Docente}\\[2pt]
+Dr. Gleiston Guerrero
+
+\vspace{0.4cm}
+
+\textbf{Equipo}\\[2pt]
+ACNV-Fabro-Arriendos
+
+\vspace{0.4cm}
+
+\textbf{Integrantes}\\[4pt]
+ALVIA VILLEGAS ERICK ADALBERTO\\
+CORDOVA CARREÑO MAYRA LUCILA\\
+NARANJO FLORES ANDERSON JEAMPIERE\\
+VACA ROMERO DAVID OCTAVIO
+
+\vspace{0.4cm}
+
+\textbf{Curso}\\[2pt]
+4to Software ``A''
+
+\vspace{0.4cm}
+
+\textbf{Fecha límite}\\[2pt]
+26 de diciembre de 2026
+
+\vfill
+
+Quevedo -- Ecuador -- 2026
+
+\end{titlepage}
+
+% Restaurar interlineado del documento
+\onehalfspacing
+\setlength{\parskip}{5pt}
+
+% ==========================================
+% ÍNDICE
+% ==========================================
+
+\tableofcontents
+\newpage
+
+% ==========================================
+% INTRODUCCIÓN
+% ==========================================
+
+\section{Introducción}
+
+% Presentación y propósito de la entrega 2.
+
+% ==========================================
+% ACTUALIZACIÓN DE LA ENTREGA 1
+% Responsable: Mayra
+% ==========================================
+
+\section{Actualización de la entrega 1}
+
+\subsection{Estado de la entrega anterior}
+
+\subsection{Registro de actualizaciones}
+
+% ==========================================
+% FUNDAMENTACIÓN CONCEPTUAL
+% ==========================================
+
+\section{Fundamentación conceptual}
+
+\subsection{Elicitación de requisitos}
+
+\subsection{Especificación de requisitos según IEEE 29148}
+
+\subsection{Análisis de requisitos}
+
+\subsection{Método MoSCoW}
+
+\subsection{Casos de uso y notación UML}
+
+% ==========================================
+% ELICITACIÓN Y EVIDENCIAS
+% Responsable: Mayra
+% ==========================================
+
+\section{Ejecución de la elicitación}
+
+\subsection{Objetivos de la elicitación}
+
+\subsection{Técnicas aplicadas}
+
+\subsection{Participantes}
+
+\subsection{Registro de actividades}
+
+\subsection{Hallazgos obtenidos}
+
+\subsection{Registro y custodia de evidencias}
+
+% ==========================================
+% REQUISITOS FUNCIONALES
+% Responsabilidad compartida
+% ==========================================
+
+\section{Requisitos funcionales candidatos}
+
+\subsection{Criterios de formulación}
+
+\subsection{Catálogo de requisitos funcionales}
+
+\subsection{Trazabilidad entre evidencias y requisitos}
+
+% ==========================================
+% ANÁLISIS DE REQUISITOS
+% Responsable: Anderson
+% ==========================================
+
+\section{Análisis de requisitos}
+
+\subsection{Identificación de conflictos}
+
+\subsection{Resolución de conflictos}
+
+\subsection{Dependencias entre requisitos}
+
+\subsection{Análisis de completitud}
+
+\subsection{Verificación de la calidad de los requisitos}
+
+% ==========================================
+% PRIORIZACIÓN
+% Responsable: Erick
+% ==========================================
+
+\section{Priorización de requisitos}
+
+\subsection{Criterios de priorización}
+
+\subsection{Clasificación MoSCoW}
+
+\subsection{Justificación por valor de negocio y riesgo}
+
+\subsection{Resultados de la priorización}
+
+% ==========================================
+% CASOS DE USO
+% Responsable: David
+% ==========================================
+
+\section{Modelado de casos de uso}
+
+\subsection{Identificación de actores}
+
+\subsection{Diagrama general de casos de uso}
+
+\subsection{Especificación del caso de uso CU-01}
+
+\subsection{Especificación del caso de uso CU-02}
+
+\subsection{Especificación del caso de uso CU-03}
+
+\subsection{Trazabilidad entre requisitos y casos de uso}
+
+% ==========================================
+% RESULTADOS
+% ==========================================
+
+\section{Resultados obtenidos}
+
+\section{Conclusiones}
+
+\section{Referencias}
+
+% Se integrará referencias.bib con estilo IEEE.
+
+\end{document}
