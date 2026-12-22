@@ -27,10 +27,13 @@
 \geometry{margin=2.5cm}
 \onehalfspacing
 
+% Paleta de colores
 \definecolor{petroleo}{HTML}{164E63}
 \definecolor{terracota}{HTML}{B86B4B}
 \definecolor{fondo}{HTML}{F1F5F9}
 \definecolor{gris}{HTML}{64748B}
+
+% Formato de títulos
 
 \titleformat{\section}
 {\Large\bfseries\color{petroleo}}
@@ -40,12 +43,25 @@
 {\large\bfseries\color{petroleo}}
 {\thesubsection.}{0.5em}{}
 
+% Encabezados de requisitos corregidos
+
+\titleformat{\paragraph}[block]
+{\normalsize\bfseries\color{petroleo}}
+{}{0pt}{}
+
+\titlespacing*{\paragraph}
+{0pt}{12pt}{6pt}
+
+% Encabezado y pie de página
+
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\small ISR-401 | TA-PFC-02}
 \fancyhead[R]{\small FabroArriendos}
 \fancyfoot[C]{\thepage}
 \setlength{\headheight}{15pt}
+
+% Configuración de tablas y párrafos
 
 \renewcommand{\arraystretch}{1.35}
 \setlength{\parskip}{5pt}
@@ -191,7 +207,6 @@ funcional del sistema utilizando casos de uso UML.
 
 % ==========================================
 % ACTUALIZACIÓN DE LA ENTREGA 1
-% Responsable: Mayra
 % ==========================================
 
 \section{Actualización de la entrega 1}
@@ -342,28 +357,684 @@ realizados por el equipo.
 
 \subsection{Objetivos de la elicitación}
 
+\subsubsection{Objetivo general}
+
+Identificar las necesidades, dificultades y
+procesos administrativos de la organización
+dedicada al arrendamiento de habitaciones,
+con la finalidad de obtener información que
+permita formular los requisitos funcionales
+candidatos de FabroArriendos.
+
+\subsubsection{Objetivos específicos}
+
+\begin{itemize}
+
+    \item Identificar los procedimientos
+    utilizados actualmente para administrar
+    los inmuebles y habitaciones.
+
+    \item Reconocer las dificultades relacionadas
+    con el control de pagos, contratos y
+    solicitudes de mantenimiento.
+
+    \item Determinar las necesidades de
+    información de la propietaria.
+
+    \item Identificar situaciones que puedan
+    generar conflictos entre las necesidades
+    de las partes interesadas.
+
+    \item Establecer una relación verificable
+    entre la información recopilada y los
+    requisitos funcionales candidatos.
+
+\end{itemize}
+
 \subsection{Técnicas aplicadas}
+
+\subsubsection{Entrevista semiestructurada}
+
+La entrevista semiestructurada permitió
+obtener información directamente de la
+propietaria de los inmuebles, considerando
+su experiencia y conocimiento de los procesos
+administrativos del negocio.
+
+Durante la entrevista se abordaron temas
+relacionados con la organización de la
+información, disponibilidad de habitaciones,
+contratos, pagos, servicios básicos,
+comunicación y mantenimiento.
+
+La utilización de preguntas abiertas permitió
+conocer situaciones concretas, dificultades
+frecuentes y expectativas relacionadas con
+una posible solución informática.
+
+\subsubsection{Revisión de la transcripción}
+
+La revisión de la transcripción de la entrevista
+PI-01 permitió identificar fragmentos relevantes
+para la formulación inicial de requisitos.
+
+Cada hallazgo fue asociado con un identificador
+único y un intervalo de tiempo de la grabación,
+facilitando la verificación posterior de la
+información recopilada.
+
+Esta actividad corresponde al procesamiento
+de la información obtenida en la entrevista,
+no a una nueva sesión de elicitación.
 
 \subsection{Participantes}
 
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{4.5cm}|X|}
+
+\hline
+
+Participante entrevistada &
+PI-01 -- Propietaria \\ \hline
+
+Rol &
+Administración de inmuebles y arrendamientos
+\\ \hline
+
+Entrevistadora &
+Mayra Lucila Córdova Carreño \\ \hline
+
+Entrevistador &
+Anderson Jeampiere Naranjo Flores \\ \hline
+
+Organización &
+Negocio particular de arriendos \\ \hline
+
+Ubicación &
+Quevedo, Ecuador \\ \hline
+
+\end{tabularx}
+
+La identidad de la participante se mantiene
+anonimizada mediante el código PI-01, de acuerdo
+con las condiciones del consentimiento informado.
+
 \subsection{Registro de actividades}
+
+\subsubsection{Entrevista PI-01}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{4.5cm}|X|}
+
+\hline
+
+Identificador & PI-01 \\ \hline
+
+Técnica &
+Entrevista semiestructurada \\ \hline
+
+Fecha &
+5 de diciembre de 2026 \\ \hline
+
+Modalidad &
+Virtual \\ \hline
+
+Plataforma &
+Google Meet \\ \hline
+
+Duración &
+18 minutos y 45 segundos \\ \hline
+
+Participante &
+PI-01 -- Propietaria \\ \hline
+
+Responsables &
+Mayra Córdova y Anderson Naranjo \\ \hline
+
+Consentimiento &
+Consentimiento informado firmado \\ \hline
+
+Evidencias &
+Grabación y transcripción de la entrevista
+\\ \hline
+
+\end{tabularx}
+
+\subsubsection{Procesamiento de la información}
+
+\begin{longtable}{|p{1.5cm}|p{8cm}|p{4.5cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Actividad}} &
+\textcolor{white}{\textbf{Fecha}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Actividad}} &
+\textcolor{white}{\textbf{Fecha}} \\ \hline
+\endhead
+
+AE-01 &
+Realización de la entrevista PI-01 con la
+propietaria. &
+05/12/2026 \\ \hline
+
+AE-02 &
+Elaboración del registro del primer contacto
+PC-01. &
+22/12/2026 \\ \hline
+
+AE-03 &
+Organización del manifiesto y verificación
+SHA-256 de las evidencias disponibles. &
+22/12/2026 \\ \hline
+
+AE-04 &
+Identificación de hallazgos y formulación
+inicial de requisitos a partir de la
+transcripción. &
+22/12/2026 \\ \hline
+
+\caption{Registro de actividades realizadas.}
+\label{tab:actividades-elicitacion}
+
+\end{longtable}
+
+La entrevista PI-01 constituye un antecedente
+de elicitación realizado antes de la apertura
+de la segunda entrega. Las actividades
+complementarias deberán registrarse conforme
+sean ejecutadas para completar el plan de
+elicitación del proyecto.
 
 \subsection{Hallazgos obtenidos}
 
+A partir de la revisión de la entrevista
+PI-01 se identificaron catorce hallazgos
+relacionados con los procesos administrativos
+y las necesidades de la propietaria.
+
+\begin{longtable}{|p{1.4cm}|p{9.3cm}|p{3.2cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Hallazgo}} &
+\textcolor{white}{\textbf{Intervalo}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Hallazgo}} &
+\textcolor{white}{\textbf{Intervalo}} \\ \hline
+\endhead
+
+H-01 &
+Información dispersa entre cuadernos,
+documentos físicos y medios digitales. &
+02:21--03:07 \\ \hline
+
+H-02 &
+Dificultades para mantener actualizada la
+disponibilidad de habitaciones. &
+05:39--06:13 \\ \hline
+
+H-03 &
+Dificultades para coordinar visitas de
+personas interesadas en arrendar habitaciones. &
+06:19--07:16 \\ \hline
+
+H-04 &
+Vencimiento de contratos sin seguimiento
+oportuno. &
+07:23--08:18 \\ \hline
+
+H-05 &
+Errores en el registro manual y seguimiento
+de pagos. &
+08:34--09:31 \\ \hline
+
+H-06 &
+Retrasos en los pagos y necesidad de
+recordatorios. &
+09:39--10:25 \\ \hline
+
+H-07 &
+Reclamos relacionados con la distribución
+de los costos de servicios básicos. &
+10:32--11:35 \\ \hline
+
+H-08 &
+Dispersión de mensajes y avisos en los
+canales de comunicación. &
+11:43--12:27 \\ \hline
+
+H-09 &
+Dificultades para registrar daños y
+solicitudes de reparación. &
+12:35--13:36 \\ \hline
+
+H-10 &
+Problemas de coordinación y ausencia
+de un historial de reparaciones. &
+13:42--14:52 \\ \hline
+
+H-11 &
+Dedicación de cuatro a cinco horas
+semanales a la gestión administrativa. &
+15:40--15:53 \\ \hline
+
+H-12 &
+Necesidad de recordatorios de pago y
+un historial de arrendatarios. &
+16:02--16:26 \\ \hline
+
+H-13 &
+Necesidad de consultar el estado de los
+pagos, deudas y fechas de vencimiento. &
+16:33--17:23 \\ \hline
+
+H-14 &
+Necesidad potencial de registrar incidentes
+relacionados con la convivencia. &
+17:53--18:23 \\ \hline
+
+\caption{Hallazgos identificados en la
+entrevista PI-01.}
+\label{tab:hallazgos}
+
+\end{longtable}
+
+\noindent
+\textbf{Fuente:} Grabación y transcripción
+de la entrevista PI-01.
+
 \subsection{Registro y custodia de evidencias}
+
+Las evidencias disponibles se identifican
+mediante códigos únicos con el propósito de
+facilitar su organización y verificación.
+
+\begin{longtable}{|p{1.5cm}|p{5cm}|p{5.5cm}|p{2cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Evidencia}} &
+\textcolor{white}{\textbf{Finalidad}} &
+\textcolor{white}{\textbf{Acceso}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Evidencia}} &
+\textcolor{white}{\textbf{Finalidad}} &
+\textcolor{white}{\textbf{Acceso}} \\ \hline
+\endhead
+
+CA-01 &
+Carta de aceptación &
+Respaldar la aceptación de la organización
+para participar en el proyecto. &
+Privado \\ \hline
+
+PC-01 &
+Registro del primer contacto &
+Documentar el acercamiento realizado con
+la propietaria. &
+Público \\ \hline
+
+CI-01 &
+Consentimiento informado &
+Respaldar la participación voluntaria y
+autorización de la grabación. &
+Privado \\ \hline
+
+PI-01 &
+Grabación de la entrevista &
+Respaldar los hallazgos y requisitos
+derivados de la entrevista. &
+Privado \\ \hline
+
+TR-01 &
+Transcripción de la entrevista &
+Facilitar el análisis y la identificación
+de fragmentos relevantes. &
+Restringido \\ \hline
+
+\caption{Inventario inicial de evidencias.}
+\label{tab:evidencias-elicitacion}
+
+\end{longtable}
+
+Las evidencias que contienen información
+personal, firmas o grabaciones deberán
+conservarse en una carpeta institucional
+privada con acceso autorizado para el docente.
+
+La información publicada en el repositorio
+deberá mantener la anonimización de los
+participantes y evitar la exposición de
+datos personales.
+
+La integridad de los archivos verificados
+se registra mediante huellas SHA-256 en
+el manifiesto de evidencias.
+
+La incorporación del archivo definitivo de
+transcripción al manifiesto se encuentra
+pendiente.
 
 % ==========================================
 % REQUISITOS FUNCIONALES
-% Responsabilidad compartida
 % ==========================================
 
 \section{Requisitos funcionales candidatos}
 
 \subsection{Criterios de formulación}
 
+Los requisitos funcionales candidatos se
+formulan a partir de las necesidades
+identificadas durante las actividades de
+elicitación.
+
+Cada requisito deberá describir un comportamiento
+esperado del sistema y mantener una relación
+verificable con su fuente de información.
+
+Para su documentación se consideran los
+siguientes elementos:
+
+\begin{itemize}
+
+    \item Identificador único.
+    \item Nombre del requisito.
+    \item Descripción funcional.
+    \item Fuente de información.
+    \item Hallazgo asociado.
+    \item Criterio inicial de verificación.
+    \item Prioridad, determinada durante
+    el proceso de priorización.
+
+\end{itemize}
+
+La formulación inicial deberá ser revisada
+por el equipo y validada con las partes
+interesadas antes de establecer la versión
+definitiva de los requisitos.
+
 \subsection{Catálogo de requisitos funcionales}
 
+\subsubsection{Módulo de pagos y obligaciones}
+
+% ==========================================
+% RF-01
+% ==========================================
+
+\paragraph{RF-01 -- Registrar pagos de arriendo}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-01 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+registrar los pagos realizados por cada
+arrendatario, indicando el valor, la fecha,
+el período correspondiente y el método de pago.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgo & H-05 \\ \hline
+
+Intervalo & 08:34--09:31 \\ \hline
+
+Verificación &
+Registrar un pago asociado a un arrendatario
+y comprobar que su valor, fecha, período y
+método de pago puedan consultarse posteriormente.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Mayra Córdova \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% RF-02
+% ==========================================
+
+\paragraph{RF-02 -- Consultar obligaciones pendientes}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-02 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+consultar las obligaciones de pago pendientes
+de cada arrendatario, mostrando el valor
+adeudado y la fecha de vencimiento.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgo & H-13 \\ \hline
+
+Intervalo & 16:33--16:52 \\ \hline
+
+Verificación &
+Consultar un arrendatario con una obligación
+pendiente y comprobar que se muestre el
+valor adeudado y su fecha de vencimiento.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Mayra Córdova \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% RF-03
+% ==========================================
+
+\paragraph{RF-03 -- Generar recordatorios de pago}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-03 \\ \hline
+
+Descripción &
+El sistema deberá generar recordatorios de
+las obligaciones de pago pendientes de los
+arrendatarios, considerando sus respectivas
+fechas de vencimiento.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgos & H-06 y H-12 \\ \hline
+
+Intervalos &
+09:39--10:25 y 16:20--16:26 \\ \hline
+
+Verificación &
+Comprobar la generación de un recordatorio
+cuando una obligación pendiente cumpla la
+condición de aviso previamente configurada.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Mayra Córdova \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+El momento de emisión, el destinatario y
+el canal de los recordatorios deberán
+definirse durante la validación del requisito.
+
+% ==========================================
+% RF-04
+% ==========================================
+
+\paragraph{RF-04 -- Consultar historial de pagos}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-04 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+consultar el historial de pagos registrados
+de cada arrendatario, incluyendo fechas,
+valores y períodos pagados.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgos & H-12 y H-13 \\ \hline
+
+Intervalos &
+16:20--16:26 y 17:01--17:23 \\ \hline
+
+Verificación &
+Seleccionar un arrendatario con pagos
+registrados y comprobar que el historial
+muestre sus fechas, valores y períodos
+correspondientes.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Mayra Córdova \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% REQUISITOS DE LOS DEMÁS INTEGRANTES
+% ==========================================
+
+\subsubsection{Módulo de inmuebles y arrendamientos}
+
+% Anderson Naranjo:
+% Incorporar los requisitos RF-05 a RF-08.
+
+\subsubsection{Módulo de mantenimiento}
+
+% Erick Alvia:
+% Incorporar los requisitos RF-09 a RF-12.
+
+\subsubsection{Módulo de comunicación y servicios}
+
+% David Vaca:
+% Incorporar los requisitos RF-13 a RF-16.
+
 \subsection{Trazabilidad entre evidencias y requisitos}
+
+La trazabilidad permite relacionar cada
+requisito funcional con los hallazgos y
+las evidencias que respaldan su formulación.
+
+\begin{longtable}{
+|p{1.5cm}|p{5cm}|p{2cm}|p{2.2cm}|p{3cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{RF}} &
+\textcolor{white}{\textbf{Nombre}} &
+\textcolor{white}{\textbf{Fuente}} &
+\textcolor{white}{\textbf{Hallazgo}} &
+\textcolor{white}{\textbf{Intervalo}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{RF}} &
+\textcolor{white}{\textbf{Nombre}} &
+\textcolor{white}{\textbf{Fuente}} &
+\textcolor{white}{\textbf{Hallazgo}} &
+\textcolor{white}{\textbf{Intervalo}} \\ \hline
+\endhead
+
+RF-01 &
+Registrar pagos de arriendo &
+PI-01 &
+H-05 &
+08:34--09:31 \\ \hline
+
+RF-02 &
+Consultar obligaciones pendientes &
+PI-01 &
+H-13 &
+16:33--16:52 \\ \hline
+
+RF-03 &
+Generar recordatorios de pago &
+PI-01 &
+H-06, H-12 &
+09:39--10:25 y 16:20--16:26 \\ \hline
+
+RF-04 &
+Consultar historial de pagos &
+PI-01 &
+H-12, H-13 &
+16:20--16:26 y 17:01--17:23 \\ \hline
+
+\caption{Matriz inicial de trazabilidad
+entre requisitos y evidencias.}
+\label{tab:trazabilidad-requisitos}
+
+\end{longtable}
+
+La matriz de trazabilidad deberá ampliarse
+con los requisitos funcionales formulados
+por los demás integrantes del equipo y
+las evidencias obtenidas durante las
+actividades complementarias.
 
 % ==========================================
 % ANÁLISIS DE REQUISITOS
