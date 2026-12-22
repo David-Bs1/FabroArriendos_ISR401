@@ -941,6 +941,13 @@ Esta actividad corresponde al procesamiento
 de la información obtenida en la entrevista,
 no a una nueva sesión de elicitación.
 
+\subsubsection{Cuestionario complementario}
+
+El 22 de diciembre de 2026 se publicó el cuestionario
+CC-01 dirigido a arrendatarios actuales, anteriores
+y potenciales. La recolección se encuentra en curso;
+los resultados se incorporarán después del procesamiento.
+
 \subsection{Participantes}
 
 \noindent
@@ -1056,6 +1063,14 @@ AE-04 &
 Identificación de hallazgos y formulación
 inicial de requisitos a partir de la
 transcripción. &
+22/12/2026 \\ \hline
+
+AE-05 &
+Diseño y publicación del cuestionario complementario CC-01. &
+22/12/2026 \\ \hline
+
+AE-06 &
+Exportación del instrumento CC-01 y cálculo de su huella SHA-256. &
 22/12/2026 \\ \hline
 
 \end{longtable}
@@ -1227,6 +1242,11 @@ Facilitar el análisis y la identificación
 de fragmentos relevantes. &
 Restringido \\ \hline
 
+EV-04 &
+Instrumento del cuestionario CC-01 &
+Documentar las preguntas del instrumento complementario. &
+Público \\ \hline
+
 \end{longtable}
 
 Las evidencias que contienen información
@@ -1243,9 +1263,159 @@ La integridad de los archivos verificados
 se registra mediante huellas SHA-256 en
 el manifiesto de evidencias.
 
-La incorporación del archivo definitivo de
-transcripción al manifiesto se encuentra
-pendiente.
+La transcripción original en formato \texttt{.txt}
+se encuentra registrada en el manifiesto de evidencias
+con su huella SHA-256. Los códigos CI-01, PI-01 y TR-01
+corresponden, respectivamente, a EV-01, EV-02 y EV-03
+del manifiesto de la segunda entrega.
+
+% ==========================================
+% CUESTIONARIO COMPLEMENTARIO CC-01
+% ==========================================
+
+\subsection{Cuestionario complementario CC-01}
+
+Como complemento de la entrevista semiestructurada
+PI-01, se diseñó un cuestionario dirigido a personas
+adultas que actualmente arriendan habitaciones,
+han arrendado anteriormente o buscan una habitación.
+
+El instrumento busca incorporar la perspectiva de los
+arrendatarios y contrastar sus necesidades con la
+información proporcionada por la propietaria.
+
+\subsubsection{Ficha técnica del instrumento}
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{4.5cm}|X|}
+\hline
+Identificador & CC-01 \\ \hline
+Técnica & Cuestionario complementario \\ \hline
+Modalidad & Virtual \\ \hline
+Plataforma & Google Forms \\ \hline
+Fecha de publicación & 22 de diciembre de 2026 \\ \hline
+Responsable & Mayra Córdova \\ \hline
+Población objetivo & Arrendatarios actuales, anteriores
+y potenciales mayores de edad. \\ \hline
+Número de preguntas & 9 \\ \hline
+Duración estimada & 3 minutos \\ \hline
+Participación & Voluntaria \\ \hline
+Recopilación de nombres y correos & No \\ \hline
+Estado & En proceso de recolección \\ \hline
+\end{tabularx}
+\caption{Ficha técnica del cuestionario CC-01.}
+\label{tab:ficha-cc01}
+\end{table}
+
+\subsubsection{Objetivos del cuestionario}
+
+\begin{itemize}
+    \item Identificar las principales dificultades durante la
+    búsqueda y el alquiler de habitaciones.
+    \item Conocer las funcionalidades consideradas útiles
+    por los posibles usuarios del sistema.
+    \item Identificar preferencias sobre recordatorios y
+    condiciones de pago.
+    \item Obtener información sobre la distribución de los
+    costos de servicios básicos.
+    \item Conocer las expectativas sobre el seguimiento de
+    solicitudes de mantenimiento.
+    \item Identificar necesidades adicionales que puedan
+    complementar los requisitos candidatos.
+\end{itemize}
+
+\subsubsection{Estructura del cuestionario}
+
+El instrumento está compuesto por nueve preguntas,
+organizadas según los aspectos que se pretende investigar.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{|p{1.3cm}|X|p{3.5cm}|}
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Aspecto evaluado}} &
+\textcolor{white}{\textbf{Tipo de pregunta}} \\ \hline
+P-01 & Consentimiento informado y participación voluntaria.
+& Respuesta única \\ \hline
+P-02 & Situación del participante respecto al arrendamiento.
+& Respuesta única \\ \hline
+P-03 & Dificultades durante la búsqueda o el arrendamiento
+de habitaciones. & Selección múltiple \\ \hline
+P-04 & Funcionalidades consideradas útiles para FabroArriendos.
+& Selección múltiple \\ \hline
+P-05 & Preferencias sobre los mecanismos de recordatorio de pagos.
+& Respuesta única \\ \hline
+P-06 & Preferencias relacionadas con retrasos y prórrogas de pagos.
+& Respuesta única \\ \hline
+P-07 & Preferencias sobre el cálculo de los servicios básicos.
+& Respuesta única \\ \hline
+P-08 & Información necesaria para el seguimiento de reparaciones.
+& Respuesta única \\ \hline
+P-09 & Necesidades o sugerencias adicionales.
+& Respuesta abierta \\ \hline
+\end{tabularx}
+\caption{Estructura del cuestionario complementario CC-01.}
+\label{tab:estructura-cc01}
+\end{table}
+
+\subsubsection{Procedimiento de aplicación}
+
+El cuestionario fue elaborado mediante Google Forms y
+publicado el 22 de diciembre de 2026. Su configuración
+permite responder mediante un enlace sin recopilar nombres
+ni direcciones de correo electrónico.
+
+Antes de enviar sus respuestas, los participantes deben
+confirmar que son mayores de edad y que aceptan participar
+voluntariamente en la actividad académica.
+
+\begin{center}
+\href{https://docs.google.com/forms/d/e/1FAIpQLSfjfY6fmQIL81M9aGotr2Vq_W5UB3eaFvfSmDFA9bjapvetcQ/viewform}
+{\textcolor{petroleo}{\textbf{Acceder al cuestionario CC-01}}}
+\end{center}
+
+\subsubsection{Registro de evidencias}
+
+Se exportó una copia del cuestionario en formato PDF,
+identificada como EV-04. Su registro de integridad se
+encuentra en el manifiesto de evidencias del proyecto.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{|p{1.7cm}|X|p{3cm}|}
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Evidencia}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+EV-04 & Instrumento del cuestionario CC-01. & Disponible \\ \hline
+EV-05 & Archivo de respuestas recopiladas. & En recolección \\ \hline
+EV-06 & Documento de análisis de resultados. & Pendiente \\ \hline
+\end{tabularx}
+\caption{Registro de evidencias del cuestionario CC-01.}
+\label{tab:evidencias-cc01}
+\end{table}
+
+\subsubsection{Procesamiento de resultados}
+
+Una vez concluida la recolección, se exportarán los datos
+obtenidos para su organización y análisis. El procesamiento
+contemplará frecuencias, porcentajes, preferencias y
+necesidades adicionales expresadas por los participantes.
+
+Los resultados se contrastarán con los hallazgos de PI-01
+para identificar coincidencias, diferencias y posibles
+necesidades de refinamiento de los requisitos funcionales.
+Los resultados se encuentran pendientes hasta finalizar
+la aplicación del instrumento.
+
 
 % ==========================================
 % REQUISITOS FUNCIONALES
