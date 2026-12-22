@@ -1,0 +1,176 @@
+\documentclass[12pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage[table]{xcolor}
+\usepackage{array,tabularx,longtable}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{setspace}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+% Márgenes
+\geometry{margin=2.5cm}
+\onehalfspacing
+
+% Paleta de colores
+\definecolor{petroleo}{HTML}{164E63}
+\definecolor{terracota}{HTML}{B86B4B}
+\definecolor{fondo}{HTML}{F1F5F9}
+\definecolor{gris}{HTML}{64748B}
+
+% Formato de títulos
+\titleformat{\section}
+{\Large\bfseries\color{petroleo}}
+{\thesection.}{0.5em}{}
+
+\titleformat{\subsection}
+{\large\bfseries\color{petroleo}}
+{\thesubsection.}{0.5em}{}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small ISR-401 | TA-PFC-E1}
+\fancyhead[R]{\small FabroArriendos}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+
+\renewcommand{\arraystretch}{1.35}
+\setlength{\parskip}{5pt}
+
+\begin{document}
+
+% PORTADA
+\begin{titlepage}
+\centering
+
+{\Large\bfseries UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO\par}
+
+\vspace{0.5cm}
+
+{\large Carrera de Ingeniería de Software\par}
+
+\vspace{1.5cm}
+
+{\color{petroleo}\rule{\textwidth}{1.5pt}}
+
+\vspace{0.6cm}
+
+{\Huge\bfseries FabroArriendos\par}
+
+\vspace{0.4cm}
+
+{\Large Proyecto Fin de Curso -- Entrega 1\par}
+
+\vspace{0.3cm}
+
+{\large TA-PFC-E1\par}
+
+\vspace{0.6cm}
+
+{\color{petroleo}\rule{\textwidth}{1.5pt}}
+
+\vspace{1cm}
+
+\textbf{Asignatura}\\
+Ingeniería de Requerimientos -- ISR-401
+
+\vspace{0.5cm}
+
+\textbf{Docente}\\
+Dr. Gleiston Guerrero
+
+\vspace{0.5cm}
+
+\textbf{Equipo}\\
+ACNV-Fabro-Arriendos
+
+\vspace{0.5cm}
+
+\textbf{Integrantes}\\
+ALVIA VILLEGAS ERICK ADALBERTO\\
+CORDOVA CARREÑO MAYRA LUCILA\\
+NARANJO FLORES ANDERSON JEAMPIERE\\
+VACA ROMERO DAVID OCTAVIO
+
+\vspace{0.5cm}
+
+\textbf{Curso}\\
+4to Software ``A''
+
+\vfill
+
+Quevedo -- Ecuador -- 2026\\
+
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+% APORTE DE MAYRA
+
+\section{Caracterización de la organización}
+
+\subsection{Datos generales}
+
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{4.5cm}|X|}
+\hline
+Organización & Negocio particular de arriendos \\ \hline
+Nombre comercial & No posee \\ \hline
+Ubicación & Quevedo, Ecuador \\ \hline
+Actividad & Arrendamiento de habitaciones \\ \hline
+Experiencia & 8 años \\ \hline
+Inmuebles & 2 propiedades \\ \hline
+Habitaciones & Aproximadamente 10 \\ \hline
+Fuente & Entrevista PI-01 \\ \hline
+\end{tabularx}
+
+\subsection{Contexto organizacional}
+
+% Describir la organización y su funcionamiento.
+
+\section{Descripción del problema}
+
+\subsection{Situación actual}
+
+% Describir el proceso actual según la entrevista PI-01.
+
+\subsection{Problemas identificados}
+
+% Documentar los problemas respaldados por la entrevista.
+
+\section{Visión del sistema}
+
+% Definir el propósito y los beneficiarios de FabroArriendos.
+
+\section{Objetivos de negocio}
+
+% Incorporar al menos tres objetivos medibles y validados.
+
+\section{Alcance del sistema}
+
+\subsection{Procesos incluidos}
+
+% Definir los procesos que cubrirá el sistema.
+
+\subsection{Procesos excluidos}
+
+% Definir aquello que quedará fuera del proyecto.
+
+\section{Restricciones del proyecto}
+
+% Documentar las restricciones reales.
+
+% Los apartados restantes se integrarán con los
+% aportes de Anderson, Erick y David.
+
+\end{document}
