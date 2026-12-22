@@ -1,0 +1,120 @@
+\documentclass[11pt,a4paper]{article}
+
+% Paquetes
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{array,tabularx}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+
+% Márgenes
+\geometry{
+    top=1.9cm,
+    bottom=1.9cm,
+    left=2.2cm,
+    right=2.2cm
+}
+
+% Colores
+\definecolor{petroleo}{HTML}{164E63}
+\definecolor{fondo}{HTML}{F1F5F9}
+
+% Formato de secciones
+\titleformat{\section}
+    {\large\bfseries\color{petroleo}}
+    {}{0pt}{}
+
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+
+% Encabezado y pie de página
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small ISR-401 | TA-PFC-E1}
+\fancyhead[R]{\small UTEQ}
+\fancyfoot[C]{\small \thepage}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{10pt}
+\setlength{\footskip}{15pt}
+
+% Espaciado
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.2}
+
+\begin{document}
+
+\begin{center}
+    {\large\textbf{UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}}\\[2pt]
+    {\normalsize Ingeniería de Software}\\[2pt]
+    {\normalsize Ingeniería de Requerimientos}\\[7pt]
+
+    {\color{petroleo}\Large
+    \textbf{REGISTRO DEL PRIMER CONTACTO}}\\[3pt]
+    {\large FabroArriendos}\\[3pt]
+    {\small Código: PC-01}
+\end{center}
+
+{\color{petroleo}\hrule height 1pt}
+
+\section*{1. Datos de identificación}
+
+\begin{tabularx}{\textwidth}{
+    |>{\columncolor{fondo}\bfseries}p{4.6cm}|X|}
+\hline
+Equipo & ACNV-Fabro-Arriendos \\ \hline
+Proyecto & FabroArriendos \\ \hline
+Fecha del contacto & 5 de diciembre de 2026 \\ \hline
+Fecha del registro & 22 de diciembre de 2026 \\ \hline
+Modalidad & Virtual \\ \hline
+Plataforma & Google Meet \\ \hline
+Participante & PI-01 -- Propietaria \\ \hline
+Responsables & Mayra Córdova y Anderson Naranjo \\ \hline
+Duración & 18 minutos y 45 segundos \\ \hline
+\end{tabularx}
+
+\section*{2. Propósito del contacto}
+
+Conocer el proceso actual de administración de habitaciones
+estudiantiles, identificar las dificultades que experimenta
+la propietaria y recopilar información sobre sus necesidades
+para el proyecto FabroArriendos.
+
+\section*{3. Actividades realizadas}
+
+Se presentó el propósito académico de la investigación y se
+realizó una entrevista semiestructurada sobre la gestión de
+habitaciones, arrendatarios, contratos, pagos, servicios
+básicos, comunicación y mantenimiento de los inmuebles.
+
+\section*{4. Problemas identificados}
+
+La propietaria manifestó dificultades relacionadas con la
+dispersión de información entre cuadernos, documentos
+físicos y WhatsApp, los errores en el registro de pagos,
+la actualización de habitaciones disponibles, el control
+del vencimiento de contratos y el seguimiento de daños
+y reparaciones.
+
+\section*{5. Acuerdos alcanzados}
+
+La propietaria aceptó participar voluntariamente en la
+entrevista y autorizó su grabación con fines académicos.
+Se estableció que la información recopilada sería utilizada
+exclusivamente para la investigación y que su identidad
+sería protegida mediante la anonimización de los datos.
+
+\section*{6. Evidencias de respaldo}
+
+\begin{itemize}[nosep,leftmargin=5mm]
+    \item Consentimiento informado firmado.
+    \item Grabación de la entrevista PI-01.
+    \item Transcripción de la entrevista PI-01.
+\end{itemize}
+
+\end{document}
