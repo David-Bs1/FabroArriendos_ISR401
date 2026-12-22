@@ -141,6 +141,7 @@ Quevedo -- Ecuador -- 2026
 \begin{tabularx}{\textwidth}{|
 >{\columncolor{fondo}\bfseries}p{4.5cm}|X|}
 \hline
+
 Organización &
 Negocio particular de arriendos \\ \hline
 
@@ -302,7 +303,105 @@ para el desarrollo del proyecto FabroArriendos.
 
 \section{Visión del sistema}
 
-% Pendiente de desarrollo.
+\subsection{Descripción general}
+
+FabroArriendos se plantea como un sistema de
+gestión de arriendos y residencias estudiantiles
+orientado a facilitar la administración de
+inmuebles destinados al alojamiento de
+estudiantes y otros arrendatarios.
+
+El sistema busca centralizar los registros de
+propiedades, habitaciones, arrendatarios,
+contratos, pagos y mantenimiento, permitiendo
+consultar y actualizar la información desde
+un mismo entorno.
+
+La propuesta surge de las dificultades
+identificadas durante la entrevista con la
+propietaria, especialmente aquellas relacionadas
+con la dispersión de información y el seguimiento
+manual de las actividades administrativas.
+
+\subsection{Usuarios beneficiarios}
+
+Los principales usuarios beneficiarios
+propuestos para FabroArriendos son:
+
+\begin{itemize}
+
+    \item \textbf{Propietaria:}
+    responsable de la administración de los
+    inmuebles, contratos, pagos y habitaciones.
+
+    \item \textbf{Arrendatarios:}
+    personas que ocupan las habitaciones y
+    requieren consultar información relacionada
+    con sus obligaciones y comunicar necesidades
+    de mantenimiento.
+
+    \item \textbf{Personal de mantenimiento:}
+    personal encargado de atender daños,
+    reparaciones y otras necesidades de los
+    inmuebles, cuando corresponda.
+
+\end{itemize}
+
+La participación de cada tipo de usuario dentro
+del sistema será precisada durante el análisis
+y la validación de los requisitos.
+
+\subsection{Declaración de visión}
+
+\begin{center}
+\fcolorbox{petroleo}{fondo}{
+\begin{minipage}{0.88\textwidth}
+\vspace{0.2cm}
+
+\textbf{\color{petroleo}Visión de FabroArriendos}
+
+\vspace{0.2cm}
+
+Proporcionar una solución informática que facilite
+la administración de arriendos mediante la
+centralización de información, el seguimiento de
+pagos y contratos, el control de habitaciones y
+la gestión de solicitudes de mantenimiento,
+contribuyendo a una administración más organizada
+y eficiente.
+
+\vspace{0.2cm}
+\end{minipage}
+}
+\end{center}
+
+\subsection{Beneficios esperados}
+
+\begin{itemize}
+
+    \item Reducción del tiempo dedicado a las
+    actividades administrativas.
+
+    \item Mayor organización y disponibilidad
+    de la información del negocio.
+
+    \item Mejor seguimiento de los pagos y
+    vencimientos de contratos.
+
+    \item Consulta actualizada del estado de
+    las habitaciones.
+
+    \item Mejor seguimiento de daños y
+    solicitudes de mantenimiento.
+
+    \item Disponibilidad de información para
+    apoyar la toma de decisiones de la propietaria.
+
+\end{itemize}
+
+Los beneficios mencionados representan resultados
+esperados del proyecto y deberán evaluarse una
+vez que se disponga de una solución funcional.
 
 % ==========================================
 % OBJETIVOS DE NEGOCIO
@@ -366,19 +465,278 @@ el 5 de diciembre de 2026.
 \textbf{Estado:} Metas propuestas, pendientes
 de validación con la propietaria.
 
+\subsection{Evaluación de los objetivos}
+
+Para evaluar el cumplimiento de los objetivos
+de negocio se propone comparar la situación
+actual de la organización con los resultados
+obtenidos durante la utilización del sistema.
+
+En el caso del tiempo administrativo, se dispone
+de una referencia inicial de cuatro a cinco
+horas semanales, obtenida mediante la entrevista
+PI-01. Para los indicadores relacionados con
+pagos y contratos será necesario establecer
+una línea base a partir de los registros
+disponibles.
+
+La evaluación deberá considerar los siguientes
+indicadores:
+
+\begin{itemize}
+
+    \item \textbf{ON-01:} cantidad de horas
+    semanales destinadas a la administración.
+
+    \item \textbf{ON-02:} proporción de pagos
+    recibidos que se encuentran registrados
+    correctamente en el sistema.
+
+    \item \textbf{ON-03:} proporción de contratos
+    activos que se encuentran registrados y
+    actualizados en el sistema.
+
+\end{itemize}
+
 % ==========================================
 % ALCANCE DEL SISTEMA
 % ==========================================
 
 \section{Alcance del sistema}
 
+El alcance inicial de FabroArriendos comprende
+los procesos administrativos relacionados con
+el arrendamiento de habitaciones, considerando
+las necesidades identificadas durante el primer
+contacto con la propietaria.
+
+La delimitación del alcance permite establecer
+qué procesos serán considerados dentro del
+proyecto y cuáles permanecerán fuera de la
+propuesta inicial, evitando incorporar
+funcionalidades que no respondan directamente
+a los problemas identificados.
+
 \subsection{Procesos incluidos}
 
-% Pendiente de desarrollo.
+\begin{longtable}{|p{1.5cm}|p{4cm}|p{8.5cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Proceso}} &
+\textcolor{white}{\textbf{Descripción}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Proceso}} &
+\textcolor{white}{\textbf{Descripción}} \\ \hline
+\endhead
+
+AL-01 &
+Gestión de inmuebles &
+Registro, consulta y actualización de las
+propiedades administradas por la propietaria.
+\\ \hline
+
+AL-02 &
+Gestión de habitaciones &
+Administración de las habitaciones y consulta
+de su estado de disponibilidad u ocupación.
+\\ \hline
+
+AL-03 &
+Gestión de arrendatarios &
+Registro y actualización de la información
+necesaria para administrar los arrendamientos.
+\\ \hline
+
+AL-04 &
+Gestión de contratos &
+Registro y seguimiento de contratos,
+incluyendo sus fechas de inicio,
+finalización y estado. \\ \hline
+
+AL-05 &
+Gestión de pagos &
+Registro y consulta de pagos de arriendo,
+obligaciones pendientes e historial de pagos.
+\\ \hline
+
+AL-06 &
+Gestión de mantenimiento &
+Registro y seguimiento de daños, solicitudes
+de reparación y estado de atención.
+\\ \hline
+
+AL-07 &
+Consulta de información &
+Visualización de información administrativa
+relacionada con habitaciones, contratos,
+pagos y mantenimiento. \\ \hline
+
+AL-08 &
+Gestión de acceso &
+Identificación de usuarios y delimitación
+del acceso a la información de acuerdo con
+sus responsabilidades. \\ \hline
+
+\caption{Procesos incluidos en el alcance
+inicial de FabroArriendos.}
+\label{tab:alcance-incluido}
+
+\end{longtable}
 
 \subsection{Procesos excluidos}
 
-% Pendiente de desarrollo.
+Para mantener una delimitación adecuada del
+proyecto, se propone excluir inicialmente los
+siguientes procesos:
+
+\begin{longtable}{|p{1.5cm}|p{4cm}|p{8.5cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Proceso excluido}} &
+\textcolor{white}{\textbf{Justificación}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Proceso excluido}} &
+\textcolor{white}{\textbf{Justificación}} \\ \hline
+\endhead
+
+EX-01 &
+Compraventa de inmuebles &
+El proyecto se encuentra orientado a la
+administración de arriendos y no a la
+comercialización de propiedades.
+\\ \hline
+
+EX-02 &
+Contabilidad empresarial completa &
+El sistema se limitará al seguimiento de
+pagos y obligaciones relacionadas con los
+arrendamientos. \\ \hline
+
+EX-03 &
+Procesamiento de pagos bancarios &
+Se contempla el registro administrativo de
+pagos, sin realizar transferencias ni
+procesar transacciones directamente.
+\\ \hline
+
+EX-04 &
+Facturación electrónica &
+No se contempla la integración con plataformas
+tributarias dentro del alcance inicial.
+\\ \hline
+
+EX-05 &
+Ejecución de reparaciones &
+El sistema permitirá registrar y realizar
+seguimiento de solicitudes, pero no
+ejecutará físicamente las reparaciones.
+\\ \hline
+
+EX-06 &
+Control físico de acceso &
+No se incluirá la integración con cerraduras
+electrónicas, cámaras ni otros dispositivos
+de seguridad física. \\ \hline
+
+\caption{Procesos excluidos del alcance
+inicial de FabroArriendos.}
+\label{tab:alcance-excluido}
+
+\end{longtable}
+
+\subsection{Límite del sistema}
+
+FabroArriendos se delimita como una herramienta
+de apoyo a la administración de inmuebles y
+arrendamientos. Su responsabilidad comprende
+el tratamiento de la información relacionada
+con los procesos incluidos, desde su registro
+hasta su consulta y actualización.
+
+Las actividades físicas, financieras externas
+y aquellas que requieran intervención directa
+de terceros permanecerán fuera de la
+responsabilidad del sistema, salvo que
+posteriormente se apruebe una modificación
+formal del alcance.
+
+\subsection{Trazabilidad del alcance}
+
+La siguiente tabla relaciona los problemas
+identificados con los procesos propuestos y
+los objetivos de negocio asociados.
+
+\begin{longtable}{
+|p{1.8cm}|p{6.1cm}|p{3.2cm}|p{2.5cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Problema}} &
+\textcolor{white}{\textbf{Proceso relacionado}} &
+\textcolor{white}{\textbf{Alcance}} &
+\textcolor{white}{\textbf{Objetivo}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Problema}} &
+\textcolor{white}{\textbf{Proceso relacionado}} &
+\textcolor{white}{\textbf{Alcance}} &
+\textcolor{white}{\textbf{Objetivo}} \\ \hline
+\endhead
+
+PR-01 &
+Centralización y consulta de información &
+AL-01 a AL-08 &
+ON-01 \\ \hline
+
+PR-02 &
+Gestión de pagos &
+AL-05 &
+ON-02 \\ \hline
+
+PR-03 &
+Gestión de habitaciones &
+AL-02 &
+ON-01 \\ \hline
+
+PR-04 &
+Gestión de contratos &
+AL-04 &
+ON-03 \\ \hline
+
+PR-05 &
+Gestión de mantenimiento &
+AL-06 &
+ON-01 \\ \hline
+
+PR-06 &
+Organización de los procesos administrativos &
+AL-01 a AL-08 &
+ON-01 \\ \hline
+
+\caption{Trazabilidad entre problemas,
+alcance y objetivos de negocio.}
+\label{tab:trazabilidad-alcance}
+
+\end{longtable}
+
+\noindent
+\textbf{Estado:} El alcance presentado constituye
+una propuesta inicial del proyecto, sujeta a
+validación con las partes interesadas.
 
 % ==========================================
 % RESTRICCIONES DEL PROYECTO
@@ -386,13 +744,130 @@ de validación con la propietaria.
 
 \section{Restricciones del proyecto}
 
-% Pendiente de desarrollo.
+El desarrollo de FabroArriendos se encuentra
+condicionado por factores académicos,
+organizacionales, técnicos y relacionados con
+la protección de la información.
+
+Estas restricciones deberán considerarse durante
+la planificación, el levantamiento de requisitos,
+el diseño y la evaluación del proyecto.
+
+\begin{longtable}{|p{1.5cm}|p{4cm}|p{8.5cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Restricción}} &
+\textcolor{white}{\textbf{Descripción}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Restricción}} &
+\textcolor{white}{\textbf{Descripción}} \\ \hline
+\endhead
+
+RE-01 &
+Tiempo académico &
+Las actividades deberán desarrollarse dentro
+de los plazos establecidos para el Proyecto
+Fin de Curso de Ingeniería de Requerimientos.
+\\ \hline
+
+RE-02 &
+Recursos humanos &
+El proyecto será desarrollado por los cuatro
+integrantes del equipo ACNV-Fabro-Arriendos,
+considerando la distribución de responsabilidades.
+\\ \hline
+
+RE-03 &
+Disponibilidad de participantes &
+Las actividades de elicitación y validación
+dependerán de la disponibilidad de la propietaria
+y de las demás partes interesadas.
+\\ \hline
+
+RE-04 &
+Protección de información &
+Los datos personales y documentos sensibles
+obtenidos durante el proyecto deberán mantenerse
+bajo acceso autorizado.
+\\ \hline
+
+RE-05 &
+Disponibilidad de registros &
+El análisis de la información histórica
+dependerá de los documentos y registros que
+la propietaria autorice consultar.
+\\ \hline
+
+RE-06 &
+Delimitación del alcance &
+Las funcionalidades deberán mantenerse dentro
+del alcance definido. Las modificaciones
+posteriores deberán justificarse y documentarse.
+\\ \hline
+
+RE-07 &
+Documentación técnica &
+Los entregables deberán conservarse en el
+repositorio del equipo, utilizando LaTeX,
+control de versiones y formatos reproducibles.
+\\ \hline
+
+\caption{Restricciones identificadas para
+el proyecto FabroArriendos.}
+\label{tab:restricciones}
+
+\end{longtable}
+
+\subsection{Supuestos del proyecto}
+
+Para la planificación inicial se consideran
+los siguientes supuestos, los cuales deberán
+ser confirmados durante la ejecución del proyecto:
+
+\begin{itemize}
+
+    \item La propietaria podrá participar en
+    actividades posteriores de validación.
+
+    \item Los usuarios dispondrán de dispositivos
+    adecuados para acceder a la solución propuesta.
+
+    \item La información necesaria para el
+    registro inicial podrá recopilarse con la
+    autorización correspondiente.
+
+    \item La propietaria podrá adoptar un proceso
+    de administración apoyado por herramientas
+    digitales.
+
+\end{itemize}
+
+En caso de que alguno de estos supuestos no
+se cumpla, el equipo deberá evaluar su impacto
+en el alcance, los requisitos y la planificación
+del proyecto.
 
 % ==========================================
 % APORTES DE LOS DEMÁS INTEGRANTES
 % ==========================================
 
-% Los apartados restantes se integrarán con los
-% aportes de Anderson, Erick y David.
+% Anderson Naranjo:
+% Plan de elicitación e instrumentos.
+
+% Erick Alvia:
+% Identificación y análisis de partes interesadas
+% y perspectivas.
+
+% David Vaca:
+% Diagrama de contexto y gestión del proyecto.
+
+% Los apartados restantes serán integrados
+% conforme se desarrollen los aportes del equipo.
 
 \end{document}
