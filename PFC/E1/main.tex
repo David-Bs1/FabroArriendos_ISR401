@@ -1058,13 +1058,130 @@ actividades pendientes se actualizarán únicamente
 cuando estas sean ejecutadas y cuenten con evidencias
 que las respalden.
 
+
+% ==========================================
+% Identificacion y Analisis de Partes Interesadas 
+% ==========================================
+\section{Identificación y análisis de partes interesadas}
+\label{sec:interesados}
+
+\subsection{Método, fuentes y límites del análisis}
+
+Se identifican las partes interesadas de \textbf{FabroArriendos} considerando su relación con los procesos incluidos en el alcance AL-01 a AL-08, su capacidad de influir en decisiones y sus necesidades de información. La identificación se apoya en las entrevistas \textbf{PI-01}, \textbf{PI-02} y \textbf{AT-01}, además de la caracterización del proyecto y sus restricciones. Conforme a ISO/IEC/IEEE 29148:2018 y al \emph{BABOK Guide} (IIBA, 2015), la identificación de interesados no se limita a los usuarios que operarán el sistema: incluye actores que participan, condicionan o evalúan su ciclo de vida.
+
+\subsection{Registro de partes interesadas}
+
+Se emplea la siguiente escala ordinal: \textbf{poder} (alto: influye directamente en alcance, aceptación o acceso a información; medio: puede afectar procesos específicos; bajo: aporta necesidades sin autoridad decisoria); \textbf{interés} (alto, medio o bajo); y \textbf{disponibilidad} (entrevistado, por contactar o por confirmar). El poder se evalúa respecto al \emph{proyecto académico}, no como jerarquía social.
+
+\begingroup\small
+\begin{longtable}{|p{1.05cm}|p{3.05cm}|p{4.1cm}|p{1.3cm}|p{1.4cm}|p{2.35cm}|}
+\hline
+\rowcolor{petroleo}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Interesado / rol}} & \textcolor{white}{\textbf{Interés principal}} & \textcolor{white}{\textbf{Poder}} & \textcolor{white}{\textbf{Interés}} & \textcolor{white}{\textbf{Estado}} \\ \hline
+\endfirsthead
+\hline\rowcolor{petroleo}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Interesado / rol}} & \textcolor{white}{\textbf{Interés principal}} & \textcolor{white}{\textbf{Poder}} & \textcolor{white}{\textbf{Interés}} & \textcolor{white}{\textbf{Estado}} \\ \hline
+\endhead
+ST-01 & Propietaria de referencia (PI-01) & Ordenar pagos, contratos, habitaciones y reparaciones; reducir esfuerzo administrativo. & Alto & Alto & Entrevistada; nueva sesión por confirmar. \\ \hline
+ST-02 & Segunda propietaria (PI-02) & Registrar cobros, servicios básicos, contratos y mantenimiento según su propio proceso. & Medio & Alto & Entrevistada; nueva sesión por confirmar. \\ \hline
+ST-03 & Arrendatario entrevistado (AT-01) & Información transparente de alojamientos, comprobantes y comunicación. & Bajo & Alto & Entrevistado; nueva sesión por confirmar. \\ \hline
+ST-04 & Estudiantes que buscan alojamiento & Conocer precios, ubicación, disponibilidad y condiciones confiables. & Bajo & Alto & Por contactar; clase propuesta. \\ \hline
+ST-05 & Familiares o administradores delegados & Gestionar operaciones autorizadas ante ausencia del propietario. & Medio & Medio & Por contactar; rol mencionado en PI-02. \\ \hline
+ST-06 & Personal de mantenimiento / técnicos & Recibir y coordinar reparaciones y conocer solicitudes pendientes. & Bajo & Medio & Por contactar; rol mencionado en PI-01. \\ \hline
+ST-07 & Equipo Desarrollo-Fabro-Arriendos & Elicitar, especificar, validar y entregar productos académicos consistentes. & Alto & Alto & Participación confirmada por el equipo. \\ \hline
+ST-08 & Docente de Ingeniería de Requerimientos & Evaluar conformidad de entregables, evidencia y calidad metodológica. & Alto & Alto & Acceso académico; reuniones por acordar. \\ \hline
+ST-09 & Representantes institucionales UTEQ (potenciales) & Condiciones para eventual difusión o colaboración institucional. & Medio & Bajo & No contactados; rol condicionado a colaboración formal. \\ \hline
+\caption{Registro preliminar de nueve partes interesadas de FabroArriendos.}\label{tab:stakeholders-registro}
+\end{longtable}
+\endgroup
+
+\subsection{Matriz poder--interés}
+
+La matriz clasifica el \emph{nivel de poder} y el \emph{nivel de interés} para definir el esfuerzo de participación que se llevara a cabo. Para esta representación, los valores \emph{medio} y \emph{alto} de poder se distinguen en el registro anterior; únicamente \emph{alto} se considera poder alto en la matriz. En interés, \emph{alto} corresponde al eje alto y los niveles medio y bajo se ubican en el eje bajo. Esta regla simplifica la visualización sin sustituir como tal la evaluación individual.
+
+\begin{table}[htbp]\centering\small
+\begin{tabularx}{\textwidth}{|p{2.35cm}|X|X|}
+\hline
+\rowcolor{petroleo} & \textcolor{white}{\textbf{Interés bajo / medio}} & \textcolor{white}{\textbf{Interés alto}} \\ \hline
+\textbf{Poder alto} & \emph{Mantener satisfechos}. No se identifican actores en este cuadrante por ahora. & \emph{Gestionar de cerca}: ST-01, ST-07, ST-08. \\ \hline
+\textbf{Poder medio / bajo} & \emph{Supervisar y consultar según necesidad}: ST-05, ST-06, ST-09. & \emph{Mantener informados e involucrar}: ST-02, ST-03, ST-04. \\ \hline
+\end{tabularx}
+\caption{Matriz poder--interés preliminar. Los cuadrantes representan decisiones de participación, no resultados de encuesta.}\label{tab:poder-interes}
+\end{table}
+
+ST-01, ST-07 y ST-08 requieren participación frecuente porque influyen en el alcance, la validación o la aceptación académica. ST-02, ST-03 y ST-04 deben aportar escenarios y validar que la solución no se limite a una sola perspectiva. ST-05, ST-06 y ST-09 deben consultarse al analizar permisos, mantenimiento y posibles vínculos institucionales; la participación de ST-09 no implica aval ni patrocinio de UTEQ.
+
+\subsection{Estrategias de participación y disponibilidad}
+
+\begingroup\small
+\begin{longtable}{|p{1.1cm}|p{4.65cm}|p{4.35cm}|p{3.3cm}|}
+\hline
+\rowcolor{petroleo}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Estrategia}} & \textcolor{white}{\textbf{Interacción / producto}} & \textcolor{white}{\textbf{Frecuencia propuesta}} \\ \hline
+\endfirsthead
+\hline\rowcolor{petroleo}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Estrategia}} & \textcolor{white}{\textbf{Interacción / producto}} & \textcolor{white}{\textbf{Frecuencia propuesta}} \\ \hline
+\endhead
+ST-01 & Gestionar de cerca; verificar prioridades y casos críticos. & Revisión breve del mapa de procesos, borrador de requisitos y objetivos ON-01 a ON-03. & Una sesión de validación cuando esté disponible. \\ \hline
+ST-02 & Contrastar variantes de operación sin generalizar PI-01. & Confirmación asincrónica de pagos, garantías, servicios y mantenimiento. & Una consulta de contraste. \\ \hline
+ST-03 & Mantener informado y contrastar necesidades de búsqueda y pagos. & Revisión de escenarios, claridad de anuncios y comprobantes. & Una consulta de validación. \\ \hline
+ST-04 & Captar experiencias distintas y validar cobertura estudiantil. & Encuesta breve o entrevista voluntaria con consentimiento. & Durante el siguiente ciclo de elicitación. \\ \hline
+ST-05 & Consultar permisos y responsabilidades delegadas. & Preguntas focalizadas y confirmación del flujo de autorizaciones. & Cuando se modelen roles. \\ \hline
+ST-06 & Consultar coordinación y seguimiento de reparaciones. & Revisión de un escenario de incidencia y estados de atención. & Durante el modelado de mantenimiento. \\ \hline
+ST-07 & Coordinar y documentar decisiones, fuentes y cambios. & Reunión de equipo, acta, repositorio y control de versiones. & Semanal durante el período académico. \\ \hline
+ST-08 & Mantener alineación con la rúbrica y validar entregables. & Revisión de alcance, estructura y criterios de evaluación. & En hitos de entrega o tutoría. \\ \hline
+ST-09 & Mantener informado solo si se busca colaboración institucional. & Solicitud formal de orientación o difusión, sin acceso a datos personales. & Condicionada a decisión del equipo. \\ \hline
+\caption{Estrategias de participación propuestas y sujetas a disponibilidad.}\label{tab:participacion}
+\end{longtable}
+\endgroup
+
+\subsection{Riesgos y acciones pendientes}
+
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Sesgo de muestra:} las tres entrevistas no representan a todos los estudiantes y propietarios de Quevedo. Se requieren más perfiles o se debe declarar esta limitación al validar requisitos.
+    \item \textbf{Disponibilidad:} las fechas académicas han limitado el contacto. Se priorizarán validaciones cortas y asincrónicas, sin asumir que los entrevistados volverán a participar.
+    \item \textbf{Roles sin entrevistar:} ST-04 a ST-06 requieren contraste; su inclusión en el registro no demuestra aceptación del sistema.
+    \item \textbf{Permisos y privacidad:} no deben circular cédulas, teléfonos ni datos contractuales reales sin autorización y salvaguardas.
+\end{itemize}
+
+\section{Ocho perspectivas del contexto del sistema}
+\label{sec:perspectivas}
+
+Para analizar el contexto de FabroArriendos se adopta una \textbf{clasificación de trabajo de ocho perspectivas complementarias}. Esta agrupación es una decisión analítica del equipo y \textbf{no se presenta como una lista obligatoria o literal de ocho perspectivas definida por ISO/IEC/IEEE 29148}. Su propósito es examinar el entorno de operación, los actores, las restricciones y los posibles requisitos antes de cerrar la especificación.
+
+\begingroup\small
+\begin{longtable}{|p{0.95cm}|p{2.85cm}|p{4.5cm}|p{4.45cm}|}
+\hline
+\rowcolor{petroleo}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Perspectiva}} & \textcolor{white}{\textbf{Contexto identificado}} & \textcolor{white}{\textbf{Implicación para requisitos / validación}} \\ \hline
+\endfirsthead
+\hline\rowcolor{petroleo}\textcolor{white}{\textbf{ID}} & \textcolor{white}{\textbf{Perspectiva}} & \textcolor{white}{\textbf{Contexto identificado}} & \textcolor{white}{\textbf{Implicación para requisitos / validación}} \\ \hline
+\endhead
+PC-01 & Negocio y objetivos & PI-01 administra dos inmuebles con unas diez habitaciones; reporta carga administrativa y registros dispersos. & Priorizar AL-01, AL-02, AL-05 y AL-07; contrastar las metas ON-01 a ON-03. \\ \hline
+PC-02 & Usuarios y experiencia de uso & AT-01 prioriza precio, ubicación, claridad de anuncios y comprobantes; PI-02 prefiere comunicación por llamadas o mensajes. & Analizar perfiles, facilidad de uso y acceso desde dispositivos; comprobar si la consulta pública de alojamientos se incorpora al alcance. \\ \hline
+PC-03 & Procesos operativos & Contratos, cambios de ocupación, cobros y reportes se tramitan con cuadernos, documentos y mensajería. & Modelar flujos, responsables, estados, excepciones y trazabilidad de pagos y reparaciones (AL-02 a AL-06). \\ \hline
+PC-04 & Información y calidad de datos & Se utilizan documentos físicos, fotografías, comprobantes y anotaciones con posibles desactualizaciones. & Definir entidades, integridad, actualización, respaldo, auditoría y acceso a información (AL-03 a AL-08). \\ \hline
+PC-05 & Tecnología e integración & Se usan WhatsApp, redes sociales y transferencias bancarias; la plataforma web o móvil aún no está elegida. & Investigar conectividad, dispositivos y alfabetización digital; distinguir registro de pagos de procesamiento bancario (EX-03). \\ \hline
+PC-06 & Marco legal y privacidad & Contratos, datos identificativos y comprobantes pueden contener información personal. & Definir minimización, permisos, conservación de datos y medidas de protección; contrastar obligaciones aplicables antes del diseño. \\ \hline
+PC-07 & Entorno territorial y socioeconómico & El estudio se centra en Quevedo y zonas de interés estudiantil; AT-01 menciona costo, seguridad y distancia respecto a UTEQ. & Estudiar filtros de precios y ubicación solo si se amplía el alcance administrativo actual; no generalizar hallazgos a todo el cantón. \\ \hline
+PC-08 & Contexto académico y del proyecto & Cuatro integrantes, entrega documental principal, prototipo opcional y disponibilidad limitada de entrevistados. & Mantener alcance verificable, fuentes trazables, validaciones realizables y gestión de cambios en LaTeX/Git (RE-01 a RE-07). \\ \hline
+\caption{Ocho perspectivas analíticas del contexto de FabroArriendos.}\label{tab:ocho-perspectivas}
+\end{longtable}
+\endgroup
+
+\subsection{Hallazgo de coherencia del alcance}
+
+La descripción previa del proyecto contemplaba dos vertientes: \textbf{búsqueda de alojamiento para estudiantes} y \textbf{administración para arrendadores}. Sin embargo, el alcance vigente de este documento (AL-01 a AL-08) se concentra en la administración de inmuebles y no contempla expresamente anuncios públicos, búsquedas, filtros o comparación entre propiedades. AT-01 sí identifica necesidades vinculadas con esa vertiente. Por tanto, el equipo deberá \textbf{decidir y registrar formalmente} si amplía el alcance o si reserva la búsqueda pública para una versión futura; no corresponde incorporarla tácitamente como requisito aprobado.
+
+\newpage
+\noindent\textbf{Referencias metodológicas:}
+\begin{enumerate}[leftmargin=*]
+  \item ISO, IEC y IEEE. (2018). \emph{ISO/IEC/IEEE 29148:2018: Systems and software engineering---Life cycle processes---Requirements engineering}. International Organization for Standardization. \url{https://www.iso.org/standard/72089.html}.
+  \item International Institute of Business Analysis. (2015). \emph{A Guide to the Business Analysis Body of Knowledge (BABOK Guide)}, versión 3. IIBA. \url{https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/}.
+  \item Mendelow, A. L. (1981). \emph{Environmental Scanning: The Impact of the Stakeholder Concept}. Proceedings of the Second International Conference on Information Systems, Cambridge, MA, pp. 407--418. [Referencia histórica de la matriz poder--interés].
+\end{enumerate}
+
+
+
 % ==========================================
 % APORTES DE LOS DEMÁS INTEGRANTES
 % ==========================================
 
-% Erick Alvia:
-% Identificación y análisis de partes interesadas
-% y perspectivas.
 
 % David Vaca:
 % Diagrama de contexto y gestión del proyecto.
