@@ -1644,8 +1644,206 @@ Estado & Candidato pendiente de validación
 
 \subsubsection{Módulo de inmuebles y arrendamientos}
 
-% Anderson Naranjo:
-% Incorporar los requisitos RF-05 a RF-08.
+% ==========================================
+% RF-05
+% ==========================================
+
+\paragraph{RF-05 -- Registrar habitaciones}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-05 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+registrar las habitaciones de cada inmueble
+junto con su estado de ocupación.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgo & H-02 \\ \hline
+
+Intervalo & 05:39--06:13 \\ \hline
+
+Verificación &
+Registrar una habitación asociada a un inmueble
+y comprobar que pueda consultarse posteriormente
+con su estado de ocupación.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Anderson Naranjo \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+Los datos específicos que se registrarán para cada
+habitación, como su forma de identificación u otras
+características, no fueron precisados en la entrevista
+PI-01 y quedan pendientes de validación con la
+propietaria.
+
+% ==========================================
+% RF-06
+% ==========================================
+
+\paragraph{RF-06 -- Actualizar la disponibilidad de habitaciones}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-06 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+actualizar el estado de ocupación de cada
+habitación, de modo que la información sobre
+su disponibilidad se mantenga vigente.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgo & H-02 \\ \hline
+
+Intervalo & 05:39--06:13 \\ \hline
+
+Verificación &
+Cambiar el estado de una habitación de disponible
+a ocupada, y viceversa, y comprobar que el nuevo
+estado se refleje en las consultas posteriores.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Anderson Naranjo \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+Los estados adicionales que pudieran requerirse,
+además de disponible y ocupada, deberán definirse
+durante la validación del requisito.
+
+% ==========================================
+% RF-07
+% ==========================================
+
+\paragraph{RF-07 -- Consultar habitaciones disponibles}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-07 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+consultar las habitaciones disponibles de
+cada inmueble, a partir de su estado de
+ocupación registrado.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgo & H-02 \\ \hline
+
+Intervalo & 05:39--06:13 \\ \hline
+
+Verificación &
+Registrar habitaciones con distintos estados
+y comprobar que la consulta muestre únicamente
+aquellas cuyo estado sea disponible.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Anderson Naranjo \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% RF-08
+% ==========================================
+
+\paragraph{RF-08 -- Programar visitas de interesados}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & RF-08 \\ \hline
+
+Descripción &
+El sistema deberá permitir a la propietaria
+programar visitas de personas interesadas en
+arrendar una habitación, indicando la fecha y
+la hora de la visita y la habitación relacionada.
+\\ \hline
+
+Fuente & Entrevista PI-01 \\ \hline
+
+Hallazgo & H-03 \\ \hline
+
+Intervalo & 06:19--07:16 \\ \hline
+
+Verificación &
+Programar una visita y comprobar que pueda
+consultarse posteriormente con su fecha, hora
+y habitación relacionada.
+\\ \hline
+
+Prioridad & Pendiente de clasificación MoSCoW
+\\ \hline
+
+Responsable & Anderson Naranjo \\ \hline
+
+Estado & Candidato pendiente de validación
+\\ \hline
+
+\end{tabularx}
+
+Los siguientes aspectos constituyen propuestas
+del equipo y no se consideran funcionalidades
+confirmadas por la entrevista PI-01; quedan
+pendientes de validación con la propietaria:
+
+\begin{itemize}
+
+    \item Los estados que podrá tener una visita.
+
+    \item Las advertencias ante visitas programadas
+    en horarios coincidentes y cualquier regla
+    asociada a dichos conflictos de horario.
+
+    \item Los datos de contacto de la persona
+    interesada que sea necesario registrar,
+    considerando la protección de los datos
+    personales.
+
+\end{itemize}
 
 \subsubsection{Módulo de mantenimiento}
 
@@ -1712,6 +1910,30 @@ PI-01 &
 H-12, H-13 &
 16:20--16:26 y 17:01--17:23 \\ \hline
 
+RF-05 &
+Registrar habitaciones &
+PI-01 &
+H-02 &
+05:39--06:13 \\ \hline
+
+RF-06 &
+Actualizar la disponibilidad de habitaciones &
+PI-01 &
+H-02 &
+05:39--06:13 \\ \hline
+
+RF-07 &
+Consultar habitaciones disponibles &
+PI-01 &
+H-02 &
+05:39--06:13 \\ \hline
+
+RF-08 &
+Programar visitas de interesados &
+PI-01 &
+H-03 &
+06:19--07:16 \\ \hline
+
 \end{longtable}
 
 La matriz de trazabilidad deberá ampliarse
@@ -1722,7 +1944,6 @@ actividades complementarias.
 
 % ==========================================
 % ANÁLISIS DE REQUISITOS
-% Responsable: Anderson
 % ==========================================
 
 \section{Análisis de requisitos}

@@ -15,6 +15,10 @@
 | RF-02 | Consultar obligaciones pendientes | PI-01 | H-13 | 16:33–16:52 |
 | RF-03 | Generar recordatorios de pago | PI-01 | H-06, H-12 | 09:39–10:25 y 16:20–16:26 |
 | RF-04 | Consultar historial de pagos | PI-01 | H-12, H-13 | 16:20–16:26 y 17:01–17:23 |
+| RF-05 | Registrar habitaciones | PI-01 | H-02 | 05:39–06:13 |
+| RF-06 | Actualizar la disponibilidad de habitaciones | PI-01 | H-02 | 05:39–06:13 |
+| RF-07 | Consultar habitaciones disponibles | PI-01 | H-02 | 05:39–06:13 |
+| RF-08 | Programar visitas de interesados | PI-01 | H-03 | 06:19–07:16 |
 
 ## Fuente de información
 
