@@ -2489,9 +2489,468 @@ definirse con la propietaria.
 
 \subsection{Dependencias entre requisitos}
 
+Se analizaron las relaciones entre los requisitos
+RF-01 a RF-08. Se registran únicamente las
+dependencias que se desprenden de la redacción de
+los requisitos, y se consideran dos tipos:
+
+\begin{itemize}
+
+    \item \textbf{Precedencia:} un requisito solo puede
+    ejecutarse sobre elementos registrados mediante
+    otro requisito.
+
+    \item \textbf{Datos:} un requisito utiliza
+    información registrada o actualizada por otro.
+
+\end{itemize}
+
+{\small
+\begin{longtable}{|p{1.1cm}|p{1.9cm}|p{2.0cm}|p{3.3cm}|p{2.9cm}|p{2.1cm}|}
+
+\caption{Dependencias entre los requisitos RF-01 a RF-08.}
+\label{tab:dependencias}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Relación}} &
+\textcolor{white}{\textbf{Tipo}} &
+\textcolor{white}{\textbf{Justificación}} &
+\textcolor{white}{\textbf{Efecto}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Relación}} &
+\textcolor{white}{\textbf{Tipo}} &
+\textcolor{white}{\textbf{Justificación}} &
+\textcolor{white}{\textbf{Efecto}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+\endhead
+
+DP-01 &
+RF-04 depende de RF-01 &
+Datos &
+RF-04 consulta el historial de los pagos
+registrados, que son los registrados mediante
+RF-01. &
+El historial solo será completo si todos los
+pagos se registran. &
+Identificada \\ \hline
+
+DP-02 &
+RF-06 depende de RF-05 &
+Precedencia &
+RF-06 actualiza el estado de ocupación de
+habitaciones que RF-05 registra junto con
+dicho estado. &
+RF-05 debe implementarse antes que RF-06. &
+Identificada \\ \hline
+
+DP-03 &
+RF-07 depende de RF-05 y RF-06 &
+Datos &
+RF-07 consulta el estado de ocupación
+registrado, que se establece mediante RF-05
+y se actualiza mediante RF-06. &
+La exactitud de la consulta depende de que
+los estados se actualicen. &
+Identificada \\ \hline
+
+DP-04 &
+RF-08 depende de RF-05 &
+Precedencia &
+RF-08 asocia cada visita con una habitación,
+cuyo registro corresponde a RF-05. &
+RF-05 debe implementarse antes que RF-08. &
+Identificada \\ \hline
+
+\end{longtable}
+}
+
+Las dependencias se consideran identificadas porque
+se desprenden de la redacción de los requisitos; su
+vigencia queda sujeta a la validación de los propios
+requisitos. Por otra parte, se observa lo siguiente:
+
+\begin{itemize}
+
+    \item \textbf{Registro de obligaciones no
+    especificado:} RF-02 consulta obligaciones de pago
+    con su valor adeudado y su fecha de vencimiento, y
+    RF-03 genera recordatorios de dichas obligaciones.
+    RF-01 registra pagos realizados, no obligaciones,
+    por lo que no constituye la fuente de esa
+    información. Ninguno de los requisitos RF-01 a
+    RF-08 especifica el registro de obligaciones de
+    pago.
+
+    \item \textbf{Regla de negocio pendiente:} no está
+    definido si un pago registrado mediante RF-01
+    modifica la condición de pendiente de una
+    obligación, ni de qué forma. Por ello, la relación
+    de RF-02 y RF-03 con RF-01 no se registra como
+    dependencia hasta que dicha regla se confirme.
+
+    \item RF-02 y RF-03 no dependen entre sí, pero
+    utilizan la misma información sobre obligaciones
+    pendientes y deberán aplicar un mismo criterio
+    para determinar dicha condición.
+
+    \item No se identificó una dependencia justificable
+    entre los requisitos de pagos (RF-01 a RF-04) y los
+    de habitaciones y visitas (RF-05 a RF-08). La
+    relación entre RF-08 y RF-07 depende de la
+    ambigüedad AM-01.
+
+\end{itemize}
+
 \subsection{Análisis de completitud}
 
+Se evaluó si cada requisito define su actor, sus
+datos, sus condiciones y su criterio de verificación.
+Se considera suficientemente especificado el requisito
+que puede implementarse y verificarse sin definir
+nuevas reglas de negocio ni elementos cuyo registro
+no esté especificado; en caso contrario, requiere
+aclaración. En todos los casos el actor es la
+propietaria.
+
+{\small
+\begin{longtable}{|p{1.2cm}|p{4.6cm}|p{5.0cm}|p{2.4cm}|}
+
+\caption{Completitud de los requisitos RF-01 a RF-08.}
+\label{tab:completitud}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{RF}} &
+\textcolor{white}{\textbf{Información disponible}} &
+\textcolor{white}{\textbf{Información faltante o pendiente}} &
+\textcolor{white}{\textbf{Valoración}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{RF}} &
+\textcolor{white}{\textbf{Información disponible}} &
+\textcolor{white}{\textbf{Información faltante o pendiente}} &
+\textcolor{white}{\textbf{Valoración}} \\ \hline
+\endhead
+
+RF-01 &
+Valor, fecha, período y método de pago;
+criterio de verificación definido. &
+Registro de los arrendatarios a los que se
+asocian los pagos; formato del período y
+métodos de pago admitidos; relación entre el
+pago y la obligación que cubre. &
+Requiere aclaración \\ \hline
+
+RF-02 &
+Valor adeudado y fecha de vencimiento;
+criterio de verificación definido. &
+Registro de las obligaciones de pago;
+significado de \emph{pendiente}: por vencer,
+vencida o ambas. &
+Requiere aclaración \\ \hline
+
+RF-03 &
+Recordatorios según la fecha de vencimiento. &
+Registro de las obligaciones de pago; momento,
+destinatario y canal, ya señalados en RF-03;
+condición de aviso que utiliza su criterio de
+verificación; tratamiento de prórrogas (AM-02). &
+Requiere aclaración \\ \hline
+
+RF-04 &
+Fechas, valores y períodos pagados;
+criterio de verificación definido. &
+Registro de los arrendatarios, necesario para
+seleccionar el historial de cada uno; aspectos
+heredados de RF-01 (DP-01). &
+Requiere aclaración \\ \hline
+
+RF-05 &
+Habitación, inmueble y estado de ocupación;
+criterio de verificación definido. &
+Datos específicos de cada habitación, ya
+señalados en RF-05; registro de los inmuebles. &
+Requiere aclaración \\ \hline
+
+RF-06 &
+Estados disponible y ocupada sobre habitaciones
+registradas mediante RF-05; criterio de
+verificación definido. &
+Estados adicionales, ya señalados en RF-06 y
+vinculados con AM-01, que no impiden verificar
+el requisito con los estados actuales. &
+Suficiente \\ \hline
+
+RF-07 &
+Consulta de habitaciones disponibles según su
+estado; criterio de verificación definido. &
+Registro de los inmuebles, necesario para
+realizar la consulta por inmueble. &
+Requiere aclaración \\ \hline
+
+RF-08 &
+Fecha, hora y habitación de la visita;
+criterio de verificación definido. &
+Estados de la visita, advertencias por horarios
+coincidentes y datos de contacto, ya señalados
+en RF-08 (TE-01). &
+Requiere aclaración \\ \hline
+
+\end{longtable}
+}
+
+Los elementos cuyo registro no está especificado
+son los arrendatarios, los inmuebles y las
+obligaciones de pago. El alcance de la entrega 1
+incluye la gestión de inmuebles (AL-01), de
+arrendatarios (AL-03) y de contratos (AL-04). La
+decisión de incorporar estos registros como
+requisitos corresponde al equipo y no forma parte
+de este análisis.
+
+\subsubsection{Cobertura de los hallazgos}
+
+La siguiente tabla contrasta los hallazgos de PI-01
+con los requisitos RF-01 a RF-08. Un hallazgo se
+considera cubierto cuando los requisitos atienden la
+necesidad que describe; parcialmente cubierto, cuando
+atienden solo una parte; y sin cobertura, cuando
+ningún requisito la atiende.
+
+{\small
+\begin{longtable}{|p{1.7cm}|p{2.2cm}|p{2.3cm}|p{6.9cm}|}
+
+\caption{Cobertura de los hallazgos de PI-01 por RF-01 a RF-08.}
+\label{tab:cobertura-hallazgos}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Hallazgo}} &
+\textcolor{white}{\textbf{Requisitos}} &
+\textcolor{white}{\textbf{Cobertura}} &
+\textcolor{white}{\textbf{Justificación}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Hallazgo}} &
+\textcolor{white}{\textbf{Requisitos}} &
+\textcolor{white}{\textbf{Cobertura}} &
+\textcolor{white}{\textbf{Justificación}} \\ \hline
+\endhead
+
+H-01 & -- & Sin cobertura &
+Describe un problema general de dispersión de la
+información que ningún requisito aborda de forma
+específica. \\ \hline
+
+H-02 & RF-05, RF-06, RF-07 & Cubierto &
+Los requisitos permiten registrar, actualizar y
+consultar la disponibilidad de las habitaciones. \\ \hline
+
+H-03 & RF-08 & Parcialmente cubierto &
+RF-08 permite programar visitas, pero la advertencia
+de horarios coincidentes y los estados de la visita
+son propuestas pendientes de validación. La gestión
+de reservas no forma parte de H-03 (AM-01). \\ \hline
+
+H-04 & -- & Sin cobertura &
+Ningún requisito atiende el seguimiento del
+vencimiento de los contratos, ni corresponde, por su
+denominación, a los módulos pendientes. \\ \hline
+
+H-05 & RF-01, RF-04 & Parcialmente cubierto &
+Los requisitos permiten registrar y consultar los
+pagos, pero no especifican cómo se reducirán los
+errores de registro que menciona el hallazgo. \\ \hline
+
+H-06 & RF-03 & Cubierto &
+RF-03 atiende la necesidad de recordatorios, con la
+ambigüedad AM-02 pendiente de resolver. \\ \hline
+
+H-07 & -- & Sin cobertura &
+Por su denominación, correspondería al módulo de
+comunicación y servicios (RF-13 a RF-16), aún no
+incorporado; relacionado con CP-01. \\ \hline
+
+H-08 & -- & Sin cobertura &
+Por su denominación, correspondería al módulo de
+comunicación y servicios (RF-13 a RF-16), aún no
+incorporado. \\ \hline
+
+H-09 & -- & Sin cobertura &
+Por su denominación, correspondería al módulo de
+mantenimiento (RF-09 a RF-12), aún no incorporado. \\ \hline
+
+H-10 & -- & Sin cobertura &
+Por su denominación, correspondería al módulo de
+mantenimiento (RF-09 a RF-12), aún no incorporado. \\ \hline
+
+H-11 & -- & Sin cobertura &
+Describe el tiempo dedicado a la gestión, vinculado
+con el objetivo ON-01 de la entrega 1; no
+corresponde a una función específica. \\ \hline
+
+H-12 & RF-03, RF-04 & Parcialmente cubierto &
+RF-03 atiende los recordatorios de pago y RF-04 el
+historial de pagos; el historial de arrendatarios
+no está cubierto. \\ \hline
+
+H-13 & RF-02, RF-04 & Parcialmente cubierto &
+RF-02 contempla la consulta de las obligaciones y
+RF-04 la de los pagos realizados, pero la fuente de
+información necesaria para conocer los importes y
+las fechas de vencimiento aún no está especificada. \\ \hline
+
+H-14 & -- & Sin cobertura &
+Describe una necesidad potencial cuyo tratamiento
+deberá definirse durante la validación. \\ \hline
+
+\end{longtable}
+}
+
+En síntesis, se encuentran cubiertos H-02 y H-06;
+parcialmente cubiertos, H-03, H-05, H-12 y H-13; y
+sin cobertura, los ocho hallazgos restantes.
+
 \subsection{Verificación de la calidad de los requisitos}
+
+La evaluación utiliza los siete criterios definidos por
+el equipo en la fundamentación conceptual, formulados a
+partir de las características de calidad que propone la
+norma ISO/IEC/IEEE 29148:2018 \cite{ieee29148}; dichos
+criterios no constituyen una transcripción literal de la
+norma. Se agrega el criterio de corrección, característica
+que la norma reconoce para los requisitos individuales.
+Para esta evaluación se distinguen dos criterios
+relacionados:
+
+\begin{itemize}
+
+    \item \textbf{Corrección:} el requisito representa
+    adecuadamente la necesidad de origen.
+
+    \item \textbf{Trazabilidad:} el requisito permite
+    identificar su origen y sus relaciones con otros
+    elementos.
+
+\end{itemize}
+
+{\small
+\begin{longtable}{|p{2.6cm}|p{2.5cm}|p{4.3cm}|p{3.8cm}|}
+
+\caption{Evaluación de la calidad de los requisitos RF-01 a RF-08.}
+\label{tab:calidad}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Criterio}} &
+\textcolor{white}{\textbf{Resultado}} &
+\textcolor{white}{\textbf{Problemas encontrados}} &
+\textcolor{white}{\textbf{Mejora recomendada}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Criterio}} &
+\textcolor{white}{\textbf{Resultado}} &
+\textcolor{white}{\textbf{Problemas encontrados}} &
+\textcolor{white}{\textbf{Mejora recomendada}} \\ \hline
+\endhead
+
+Claridad &
+Cumple en general &
+Los términos \emph{obligación de pago} y
+\emph{estado de ocupación} se utilizan sin
+una definición común. &
+Incorporar un glosario de términos del
+dominio. \\ \hline
+
+Ausencia de ambigüedad &
+Parcial &
+Persisten AM-01 y AM-02, y el término
+\emph{pendiente} de RF-02 admite más de una
+interpretación. &
+Resolver las ambigüedades durante la
+validación. \\ \hline
+
+Completitud &
+Parcial &
+Siete de los ocho requisitos requieren
+aclaración, principalmente porque no se
+especifica el registro de arrendatarios,
+inmuebles y obligaciones de pago. &
+Resolver los aspectos señalados en el análisis
+de completitud. \\ \hline
+
+Consistencia &
+Cumple con observaciones &
+No se identificaron contradicciones entre
+requisitos. RF-02 y RF-03 deben aplicar el
+mismo criterio de obligación pendiente. &
+Definir dicho criterio una sola vez y
+referenciarlo en ambos requisitos. \\ \hline
+
+Viabilidad &
+Sin limitaciones identificadas &
+Los requisitos describen funciones de registro,
+actualización y consulta. La viabilidad de RF-03
+depende del canal de envío, aún no definido. &
+Evaluar la viabilidad del canal cuando se
+defina. \\ \hline
+
+Verificabilidad &
+Cumple con observaciones &
+Todos los requisitos tienen un criterio de
+verificación. El de RF-03 depende de una
+condición de aviso aún no definida. &
+Precisar la condición de aviso y el resultado
+esperado. \\ \hline
+
+Trazabilidad &
+Cumple con observaciones &
+Cada requisito se vincula con hallazgos de PI-01
+en la matriz, que coincide con
+\texttt{MATRIZ\_\allowbreak TRAZABILIDAD.md}. Los
+intervalos provienen de la tabla de hallazgos y no
+fueron contrastados con la grabación durante este
+análisis. No existe aún trazabilidad hacia los
+casos de uso. &
+Verificar los intervalos con la grabación (EV-02)
+y completar la trazabilidad cuando se incorporen
+los casos de uso. \\ \hline
+
+Corrección &
+Pendiente de confirmación &
+Cada requisito responde a una necesidad registrada
+en los hallazgos, y RF-08 separa los aspectos
+confirmados de las propuestas del equipo. Su
+adecuación a las necesidades reales solo podrá
+confirmarse mediante la validación con la
+propietaria. &
+Validar los requisitos candidatos con la
+propietaria. \\ \hline
+
+\end{longtable}
+}
+
+En síntesis, RF-06 se considera suficientemente
+especificado para su condición de candidato, mientras
+que los demás requisitos requieren aclaraciones antes
+de su validación. Las mejoras indicadas constituyen
+recomendaciones del análisis y no modifican los
+requisitos formulados. El análisis de dependencias,
+completitud y calidad deberá ampliarse cuando se
+incorporen los requisitos RF-09 a RF-16.
 
 % ==========================================
 % PRIORIZACIÓN
