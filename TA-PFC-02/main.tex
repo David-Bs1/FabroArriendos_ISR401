@@ -1950,7 +1950,542 @@ actividades complementarias.
 
 \subsection{Identificación de conflictos}
 
+Se revisaron los requisitos funcionales candidatos
+RF-01 a RF-08, los hallazgos de la entrevista PI-01
+y las restricciones definidas en la entrega 1. Los
+resultados se clasifican en cuatro categorías:
+conflictos entre partes interesadas, conflictos entre
+requisitos, ambigüedades y tensiones entre requisitos
+y restricciones.
+
+Se identificó un conflicto reportado entre partes
+interesadas (CP-01). Entre los requisitos formulados
+hasta el momento no se identificaron conflictos
+confirmados, es decir, requisitos cuyo cumplimiento
+simultáneo resulte incompatible. Se identificaron,
+además, dos ambigüedades y una tensión que podrían
+originar conflictos si no se precisan durante la
+validación.
+
+\begin{longtable}{|p{1.5cm}|p{3.6cm}|p{5.2cm}|p{3.4cm}|}
+
+\caption{Conflictos, ambigüedades y tensiones identificados.}
+\label{tab:conflictos}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Elementos}} &
+\textcolor{white}{\textbf{Tipo}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Elementos}} &
+\textcolor{white}{\textbf{Tipo}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+\endhead
+
+CP-01 &
+H-07 &
+Conflicto reportado entre partes interesadas
+sobre la distribución de los costos de servicios
+básicos. &
+Pendiente de validación \\ \hline
+
+AM-01 &
+RF-06, RF-07 y H-03 &
+Ambigüedad sobre las reservas y la disponibilidad
+de las habitaciones. &
+Pendiente de validación \\ \hline
+
+AM-02 &
+RF-03 y H-06 &
+Ambigüedad sobre las fechas que deben considerar
+los recordatorios de pago. &
+Pendiente de validación \\ \hline
+
+TE-01 &
+RF-08 y RE-04 &
+Tensión entre un requisito funcional y una
+restricción de protección de información. &
+Pendiente de validación \\ \hline
+
+\end{longtable}
+
+\noindent
+\textbf{Nota técnica:} con las evidencias disponibles
+solo se ha identificado un conflicto sustentado. El
+análisis deberá ampliarse cuando se disponga de los
+resultados procesados del cuestionario CC-01 y de los
+requisitos RF-13 a RF-16, así como de los demás
+requisitos pendientes de incorporación.
+
+% ==========================================
+% CP-01
+% ==========================================
+
+\subsubsection{CP-01 -- Distribución de los costos de servicios básicos}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & CP-01 \\ \hline
+
+Tipo & Conflicto reportado entre partes
+interesadas. \\ \hline
+
+Elementos involucrados &
+Hallazgo H-07; pregunta P-07 del cuestionario
+CC-01; requisitos RF-13 a RF-16, pendientes de
+formulación. \\ \hline
+
+Evidencia de origen & Entrevista PI-01,
+hallazgo H-07. \\ \hline
+
+Hechos documentados &
+H-07 registra reclamos relacionados con la
+distribución de los costos de servicios básicos.
+El hallazgo no precisa quién realizó los reclamos,
+su frecuencia ni los criterios de distribución
+aplicados o preferidos. La pregunta P-07 de CC-01
+indaga preferencias sobre el cálculo de los
+servicios básicos, y sus resultados aún no están
+disponibles. \\ \hline
+
+Descripción &
+La existencia de reclamos indica una discrepancia
+sobre la forma de distribuir los costos de los
+servicios básicos entre las partes involucradas
+en el arrendamiento. Las posiciones de cada parte
+no se encuentran documentadas. \\ \hline
+
+Impacto para el sistema &
+Si el sistema incorporara un único criterio de
+distribución sin validarlo, el conflicto podría
+trasladarse a la solución y originar nuevos
+reclamos. La definición de RF-13 a RF-16 deberá
+considerar este conflicto. \\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% AM-01
+% ==========================================
+
+\subsubsection{AM-01 -- Reservas y disponibilidad de habitaciones}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & AM-01 \\ \hline
+
+Tipo & Ambigüedad; no constituye un conflicto
+confirmado entre RF-06 y RF-07. \\ \hline
+
+Elementos involucrados &
+RF-06 -- Actualizar la disponibilidad de habitaciones;
+RF-07 -- Consultar habitaciones disponibles;
+hallazgo H-03. \\ \hline
+
+Evidencia de origen & Entrevista PI-01, hallazgos
+H-02 y H-03. \\ \hline
+
+Hechos documentados &
+RF-06 y RF-07 consideran los estados disponible y
+ocupada, y RF-06 deja pendiente la definición de
+otros estados. H-03 registra dificultades para
+coordinar visitas de personas interesadas. Los
+hallazgos registrados no documentan un procedimiento
+de reserva. \\ \hline
+
+Situación analizada &
+No está definido si una habitación puede quedar
+comprometida con una persona interesada antes de
+ser ocupada. Si esa situación existiera, los estados
+actuales no permitirían representarla. \\ \hline
+
+Impacto para el sistema &
+La consulta de habitaciones disponibles podría
+mostrar información inexacta, que es precisamente
+la dificultad registrada en H-02. \\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% AM-02
+% ==========================================
+
+\subsubsection{AM-02 -- Recordatorios y fechas de pago}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & AM-02 \\ \hline
+
+Tipo & Ambigüedad; no se ha confirmado una
+incompatibilidad con RF-03. \\ \hline
+
+Elementos involucrados &
+RF-03 -- Generar recordatorios de pago;
+hallazgo H-06. \\ \hline
+
+Evidencia de origen & Entrevista PI-01, hallazgo
+H-06; pregunta P-06 del cuestionario CC-01. \\ \hline
+
+Hechos documentados &
+RF-03 establece que los recordatorios considerarán
+las fechas de vencimiento de las obligaciones y deja
+pendiente el momento, el destinatario y el canal de
+los avisos. H-06 registra retrasos en los pagos y la
+necesidad de recordatorios. La pregunta P-06 de
+CC-01 indaga preferencias sobre retrasos y prórrogas,
+y sus resultados aún no están disponibles. \\ \hline
+
+Situación analizada &
+RF-03 no especifica si la fecha de vencimiento de
+una obligación puede modificarse, por ejemplo,
+mediante una prórroga. Si las prórrogas existieran
+y no se registraran, los recordatorios podrían
+emitirse con una fecha que ya no está vigente. \\ \hline
+
+Impacto para el sistema &
+Podrían generarse recordatorios innecesarios y
+disminuir la confiabilidad de los avisos. \\ \hline
+
+\end{tabularx}
+
+% ==========================================
+% TE-01
+% ==========================================
+
+\subsubsection{TE-01 -- Información personal y privacidad}
+
+\noindent
+\begin{tabularx}{\textwidth}{|
+>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+
+\hline
+
+Identificador & TE-01 \\ \hline
+
+Tipo & Tensión entre un requisito funcional y una
+restricción del proyecto; no constituye una
+contradicción entre requisitos funcionales. \\ \hline
+
+Elementos involucrados &
+RF-08 -- Programar visitas de interesados;
+RE-04 -- Protección de información. \\ \hline
+
+Evidencia de origen & Entrevista PI-01, hallazgo
+H-03, como origen de RF-08; documento de la
+entrega 1, como origen de RE-04. \\ \hline
+
+Hechos documentados &
+RE-04 establece que los datos personales y los
+documentos sensibles obtenidos durante el proyecto
+deberán mantenerse bajo acceso autorizado. RF-08
+deja pendiente qué datos de contacto de la persona
+interesada será necesario registrar. \\ \hline
+
+Situación analizada &
+Coordinar una visita requiere algún medio de
+contacto con personas que aún no mantienen una
+relación de arrendamiento. RE-04 se formuló para
+la información obtenida durante el proyecto; su
+aplicación a los datos que gestionará el sistema
+es un criterio adoptado por el equipo. \\ \hline
+
+Impacto para el sistema &
+Es necesario definir qué datos se registrarán,
+quién podrá consultarlos y durante cuánto tiempo
+se conservarán. \\ \hline
+
+\end{tabularx}
+
 \subsection{Resolución de conflictos}
+
+Las alternativas y resoluciones que se presentan
+son propuestas del equipo. No han sido aprobadas
+por la propietaria y no modifican los requisitos
+formulados por los demás integrantes.
+
+% ==========================================
+% RESOLUCIÓN CP-01
+% ==========================================
+
+\subsubsection{Resolución de CP-01}
+
+\begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
+
+\caption{Alternativas propuestas para CP-01.}
+\label{tab:alternativas-cp01}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endhead
+
+A1 &
+Registrar únicamente el valor asignado a cada
+arrendatario, calculado fuera del sistema. &
+No impone un criterio de distribución. &
+No permite conocer cómo se obtuvo cada valor. \\ \hline
+
+A2 &
+Permitir configurar el criterio de distribución
+de cada inmueble y mostrar el detalle del cálculo
+a las partes involucradas. &
+Admite distintos criterios y hace visible la forma
+de cálculo. &
+Aumenta la complejidad y requiere identificar los
+criterios admisibles. \\ \hline
+
+A3 &
+Establecer en el sistema un criterio único de
+distribución. &
+Es sencillo y uniforme. &
+Requiere un acuerdo previo sobre el criterio y
+podría mantener la discrepancia. \\ \hline
+
+\end{longtable}
+
+\noindent
+\textbf{Propuesta del equipo:} no seleccionar ninguna
+de las alternativas ni establecer un método de
+distribución hasta contar con la validación
+correspondiente. Se sugiere que los requisitos RF-13
+a RF-16 no fijen un criterio único mientras dicha
+validación esté pendiente.
+
+\noindent
+\textbf{Estado de validación:} pendiente de la
+validación con la propietaria, de los resultados de
+la pregunta P-07 del cuestionario CC-01 y de la
+coordinación con el responsable de RF-13 a RF-16.
+
+% ==========================================
+% RESOLUCIÓN AM-01
+% ==========================================
+
+\subsubsection{Resolución de AM-01}
+
+\begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
+
+\caption{Alternativas propuestas para AM-01.}
+\label{tab:alternativas-am01}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endhead
+
+A1 &
+Mantener únicamente los estados disponible y
+ocupada. &
+No introduce procedimientos no documentados. &
+No representaría una reserva, si existiera. \\ \hline
+
+A2 &
+Incorporar un estado adicional para las
+habitaciones reservadas. &
+Distingue las habitaciones comprometidas. &
+Requiere definir antes el procedimiento de
+reserva. \\ \hline
+
+A3 &
+Mantener la habitación como disponible e
+indicar en la consulta que existe una reserva
+pendiente. &
+Informa la situación sin cambiar los estados. &
+También requiere definir qué se considera una
+reserva. \\ \hline
+
+\end{longtable}
+
+\noindent
+\textbf{Propuesta del equipo:} conservar en la versión
+candidata los estados disponible y ocupada, y no
+adoptar un estado de reserva hasta validar con la
+propietaria si se aceptan reservas y bajo qué
+procedimiento. Con esa información se decidirá cuál
+de las alternativas adoptar.
+
+\noindent
+\textbf{Estado de validación:} pendiente.
+
+% ==========================================
+% RESOLUCIÓN AM-02
+% ==========================================
+
+\subsubsection{Resolución de AM-02}
+
+\begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
+
+\caption{Alternativas propuestas para AM-02.}
+\label{tab:alternativas-am02}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endhead
+
+A1 &
+Considerar únicamente la fecha de vencimiento
+original. &
+Funcionamiento sencillo y predecible. &
+No contemplaría prórrogas, si existieran. \\ \hline
+
+A2 &
+Permitir registrar una nueva fecha de vencimiento
+para una obligación, conservando la fecha original
+en el historial, y calcular los recordatorios sobre
+la fecha vigente. &
+Mantiene los avisos coherentes con la fecha
+vigente. &
+Requiere definir quién puede modificar las fechas
+y en qué casos. \\ \hline
+
+A3 &
+Permitir suspender manualmente los recordatorios
+de una obligación. &
+Es una solución simple y flexible. &
+Depende de acciones manuales y no registra la
+nueva fecha. \\ \hline
+
+\end{longtable}
+
+\noindent
+\textbf{Propuesta del equipo:} la alternativa A2,
+condicionada a que la validación confirme la
+existencia de prórrogas. Su eventual incorporación
+como refinamiento de RF-03 o como un requisito
+adicional deberá acordarse con la responsable de
+RF-03.
+
+\noindent
+\textbf{Estado de validación:} pendiente de la
+validación con la propietaria y de los resultados
+de la pregunta P-06 del cuestionario CC-01.
+
+% ==========================================
+% RESOLUCIÓN TE-01
+% ==========================================
+
+\subsubsection{Resolución de TE-01}
+
+\begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
+
+\caption{Alternativas propuestas para TE-01.}
+\label{tab:alternativas-te01}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endhead
+
+A1 &
+Registrar los datos completos de identificación
+y contacto de cada persona interesada. &
+Facilita una eventual formalización del
+arrendamiento. &
+Recopila más información de la necesaria. \\ \hline
+
+A2 &
+No registrar datos de contacto. &
+Minimiza la información personal almacenada. &
+Dificulta coordinar y reprogramar las visitas. \\ \hline
+
+A3 &
+Registrar solo los datos mínimos para coordinar
+la visita, con acceso restringido y un período de
+conservación definido. &
+Equilibra la necesidad funcional con la
+protección de la información. &
+Requiere definir los datos, los permisos y el
+período de conservación. \\ \hline
+
+\end{longtable}
+
+\noindent
+\textbf{Propuesta del equipo:} la alternativa A3,
+bajo los siguientes criterios:
+
+\begin{itemize}
+
+    \item \textbf{Minimización de datos:} registrar
+    solo la información indispensable para coordinar
+    la visita.
+
+    \item \textbf{Acceso autorizado:} limitar su
+    consulta a los usuarios responsables de la
+    programación de visitas.
+
+    \item \textbf{Conservación:} definir el período de
+    conservación y el tratamiento de los datos cuando
+    la visita no concluya en un arrendamiento.
+
+\end{itemize}
+
+\noindent
+\textbf{Estado de validación:} pendiente; los datos,
+los permisos y el período de conservación deberán
+definirse con la propietaria.
 
 \subsection{Dependencias entre requisitos}
 
