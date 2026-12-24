@@ -1847,8 +1847,70 @@ pendientes de validación con la propietaria:
 
 \subsubsection{Módulo de mantenimiento}
 
-% Erick Alvia:
-% Incorporar los requisitos RF-09 a RF-12.
+\noindent\textbf{Criterio de formulación:} los siguientes requisitos son propuestas del equipo derivadas de la entrevista PI-01. No representan funcionalidades aprobadas por la participante. Las reglas de clasificación, los estados detallados y las restricciones de archivos quedan sujetos a validación.
+
+\paragraph{RF-09 -- Registrar solicitudes de mantenimiento}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+\hline
+Identificador & RF-09 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria registrar una solicitud de mantenimiento asociada con un inmueble o habitación, incluyendo la descripción del daño y la fecha del reporte. \\ \hline
+Fuente & Entrevista PI-01 \\ \hline
+Hallazgo & H-09 \\ \hline
+Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
+Verificación & Registrar una solicitud y comprobar que se conserva asociada al inmueble o habitación correspondiente. \\ \hline
+Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Responsable de formulación & Erick Alvia \\ \hline
+Estado & Candidato pendiente de validación \\ \hline
+\end{tabularx}
+
+\paragraph{RF-10 -- Actualizar el seguimiento de mantenimiento}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+\hline
+Identificador & RF-10 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria actualizar el estado de atención de una solicitud de mantenimiento registrada y consultar su estado vigente. \\ \hline
+Fuente & Entrevista PI-01 \\ \hline
+Hallazgo & H-09, H-10 \\ \hline
+Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
+Verificación & Modificar el estado de atención de una solicitud existente y comprobar que la consulta presenta el estado actualizado. \\ \hline
+Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Responsable de formulación & Erick Alvia \\ \hline
+Estado & Candidato pendiente de validación \\ \hline
+\end{tabularx}
+
+\paragraph{RF-11 -- Consultar historial de mantenimiento}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+\hline
+Identificador & RF-11 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria consultar las solicitudes de mantenimiento y las reparaciones registradas de un inmueble o habitación, identificando sus fechas y su estado de atención. \\ \hline
+Fuente & Entrevista PI-01 \\ \hline
+Hallazgo & H-10 \\ \hline
+Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
+Verificación & Consultar el historial de una habitación con solicitudes registradas y verificar la visualización de sus fechas y estados. \\ \hline
+Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Responsable de formulación & Erick Alvia \\ \hline
+Estado & Candidato pendiente de validación \\ \hline
+\end{tabularx}
+
+\paragraph{RF-12 -- Adjuntar evidencias fotográficas de daños}
+\noindent
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
+\hline
+Identificador & RF-12 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria asociar imágenes proporcionadas para documentar daños a una solicitud de mantenimiento existente y consultarlas desde esa solicitud. \\ \hline
+Fuente & Entrevista PI-01 \\ \hline
+Hallazgo & H-09 \\ \hline
+Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
+Verificación & Adjuntar una imagen a una solicitud y comprobar que permanece asociada y puede consultarse posteriormente. \\ \hline
+Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Responsable de formulación & Erick Alvia \\ \hline
+Estado & Candidato pendiente de validación \\ \hline
+\end{tabularx}
+
+\noindent\textbf{Contraste con las otras entrevistas:} PI-02 confirma que el mantenimiento se comunica por el inquilino y que la propietaria registra avisos en el celular; AT-01 relata interrupciones anteriores de agua y luz y destaca la comunicación con el arrendador. Estos testimonios aportan contexto para RF-09 y RF-10, pero no prueban que se hayan solicitado las cuatro funcionalidades específicas.\par\medskip\noindent\textbf{Aspectos pendientes de validación:} definición de los estados permitidos para la atención de solicitudes, datos mínimos para identificar una reparación, formatos y límites de archivos adjuntos, usuarios autorizados para su consulta y criterios de conservación de imágenes.
+
 
 \subsubsection{Módulo de comunicación y servicios}
 
@@ -1933,6 +1995,30 @@ Programar visitas de interesados &
 PI-01 &
 H-03 &
 06:19--07:16 \\ \hline
+
+RF-09 &
+Registrar solicitudes de mantenimiento &
+PI-01 &
+H-09 &
+Sin marca temporal verificada en la transcripción disponible \\ \hline
+
+RF-10 &
+Actualizar el seguimiento de mantenimiento &
+PI-01 &
+H-09, H-10 &
+Sin marca temporal verificada en la transcripción disponible \\ \hline
+
+RF-11 &
+Consultar historial de mantenimiento &
+PI-01 &
+H-10 &
+Sin marca temporal verificada en la transcripción disponible \\ \hline
+
+RF-12 &
+Adjuntar evidencias fotográficas de daños &
+PI-01 &
+H-09 &
+Sin marca temporal verificada en la transcripción disponible \\ \hline
 
 \end{longtable}
 
@@ -2961,11 +3047,80 @@ incorporen los requisitos RF-09 a RF-16.
 
 \subsection{Criterios de priorización}
 
+La priorización se realiza sobre los requisitos funcionales candidatos RF-01 a RF-12 que figuran en la versión actual del catálogo. Se emplea el método MoSCoW, descrito por el Agile Business Consortium, que distingue funcionalidades indispensables (Must Have), importantes pero aplazables (Should Have), convenientes (Could Have) y no contempladas en la entrega evaluada (Won't Have) \cite{moscow}. Se recomienda limitar el esfuerzo reservado a los Must Have a aproximadamente el 60\% del esfuerzo del incremento, pero esa comprobación requiere estimaciones de esfuerzo que todavía no se han levantado.
+
+Para el análisis se emplean dos criterios \emph{cualitativos propuestos para revisión del equipo}, no puntuaciones atribuidas a las personas entrevistadas: \textbf{valor de negocio}, entendido como la contribución del requisito a la organización administrativa y a los objetivos documentados; y \textbf{riesgo de omisión}, entendido como el posible perjuicio de aplazar la capacidad dentro del alcance analizado. Cada criterio se valora como alto, medio o bajo, con justificación basada en las entrevistas y en las dependencias de los requisitos. Las estimaciones de esfuerzo y las prioridades definitivas están pendientes de aprobación.
+
+Los requisitos RF-13 a RF-16 aparecen reservados en la plantilla, pero todavía no están formulados. Por tanto, no se los considera requisitos candidatos evaluables y no se les asigna una prioridad ficticia. La clasificación se actualizará cuando el catálogo esté completo.
+
 \subsection{Clasificación MoSCoW}
+
+\begin{longtable}{|p{1.65cm}|p{4.45cm}|p{2.1cm}|p{2cm}|p{2cm}|}
+\caption{Priorización preliminar de requisitos funcionales disponibles.}\label{tab:moscow-rf}\\
+\hline
+\rowcolor{petroleo}\textcolor{white}{\textbf{RF}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{MoSCoW}} & \textcolor{white}{\textbf{Valor}} & \textcolor{white}{\textbf{Riesgo de omisión}} \\ \hline
+\endfirsthead
+\hline \rowcolor{petroleo}\textcolor{white}{\textbf{RF}} & \textcolor{white}{\textbf{Requisito}} & \textcolor{white}{\textbf{MoSCoW}} & \textcolor{white}{\textbf{Valor}} & \textcolor{white}{\textbf{Riesgo de omisión}} \\ \hline
+\endhead
+RF-01 & Registrar pagos de arriendo & Must & Alto & Alto \\ \hline
+RF-02 & Consultar obligaciones pendientes & Must & Alto & Alto \\ \hline
+RF-03 & Generar recordatorios de pago & Should & Alto & Medio \\ \hline
+RF-04 & Consultar historial de pagos & Should & Alto & Medio \\ \hline
+RF-05 & Registrar habitaciones & Must & Alto & Alto \\ \hline
+RF-06 & Actualizar disponibilidad & Must & Alto & Alto \\ \hline
+RF-07 & Consultar habitaciones disponibles & Should & Alto & Medio \\ \hline
+RF-08 & Programar visitas & Could & Medio & Bajo \\ \hline
+RF-09 & Registrar solicitudes de mantenimiento & Must & Alto & Alto \\ \hline
+RF-10 & Actualizar seguimiento de mantenimiento & Should & Alto & Medio \\ \hline
+RF-11 & Consultar historial de mantenimiento & Should & Medio & Medio \\ \hline
+RF-12 & Adjuntar evidencias fotográficas & Could & Medio & Bajo \\ \hline
+\end{longtable}
+
+\noindent\textbf{Estado:} evaluación preliminar propuesta para revisión del equipo, basada en evidencias documentales; no validada todavía con las partes interesadas. La etiqueta \emph{Must} expresa una propuesta de mínimo funcional, no una aceptación formal.
 
 \subsection{Justificación por valor de negocio y riesgo}
 
+\begin{longtable}{|p{1.25cm}|p{3.1cm}|p{9.7cm}|}
+\caption{Fundamento de cada prioridad propuesta.}\label{tab:justificacion-prioridades}\\
+\hline
+\rowcolor{petroleo}\textcolor{white}{\textbf{RF}} & \textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Justificación documentada}} \\ \hline
+\endfirsthead
+\hline \rowcolor{petroleo}\textcolor{white}{\textbf{RF}} & \textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Justificación documentada}} \\ \hline
+\endhead
+RF-01 & Must & Los errores de registro de pagos reportados en PI-01 afectan directamente el control administrativo; omitir el registro impediría atender una necesidad central (H-05). \\ \hline
+RF-02 & Must & La consulta de valores pendientes responde a información recurrente que PI-01 necesita para administrar cobros y vencimientos (H-13). \\ \hline
+RF-03 & Should & Los avisos aportan valor ante retrasos, pero el registro y consulta de obligaciones siguen siendo utilizables sin automatizar recordatorios (H-06 y H-12). \\ \hline
+RF-04 & Should & El historial ayuda a aclarar pagos y aporta trazabilidad, aunque inicialmente pueden consultarse registros individuales (H-12 y H-13). \\ \hline
+RF-05 & Must & El registro de habitaciones es antecedente necesario para identificar unidades y administrar su ocupación (H-02). \\ \hline
+RF-06 & Must & Actualizar estados responde a la dificultad documentada de mantener vigente la disponibilidad (H-02). \\ \hline
+RF-07 & Should & La consulta filtrada agiliza la gestión, pero la información puede obtenerse provisionalmente mediante los registros de habitaciones y sus estados (H-02). \\ \hline
+RF-08 & Could & La coordinación de visitas presenta dificultades, aunque la propietaria ya utiliza contacto directo; su programación digital puede aplazarse (H-03). \\ \hline
+RF-09 & Must & PI-01 describió reportes de daños que no siempre registra y que después se olvidan; registrar solicitudes permite conservar el seguimiento básico (H-09). \\ \hline
+RF-10 & Should & Actualizar el estado mejora el seguimiento de daños, pero inicialmente puede existir un registro básico de solicitudes antes de formalizar su ciclo de atención (H-09 y H-10). \\ \hline
+RF-11 & Should & La ausencia de historial de reparaciones conduce a dificultades para verificar trabajos previos; es útil, aunque puede implementarse después del registro de solicitudes (H-10). \\ \hline
+RF-12 & Could & PI-01 señaló fotografías de daños dispersas en mensajería; asociarlas a solicitudes ayudaría a conservar evidencia, pero exige precisar protección y almacenamiento (H-09). \\ \hline
+\end{longtable}
+
 \subsection{Resultados de la priorización}
+
+En la versión examinada se clasificaron \textbf{12 requisitos disponibles}: cinco Must, cinco Should y dos Could. No se asignaron requisitos a Won't, porque los candidatos analizados forman parte del alcance funcional actualmente propuesto; ello no impide que una validación posterior reclasifique o descarte alguno.
+
+\begin{table}[H]
+\centering
+\begin{tabularx}{\textwidth}{|l|c|X|}
+\hline
+\rowcolor{petroleo}\textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Cantidad}} & \textcolor{white}{\textbf{Identificadores}} \\ \hline
+Must & 5 & RF-01, RF-02, RF-05, RF-06 y RF-09 \\ \hline
+Should & 5 & RF-03, RF-04, RF-07, RF-10 y RF-11 \\ \hline
+Could & 2 & RF-08 y RF-12 \\ \hline
+Won't & 0 & Ninguno en el catálogo actualmente formulado \\ \hline
+\end{tabularx}
+\caption{Resumen numérico de la clasificación preliminar.}
+\label{tab:resumen-moscow}
+\end{table}
+
+\noindent\textbf{Límite de interpretación:} cinco de doce requisitos equivalen al 41,7\% del \emph{número} de requisitos, pero esto no equivale al porcentaje de \emph{esfuerzo}. No existen estimaciones de esfuerzo suficientes para comprobar la orientación de MoSCoW de mantener los Must en no más del 60\% del esfuerzo del incremento \cite{moscow}. Tampoco se dispone de la especificación de RF-13 a RF-16, de los resultados procesados de CC-01 ni de aprobación formal de las personas entrevistadas. Por ello, el resultado es una priorización \emph{propuesta y revisable}, no una decisión definitivamente validada.
+
 
 % ==========================================
 % CASOS DE USO
