@@ -1,0 +1,166 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{array,tabularx}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\geometry{top=1.9cm,bottom=1.9cm,left=2.2cm,right=2.2cm}
+\definecolor{petroleo}{HTML}{164E63}
+\definecolor{fondo}{HTML}{F1F5F9}
+\titleformat{\section}{\large\bfseries\color{petroleo}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small ISR-401 | TA-PFC-E1}
+\fancyhead[R]{\small UTEQ}
+\fancyfoot[C]{\small \thepage}
+\setlength{\headheight}{15pt}
+\setlength{\headsep}{10pt}
+\setlength{\footskip}{15pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\renewcommand{\arraystretch}{1.2}
+\newcommand{\casilla}{$\square$\ }
+\newcommand{\campo}{\rule{0pt}{14pt}}
+\begin{document}
+\begin{center}
+{\large\textbf{UNIVERSIDAD TÉCNICA ESTATAL DE QUEVEDO}}\\[2pt]
+{\normalsize Ingeniería de Software}\\[2pt]
+{\normalsize Ingeniería de Requerimientos}\\[7pt]
+{\color{petroleo}\Large\textbf{GUÍA DE OBSERVACIÓN DIRECTA}}\\[3pt]
+{\large FabroArriendos}\\[3pt]
+{\small Código: GO-01}
+\end{center}
+{\color{petroleo}\hrule height 1pt}
+
+\section*{1. Datos de identificación}
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{4.6cm}|X|}
+\hline
+Equipo & ACNV-Fabro-Arriendos \\ \hline
+Proyecto & FabroArriendos \\ \hline
+Técnica & Observación directa \\ \hline
+Elaborada por & Anderson Naranjo \\ \hline
+Fecha de elaboración & 25 de diciembre de 2026 \\ \hline
+Estado & Preparada, no aplicada \\ \hline
+Fecha de la sesión & \campo \\ \hline
+Participante (código) & \campo \\ \hline
+Observador(es) & \campo \\ \hline
+Modalidad & \casilla Presencial \quad \casilla Virtual \\ \hline
+\end{tabularx}
+
+\section*{2. Objetivo}
+Conocer cómo se ejecutan en la práctica el registro de un pago y el
+seguimiento de una incidencia de mantenimiento, qué medios se utilizan,
+qué pasos se siguen y qué dificultades o excepciones aparecen, para
+contrastar esta información con la obtenida en las entrevistas y el
+cuestionario CC-01.
+
+\section*{3. Autorización previa}
+La sesión solo puede iniciarse cuando todos los puntos estén confirmados.
+\begin{itemize}[nosep,leftmargin=5mm,label={}]
+\item \casilla La propietaria autorizó la observación de sus procesos.
+\item \casilla Se obtuvo el consentimiento informado de la persona observada.
+\item \casilla Se acordó si se permite grabar audio, video o pantalla.
+\item \casilla Se acordó que no se registrarán nombres, números de
+identificación, cuentas bancarias ni fotografías de documentos con
+datos personales.
+\item \casilla Se acordó el tipo de evidencia a conservar y su custodia,
+conforme al manifiesto de evidencias.
+\end{itemize}
+
+\section*{4. Tipo de evidencia}
+Cada paso registrado en la ficha se clasifica con uno de los siguientes
+códigos. Solo los pasos marcados con \textbf{R} constituyen observación
+del proceso real.
+
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{1.2cm}|p{4.2cm}|X|}
+\hline
+R & Observación real & La persona observada ejecuta el proceso con un caso
+real; se anotan acciones y medios, sin datos identificativos. \\ \hline
+D & Demostración con datos ficticios & La persona observada reproduce el proceso
+con datos inventados para la sesión; muestra el flujo, no un caso real. \\ \hline
+V & Explicación verbal & La persona observada describe el paso sin ejecutarlo;
+se trata como información declarada y requiere contraste posterior. \\ \hline
+\end{tabularx}
+
+\section*{5. Tareas por observar}
+\textbf{T-01 — Registro de un pago}
+\begin{itemize}[nosep,leftmargin=5mm]
+\item Cómo se recibe o se entera del pago y qué comprobante interviene.
+\item Dónde y cómo se anota el pago, y qué datos se registran.
+\item Cómo se identifica a quién y a qué período corresponde.
+\item Si se entrega algún comprobante y por qué medio.
+\item Cómo se identifican pagos pendientes, parciales o atrasados.
+\end{itemize}
+
+\textbf{T-02 — Seguimiento de una incidencia}
+\begin{itemize}[nosep,leftmargin=5mm]
+\item Cómo y por qué medio se recibe el reporte de la incidencia.
+\item Dónde se registra y qué información se conserva.
+\item Cómo se coordina la atención y con quién.
+\item Cómo se conoce el estado de la incidencia y cómo se informa.
+\item Cómo se determina que la incidencia quedó resuelta.
+\end{itemize}
+
+\section*{6. Ficha de registro}
+\textbf{Tarea:} \casilla T-01 \quad \casilla T-02
+\hfill \textbf{Hora de inicio:} \rule{2cm}{0.4pt}
+\quad \textbf{Hora de fin:} \rule{2cm}{0.4pt}
+
+\vspace{4pt}
+{\small
+\begin{tabularx}{\textwidth}{|p{0.9cm}|X|p{2.6cm}|p{0.9cm}|p{3.4cm}|}
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Paso}} &
+\textcolor{white}{\textbf{Acción observada}} &
+\textcolor{white}{\textbf{Medio o herramienta}} &
+\textcolor{white}{\textbf{Tipo}} &
+\textcolor{white}{\textbf{Dificultad o excepción}} \\ \hline
+1 & & & & \\[10pt] \hline
+2 & & & & \\[10pt] \hline
+3 & & & & \\[10pt] \hline
+4 & & & & \\[10pt] \hline
+5 & & & & \\[10pt] \hline
+6 & & & & \\[10pt] \hline
+7 & & & & \\[10pt] \hline
+8 & & & & \\[10pt] \hline
+\end{tabularx}
+}
+
+\vspace{4pt}
+\textbf{Observaciones del observador} (sin datos personales):
+
+\vspace{2pt}
+\begin{tabularx}{\textwidth}{|X|}
+\hline
+\rule{0pt}{2.2cm} \\ \hline
+\end{tabularx}
+
+\section*{7. Cierre}
+\begin{itemize}[nosep,leftmargin=5mm,label={}]
+\item \casilla Se aclararon con la persona observada los pasos dudosos, marcando
+como \textbf{V} lo que solo se explicó.
+\item \casilla Se verificó que la ficha no contiene datos personales.
+\item \casilla Se agradeció la participación y se informó el uso académico
+de la información.
+\item \casilla La ficha y las evidencias se registraron en el manifiesto,
+con su ubicación y huella SHA-256 cuando corresponda.
+\end{itemize}
+
+\vspace{6pt}
+\begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{4.6cm}|X|}
+\hline
+Pasos observados (R) & \campo \\ \hline
+Pasos demostrados (D) & \campo \\ \hline
+Pasos explicados (V) & \campo \\ \hline
+Firma del observador & \campo \\ \hline
+\end{tabularx}
+\end{document}
