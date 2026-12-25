@@ -2037,8 +2037,10 @@ actividades complementarias.
 \subsection{Identificación de conflictos}
 
 Se revisaron los requisitos funcionales candidatos
-RF-01 a RF-08, los hallazgos de la entrevista PI-01
+RF-01 a RF-12, los hallazgos de la entrevista PI-01
 y las restricciones definidas en la entrega 1. Los
+requisitos RF-13 a RF-16 aún no están disponibles y
+quedan pendientes de evaluación. Los
 resultados se clasifican en cuatro categorías:
 conflictos entre partes interesadas, conflictos entre
 requisitos, ambigüedades y tensiones entre requisitos
@@ -2051,7 +2053,10 @@ confirmados, es decir, requisitos cuyo cumplimiento
 simultáneo resulte incompatible. Se identificaron,
 además, dos ambigüedades y una tensión que podrían
 originar conflictos si no se precisan durante la
-validación.
+validación. La revisión de RF-09 a RF-12 no reveló
+incompatibilidades con los demás requisitos; sus
+indefiniciones se registran como aclaraciones en el
+análisis de completitud.
 
 \begin{longtable}{|p{1.5cm}|p{3.6cm}|p{5.2cm}|p{3.4cm}|}
 
@@ -2716,16 +2721,17 @@ trazabilidad.
 Los resultados no modifican el estado de validación
 de CP-01, AM-02 ni TE-01, no constituyen acuerdos ni
 resoluciones aprobadas y no alteran los requisitos ni
-las prioridades MoSCoW. Los hallazgos HC-01 a HC-03,
-HC-07 y HC-08 no se relacionan con estos elementos y
-se registran en la matriz de trazabilidad; el posible
+las prioridades MoSCoW. Los hallazgos HC-01 a HC-03
+no se relacionan con estos elementos y se registran
+en la matriz de trazabilidad; HC-07 y HC-08 se
+evalúan en la cobertura de hallazgos; el posible
 efecto de HC-02 sobre la prioridad de RF-07
 corresponde a la priorización.
 
 \subsection{Dependencias entre requisitos}
 
 Se analizaron las relaciones entre los requisitos
-RF-01 a RF-08. Se registran únicamente las
+RF-01 a RF-12. Se registran únicamente las
 dependencias que se desprenden de la redacción de
 los requisitos, y se consideran dos tipos:
 
@@ -2743,7 +2749,7 @@ los requisitos, y se consideran dos tipos:
 {\small
 \begin{longtable}{|p{1.1cm}|p{1.9cm}|p{2.0cm}|p{3.3cm}|p{2.9cm}|p{2.1cm}|}
 
-\caption{Dependencias entre los requisitos RF-01 a RF-08.}
+\caption{Dependencias entre los requisitos RF-01 a RF-12.}
 \label{tab:dependencias}\\
 
 \hline
@@ -2803,6 +2809,43 @@ cuyo registro corresponde a RF-05. &
 RF-05 debe implementarse antes que RF-08. &
 Identificada \\ \hline
 
+DP-05 &
+RF-09 depende de RF-05 &
+Precedencia &
+RF-09 asocia cada solicitud con un inmueble o una
+habitación; el registro de habitaciones corresponde
+a RF-05 y el de inmuebles no está especificado. &
+RF-05 debe implementarse antes que RF-09 para
+asociar solicitudes a habitaciones. &
+Identificada \\ \hline
+
+DP-06 &
+RF-10 depende de RF-09 &
+Precedencia &
+RF-10 actualiza el estado de atención de una
+solicitud registrada, cuyo registro corresponde
+a RF-09. &
+RF-09 debe implementarse antes que RF-10. &
+Identificada \\ \hline
+
+DP-07 &
+RF-11 depende de RF-09 y RF-10 &
+Datos &
+RF-11 consulta las solicitudes registradas mediante
+RF-09 y su estado de atención, que se actualiza
+mediante RF-10. &
+El historial solo mostrará estados vigentes si
+estos se actualizan mediante RF-10. &
+Identificada \\ \hline
+
+DP-08 &
+RF-12 depende de RF-09 &
+Precedencia &
+RF-12 asocia imágenes a una solicitud existente,
+cuyo registro corresponde a RF-09. &
+RF-09 debe implementarse antes que RF-12. &
+Identificada \\ \hline
+
 \end{longtable}
 }
 
@@ -2820,7 +2863,7 @@ requisitos. Por otra parte, se observa lo siguiente:
     RF-01 registra pagos realizados, no obligaciones,
     por lo que no constituye la fuente de esa
     información. Ninguno de los requisitos RF-01 a
-    RF-08 especifica el registro de obligaciones de
+    RF-12 especifica el registro de obligaciones de
     pago.
 
     \item \textbf{Regla de negocio pendiente:} no está
@@ -2837,9 +2880,35 @@ requisitos. Por otra parte, se observa lo siguiente:
 
     \item No se identificó una dependencia justificable
     entre los requisitos de pagos (RF-01 a RF-04) y los
-    de habitaciones y visitas (RF-05 a RF-08). La
-    relación entre RF-08 y RF-07 depende de la
+    de habitaciones y visitas (RF-05 a RF-08), ni entre
+    los de pagos y los de mantenimiento (RF-09 a RF-12).
+    La relación entre RF-08 y RF-07 depende de la
     ambigüedad AM-01.
+
+    \item \textbf{Registro de reparaciones no
+    especificado:} RF-11 consulta las solicitudes
+    \emph{y las reparaciones registradas}, pero ningún
+    requisito especifica el registro de reparaciones.
+    No está definido si una reparación es un elemento
+    distinto de la solicitud o si se representa mediante
+    su estado de atención; por ello, esa relación no se
+    registra como dependencia.
+
+    \item \textbf{Historial de estados no especificado:}
+    RF-10 permite consultar el estado vigente de una
+    solicitud, y RF-11 presenta fechas y estado de
+    atención. Ningún requisito establece que se
+    conserven los cambios de estado anteriores ni sus
+    fechas. RF-10 y RF-11 deberán utilizar un mismo
+    catálogo de estados de atención.
+
+    \item \textbf{Supuestos no registrados:} los
+    requisitos no establecen que la atención de una
+    solicitud modifique la disponibilidad de una
+    habitación (RF-06), ni que las solicitudes se
+    asocien con arrendatarios. Estas relaciones no se
+    registran como dependencias mientras no se
+    confirmen.
 
 \end{itemize}
 
@@ -2857,7 +2926,7 @@ propietaria.
 {\small
 \begin{longtable}{|p{1.2cm}|p{4.6cm}|p{5.0cm}|p{2.4cm}|}
 
-\caption{Completitud de los requisitos RF-01 a RF-08.}
+\caption{Completitud de los requisitos RF-01 a RF-12.}
 \label{tab:completitud}\\
 
 \hline
@@ -2940,12 +3009,53 @@ coincidentes y datos de contacto, ya señalados
 en RF-08 (TE-01). &
 Requiere aclaración \\ \hline
 
+RF-09 &
+Inmueble o habitación, descripción del daño y
+fecha del reporte; criterio de verificación
+definido. &
+Registro de los inmuebles; datos mínimos para
+identificar una reparación y estado inicial de la
+solicitud, ya señalados como pendientes en el
+módulo. &
+Requiere aclaración \\ \hline
+
+RF-10 &
+Actualización y consulta del estado vigente de
+solicitudes registradas mediante RF-09; criterio
+de verificación definido. &
+Estados de atención permitidos y sus transiciones,
+ya señalados como pendientes en el módulo; sin
+ellos no puede verificarse la actualización del
+estado. &
+Requiere aclaración \\ \hline
+
+RF-11 &
+Consulta por inmueble o habitación, con fechas y
+estado de atención; criterio de verificación
+definido. &
+Registro de reparaciones como elemento distinto de
+la solicitud; fechas que deben mostrarse; registro
+de los inmuebles; conservación de los cambios de
+estado (DP-07). &
+Requiere aclaración \\ \hline
+
+RF-12 &
+Asociación y consulta de imágenes en una solicitud
+existente; criterio de verificación definido. &
+Formatos y límites de archivos, usuarios
+autorizados y conservación de imágenes, ya
+señalados como pendientes en el módulo; protección
+de los datos que puedan contener (RE-04). &
+Requiere aclaración \\ \hline
+
 \end{longtable}
 }
 
 Los elementos cuyo registro no está especificado
 son los arrendatarios, los inmuebles y las
-obligaciones de pago. El alcance de la entrega 1
+obligaciones de pago; en el módulo de mantenimiento,
+además, las reparaciones, si se consideran un
+elemento distinto de la solicitud. El alcance de la entrega 1
 incluye la gestión de inmuebles (AL-01), de
 arrendatarios (AL-03) y de contratos (AL-04). La
 decisión de incorporar estos registros como
@@ -2955,18 +3065,22 @@ de este análisis.
 \subsubsection{Cobertura de los hallazgos}
 
 La siguiente tabla contrasta los hallazgos de PI-01
-con los requisitos RF-01 a RF-08. Un hallazgo se
+con los requisitos RF-01 a RF-12. Se incluyen también
+los hallazgos HC-07 y HC-08 del cuestionario CC-01,
+pertinentes para el módulo de mantenimiento, con las
+limitaciones indicadas en la
+sección~\ref{subsec:contraste-cc01}. Un hallazgo se
 considera cubierto cuando los requisitos atienden la
 necesidad que describe; parcialmente cubierto, cuando
-atienden solo una parte; sin cobertura, cuando
-ningún requisito la atiende; y fuera del alcance de
-este análisis, cuando la necesidad corresponde a
-requisitos distintos de RF-01 a RF-08.
+atienden solo una parte; y sin cobertura, cuando
+ningún requisito la atiende en la versión actual del
+catálogo. La existencia de un requisito relacionado no
+basta para considerar cubierto un hallazgo.
 
 {\small
 \begin{longtable}{|p{1.7cm}|p{2.2cm}|p{2.3cm}|p{6.9cm}|}
 
-\caption{Cobertura de los hallazgos de PI-01 por RF-01 a RF-08.}
+\caption{Cobertura de los hallazgos de PI-01 y de HC-07 y HC-08 por RF-01 a RF-12.}
 \label{tab:cobertura-hallazgos}\\
 
 \hline
@@ -3024,17 +3138,19 @@ Por su denominación, correspondería al módulo de
 comunicación y servicios (RF-13 a RF-16), aún no
 incorporado. \\ \hline
 
-H-09 & -- & Fuera del alcance de este análisis &
-Corresponde al módulo de mantenimiento, cuyos
-requisitos RF-09 a RF-12 ya fueron incorporados por
-Erick Alvia. La evaluación actual comprende
-RF-01 a RF-08. \\ \hline
+H-09 & RF-09, RF-10, RF-12 & Cubierto &
+RF-09 permite registrar el daño con su descripción y
+fecha, RF-12 asociar imágenes a la solicitud y RF-10
+conocer si sigue pendiente. La cobertura está sujeta
+a definir los estados de atención y las condiciones
+de las imágenes. \\ \hline
 
-H-10 & -- & Fuera del alcance de este análisis &
-Corresponde al módulo de mantenimiento, cuyos
-requisitos RF-09 a RF-12 ya fueron incorporados por
-Erick Alvia. La evaluación actual comprende
-RF-01 a RF-08. \\ \hline
+H-10 & RF-11 & Parcialmente cubierto &
+RF-11 atiende el historial, aunque no está definido
+si registra reparaciones distintas de las
+solicitudes ni conserva los cambios de estado.
+Ningún requisito atiende la coordinación de horarios
+de las reparaciones. \\ \hline
 
 H-11 & -- & Sin cobertura &
 Describe el tiempo dedicado a la gestión, vinculado
@@ -3056,13 +3172,32 @@ H-14 & -- & Sin cobertura &
 Describe una necesidad potencial cuyo tratamiento
 deberá definirse durante la validación. \\ \hline
 
+HC-07 & RF-09, RF-10 & Parcialmente cubierto &
+Dos de cuatro respuestas consideraron útil reportar
+daños y revisar su seguimiento. RF-09 y RF-10
+asignan esas acciones a la propietaria; no
+contemplan que los arrendatarios reporten o
+consulten sus solicitudes. \\ \hline
+
+HC-08 & RF-10 & Parcialmente cubierto &
+Tres de cuatro respuestas prefirieron conocer el
+estado de atención y la fecha estimada de
+reparación. RF-10 contempla el estado, pero no la
+fecha estimada ni la consulta por los
+arrendatarios. \\ \hline
+
 \end{longtable}
 }
 
-En síntesis, se encuentran cubiertos H-02 y H-06;
-parcialmente cubiertos, H-03, H-05, H-12 y H-13;
-sin cobertura, H-01, H-04, H-07, H-08, H-11 y H-14;
-y fuera del alcance de este análisis, H-09 y H-10.
+En síntesis, se encuentran cubiertos H-02, H-06 y
+H-09; parcialmente cubiertos, H-03, H-05, H-10, H-12
+y H-13; y sin cobertura, H-01, H-04, H-07, H-08, H-11
+y H-14. H-07 y H-08 podrían atenderse con RF-13 a
+RF-16, pendientes de evaluación. De CC-01, HC-07 y
+HC-08 se encuentran parcialmente cubiertos; la
+incorporación de los arrendatarios como usuarios del
+módulo de mantenimiento es una cuestión pendiente de
+validación, no un requisito aprobado.
 
 \subsection{Verificación de la calidad de los requisitos}
 
@@ -3090,7 +3225,7 @@ relacionados:
 {\small
 \begin{longtable}{|p{2.6cm}|p{2.5cm}|p{4.3cm}|p{3.8cm}|}
 
-\caption{Evaluación de la calidad de los requisitos RF-01 a RF-08.}
+\caption{Evaluación de la calidad de los requisitos RF-01 a RF-12.}
 \label{tab:calidad}\\
 
 \hline
@@ -3111,26 +3246,30 @@ relacionados:
 
 Claridad &
 Cumple en general &
-Los términos \emph{obligación de pago} y
-\emph{estado de ocupación} se utilizan sin
+Los términos \emph{obligación de pago},
+\emph{estado de ocupación}, \emph{estado de
+atención} y \emph{reparación} se utilizan sin
 una definición común. &
 Incorporar un glosario de términos del
 dominio. \\ \hline
 
 Ausencia de ambigüedad &
 Parcial &
-Persisten AM-01 y AM-02, y el término
+Persisten AM-01 y AM-02; el término
 \emph{pendiente} de RF-02 admite más de una
-interpretación. &
+interpretación, y RF-11 no precisa si las
+\emph{reparaciones registradas} son distintas
+de las solicitudes. &
 Resolver las ambigüedades durante la
 validación. \\ \hline
 
 Completitud &
 Parcial &
-Siete de los ocho requisitos requieren
+Once de los doce requisitos requieren
 aclaración, principalmente porque no se
 especifica el registro de arrendatarios,
-inmuebles y obligaciones de pago. &
+inmuebles y obligaciones de pago, ni los
+estados de atención del mantenimiento. &
 Resolver los aspectos señalados en el análisis
 de completitud. \\ \hline
 
@@ -3138,44 +3277,57 @@ Consistencia &
 Cumple con observaciones &
 No se identificaron contradicciones entre
 requisitos. RF-02 y RF-03 deben aplicar el
-mismo criterio de obligación pendiente. &
-Definir dicho criterio una sola vez y
-referenciarlo en ambos requisitos. \\ \hline
+mismo criterio de obligación pendiente, y
+RF-10 y RF-11, el mismo catálogo de estados
+de atención. &
+Definir cada criterio una sola vez y
+referenciarlo en los requisitos que lo
+utilizan. \\ \hline
 
 Viabilidad &
 Sin limitaciones identificadas &
 Los requisitos describen funciones de registro,
 actualización y consulta. La viabilidad de RF-03
-depende del canal de envío, aún no definido. &
-Evaluar la viabilidad del canal cuando se
-defina. \\ \hline
+depende del canal de envío, aún no definido, y la
+de RF-12, del almacenamiento y los límites de los
+archivos. &
+Evaluar la viabilidad del canal y del
+almacenamiento cuando se definan. \\ \hline
 
 Verificabilidad &
 Cumple con observaciones &
 Todos los requisitos tienen un criterio de
 verificación. El de RF-03 depende de una
-condición de aviso aún no definida. &
-Precisar la condición de aviso y el resultado
-esperado. \\ \hline
+condición de aviso aún no definida, y el de
+RF-10, de estados de atención aún no
+definidos. &
+Precisar la condición de aviso, los estados
+de atención y los resultados esperados. \\ \hline
 
 Trazabilidad &
 Cumple con observaciones &
 Cada requisito se vincula con hallazgos de PI-01
-en la matriz, que coincide con
-\texttt{MATRIZ\_\allowbreak TRAZABILIDAD.md}. Los
+en la matriz. Para RF-01 a RF-08 coincide con
+\texttt{MATRIZ\_\allowbreak TRAZABILIDAD.md}; los
 intervalos provienen de la tabla de hallazgos y no
 fueron contrastados con la grabación durante este
-análisis. No existe aún trazabilidad hacia los
-casos de uso. &
-Verificar los intervalos con la grabación (EV-02)
-y completar la trazabilidad cuando se incorporen
+análisis. RF-09 a RF-12 figuran sin marca temporal
+verificada, aunque H-09 y H-10 tienen intervalo en
+la tabla de hallazgos, y aún no constan en la
+sección 2 de ese archivo. No existe aún trazabilidad
+hacia los casos de uso. &
+Verificar los intervalos con la grabación (EV-02),
+incorporar RF-09 a RF-12 a la matriz detallada y
+completar la trazabilidad cuando se incorporen
 los casos de uso. \\ \hline
 
 Corrección &
 Pendiente de confirmación &
 Cada requisito responde a una necesidad registrada
 en los hallazgos, y RF-08 separa los aspectos
-confirmados de las propuestas del equipo. Su
+confirmados de las propuestas del equipo. El módulo
+de mantenimiento declara que RF-09 a RF-12 son
+propuestas derivadas de PI-01. Su
 adecuación a las necesidades reales solo podrá
 confirmarse mediante la validación con la
 propietaria. &
@@ -3187,15 +3339,13 @@ propietaria. \\ \hline
 
 En síntesis, RF-06 se considera suficientemente
 especificado para su condición de candidato, mientras
-que los demás requisitos requieren aclaraciones antes
-de su validación. Las mejoras indicadas constituyen
-recomendaciones del análisis y no modifican los
-requisitos formulados. El análisis presentado
-comprende los requisitos RF-01 a RF-08. Su alcance
-deberá ampliarse para incluir RF-09 a RF-16,
-considerando los requisitos incorporados y aquellos
-que se encuentren pendientes de desarrollo y
-validación.
+que los otros once requisitos requieren aclaraciones
+antes de su validación. Las mejoras indicadas
+constituyen recomendaciones del análisis y no
+modifican los requisitos formulados. El análisis
+presentado comprende los requisitos RF-01 a RF-12;
+RF-13 a RF-16 quedan pendientes de evaluación hasta
+que se incorporen al catálogo.
 
 % ==========================================
 % PRIORIZACIÓN
