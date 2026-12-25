@@ -1197,6 +1197,150 @@ actividades pendientes se actualizarán únicamente
 cuando estas sean ejecutadas y cuenten con evidencias
 que las respalden.
 
+\subsection{Anonimización y custodia de evidencias}
+
+Este procedimiento desarrolla la restricción RE-04 y
+complementa las disposiciones de protección, custodia y
+verificación del manifiesto de evidencias
+(\nolinkurl{evidencias/MANIFIESTO.md}), sin sustituirlas.
+Se aplica a las evidencias de la elicitación que se
+obtengan o registren desde este momento y a las ya
+existentes que aún no cuenten con estas medidas. La
+tabla~\ref{tab:estado-custodia} distingue las medidas
+cuya ejecución está respaldada de las que permanecen
+pendientes.
+
+\subsubsection{Procedimiento propuesto}
+
+\begin{enumerate}
+
+    \item \textbf{Conservación del original.} El archivo
+    original (grabación, consentimiento, transcripción o
+    documento recibido) se conserva sin modificaciones en
+    el espacio privado. Toda edición se realiza sobre una
+    copia de trabajo.
+
+    \item \textbf{Codificación.} En la copia de trabajo,
+    la identidad de cada participante se sustituye por su
+    código (por ejemplo, PI-01, PI-02 o AT-01). Además, se
+    revisan los identificadores indirectos que, combinados,
+    podrían permitir reconocer a una persona: direcciones,
+    descripciones precisas del inmueble, lugar de estudio
+    o trabajo, voz, imagen o fechas muy específicas.
+
+    \item \textbf{Retirada de datos personales.} Las
+    copias destinadas al repositorio público no incluyen
+    nombres de participantes, teléfonos, correos, firmas,
+    números de identificación, cuentas bancarias,
+    fotografías ni otros datos personales.
+
+    \item \textbf{Revisión previa a la publicación.} Antes
+    de publicar una copia se verifica que su nombre de
+    archivo no contenga nombres reales, que sus metadatos
+    (autor, título y propiedades del documento, la imagen
+    o el audio) no identifiquen a participantes y que no
+    incluya enlaces a carpetas privadas o a respuestas
+    individuales.
+
+    \item \textbf{Custodia privada.} Las grabaciones, los
+    consentimientos firmados, las transcripciones sin
+    anonimizar y la correspondencia entre códigos y
+    personas se conservan únicamente en la carpeta
+    institucional de acceso restringido prevista en el
+    manifiesto, nunca en el repositorio.
+
+    \item \textbf{Acceso restringido.} Solo acceden a la
+    custodia privada las personas autorizadas. El
+    manifiesto prevé habilitar el acceso al docente de la
+    asignatura; la lista de integrantes con acceso aún no
+    está documentada.
+
+    \item \textbf{Registro e integridad.} Cada evidencia
+    se registra en el manifiesto con su código,
+    descripción, fecha, responsable y tipo de acceso. Su
+    huella SHA-256 se calcula sobre el archivo real
+    conservado, con el comando documentado en el
+    manifiesto, y se recalcula para comprobar que el
+    archivo no ha cambiado.
+
+    \item \textbf{Conservación y eliminación.} El plazo
+    de conservación y el procedimiento de eliminación
+    permanecen como decisiones pendientes, debido a que no
+    existe un acuerdo documentado. Mientras no se adopten,
+    no se elimina ninguna evidencia.
+
+\end{enumerate}
+
+\subsubsection{Estado de aplicación}
+
+{\small
+\begin{longtable}{|>{\raggedright\arraybackslash}p{5.0cm}|>{\raggedright\arraybackslash}p{4.6cm}|>{\raggedright\arraybackslash}p{4.4cm}|}
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Medida}} &
+\textcolor{white}{\textbf{Respaldo documental}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{Medida}} &
+\textcolor{white}{\textbf{Respaldo documental}} &
+\textcolor{white}{\textbf{Estado}} \\ \hline
+\endhead
+
+Huellas SHA-256 de CA-01, PC-01, CI-01 y PI-01 &
+Manifiesto de evidencias, 22/12/2026 &
+Registradas \\ \hline
+
+Identificación de participantes mediante códigos en
+los registros públicos de primer contacto &
+Archivos PC-01, PC-02 (código PI-02) y AT-01 &
+Aplicada en PC-01, registrado como anonimizado; no
+consta la revisión de PC-02 ni de AT-01 \\ \hline
+
+Cuestionario CC-01 sin recopilación de nombres ni
+correos &
+Ficha técnica de CC-01 en
+\nolinkurl{../../TA-PFC-02/main.tex} &
+Configuración documentada \\ \hline
+
+Custodia en carpeta institucional de acceso
+restringido &
+Disposición del manifiesto &
+Prevista; no consta verificación de su ubicación ni
+de sus permisos \\ \hline
+
+Acceso del docente a la custodia privada &
+Disposición del manifiesto &
+Pendiente \\ \hline
+
+Registro y huella de los consentimientos y las
+transcripciones de PI-02 y AT-01 &
+Mencionados como respaldo en sus registros de primer
+contacto &
+Pendiente; no figuran en el manifiesto \\ \hline
+
+Custodia de la correspondencia entre códigos y
+personas &
+Sin registro &
+Pendiente de documentar \\ \hline
+
+Revisión de nombres de archivo, metadatos y enlaces &
+Sin registro &
+Pendiente antes de cada publicación \\ \hline
+
+Plazo de conservación y procedimiento de eliminación &
+Sin acuerdo documentado &
+Decisión pendiente \\ \hline
+
+\caption{Estado de las medidas de anonimización y custodia.}
+\label{tab:estado-custodia}
+
+\end{longtable}
+}
+
 
 % ==========================================
 % Identificacion y Analisis de Partes Interesadas 
