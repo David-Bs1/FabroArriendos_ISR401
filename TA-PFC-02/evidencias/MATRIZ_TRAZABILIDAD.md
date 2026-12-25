@@ -92,8 +92,8 @@ La siguiente matriz relaciona los hallazgos preliminares del cuestionario comple
 | RF-06 | PI-01 | No identificada | H-02 |
 | RF-07 | PI-01 | CC-01 | H-02, HC-02 |
 | RF-08 | PI-01 | No identificada | H-03 |
-| RF-09 | PI-01 | CC-01; PI-02 como contexto adicional | H-09, HC-07 |
-| RF-10 | PI-01 | CC-01; PI-02 como contexto adicional | H-09, H-10, HC-07, HC-08 |
+| RF-09 | PI-01 | CC-01; PI-02 | H-09, HC-07 |
+| RF-10 | PI-01 | CC-01; PI-02 | H-09, H-10, HC-07, HC-08 |
 | RF-11 | PI-01 | No identificada | H-10 |
 | RF-12 | PI-01 | No identificada | H-09 |
 
