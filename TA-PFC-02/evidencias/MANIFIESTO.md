@@ -52,10 +52,10 @@ Los días 22 y 24 de diciembre de 2026 se registraron las huellas SHA-256 de las
 | EV-04 | CC-01_Instrumento_Cuestionario.pdf | `8AE9FFBC9D1B617DE787B7F19BA3C9A8969938CE581AC7FBDDF775A4CB9D43AE` |
 | EV-05 | CC-01_Resultados_Preliminares_2026-12-24.pdf | `D3A4976282E25DDDFFD2CA9CFA9BFBCA7067F114C570A39494C33E47CDFEC538` |
 | EV-06 | ANALISIS_PRELIMINAR.md | `0D9366F729E16360DF3D60A865D547621C4C55A648C7E7E2B3651ACE91FA469D` |
-| EV-07 | PI-02_Consentimiento_Firmado.pdf, nombre visible en Drive | `AAC81C0D04918CB541C98A19FDB0EF6295CC254A90FCB04E0795B7402E51C9DF` — **declarado, pendiente de cotejo con archivo de Drive** |
-| EV-08 | PI-02_Entrevista_Audio_Propietaria_2026-12-03.mp4 | **Pendiente de calcular** |
-| EV-09 | Consentimiento_AT-01.pdf, nombre visible en Drive | `617FA4E268AFC925C15DE6EFAFB35D834D347885807824A44D4A263FF62B0C1F` — **declarado, pendiente de cotejo con archivo de Drive** |
-| EV-10 | Entrevista_Audio_PI-02.mp4, nombre visible en la carpeta AT-01; identificación por confirmar | **Pendiente de calcular** |
+| EV-07 | PI-02_Consentimiento_Firmado.pdf, nombre visible en Drive | `AAC81C0D04918CB541C98A19FDB0EF6295CC254A90FCB04E0795B7402E51C9DF` |
+| EV-08 | PI-02_Entrevista_Audio_Propietaria_2026-12-03.mp4 | `E5E8991A0603948B55BC5ED5F163230227831907644415F799035C2C9468D9DF` |
+| EV-09 | Consentimiento_AT-01.pdf, nombre visible en Drive | `617FA4E268AFC925C15DE6EFAFB35D834D347885807824A44D4A263FF62B0C1F` |
+| EV-10 | Entrevista_Audio_PI-02.mp4, nombre visible en la carpeta AT-01; identificación por confirmar | `6300E9C787F10349A007DD6C6992B5B1EEC58FD3160995794EA8F4A10A4768B0` |
 
 ### 4.1. Comandos utilizados
 
