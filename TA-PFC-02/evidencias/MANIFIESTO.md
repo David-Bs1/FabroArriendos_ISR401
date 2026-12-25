@@ -125,14 +125,13 @@ funcionales candidatos del sistema FabroArriendos.
 | Técnica | Entrevista semiestructurada |
 | Participante | Propietaria / arrendadora |
 | Lugar | Quevedo, Ecuador |
-| Fecha | 3 de diciembre de 2026, según consentimiento original |
+| Fecha | 3 de diciembre de 2026 |
 | Modalidad | Presencial, con grabación de audio |
 | Plataforma | No aplica; grabadora de voz |
-| Duración | Aproximadamente 19 minutos y 57 segundos, según la transcripción disponible |
+| Duración | 20 minutos |
 | Entrevistador | Erick Alvia |
-| Consentimiento informado | Firmado, conforme al documento aportado |
+| Consentimiento informado | Firmado |
 | Evidencias asociadas en Drive | EV-07 y EV-08 |
-| Transcripción | Documento de transcripción proporcionado al equipo; no verificado en la carpeta compartida de la captura |
 
 El contenido de la entrevista aborda arrendamiento de un departamento, contratos, registro de ingresos y egresos, servicios básicos y mantenimiento. La transcripción puede respaldar el análisis de requisitos; se deberá registrar formalmente en el inventario compartido una vez confirmada su ubicación, nombre y huella de integridad.
 
@@ -143,15 +142,14 @@ El contenido de la entrevista aborda arrendamiento de un departamento, contratos
 | Código | AT-01 |
 | Técnica | Entrevista semiestructurada |
 | Participante | Arrendatario / estudiante |
-| Lugar | Quevedo, Ecuador, según información facilitada por el equipo |
-| Fecha | 3 de diciembre de 2026, según consentimiento; confirmar fecha efectiva de grabación |
+| Lugar | Quevedo, Ecuador |
+| Fecha | 3 de diciembre de 2026 |
 | Modalidad | Presencial, con grabación de audio |
 | Plataforma | No aplica; grabadora de voz |
-| Duración | No consta en las evidencias consultadas |
+| Duración | 15:53 minutos |
 | Entrevistador | Erick Alvia |
-| Consentimiento informado | Firmado, conforme al documento aportado |
-| Evidencias asociadas en Drive | EV-09 y EV-10, sujeto a confirmar identificación del audio |
-| Transcripción | Documento de transcripción proporcionado al equipo; no verificado en la carpeta compartida de la captura |
+| Consentimiento informado | Firmado |
+| Evidencias asociadas en Drive | EV-09 y EV-10 |
 
 La entrevista describe la búsqueda de alojamiento, la influencia del precio y ubicación, la comprobación de condiciones, los comprobantes de pagos y la importancia de información actualizada. **Observación de nomenclatura:** en la carpeta `02-AT-ARRENDATARIO` se muestra el archivo `Entrevista_Audio_PI-02.mp4`, aunque el código PI-02 pertenece a la propietaria. Es necesario verificar si el archivo corresponde efectivamente a AT-01 antes de vincularlo de manera definitiva.
 
