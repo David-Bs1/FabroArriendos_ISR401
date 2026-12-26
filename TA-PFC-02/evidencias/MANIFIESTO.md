@@ -42,6 +42,7 @@
 | EV-13 | Transcripción de entrevista AT-01 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Registrado — hash declarado |
 | EV-14 | Resultados finales del cuestionario CC-01 | 26/12/2026 | Mayra Córdova | Disponible — 5 respuestas |
 | EV-15 | Análisis final de resultados CC-01 | 26/12/2026 | Mayra Córdova | Disponible |
+| EV-16 | Registro de validación VA-01 de CP-01 y CP-02 | 26/12/2026 | Anderson Naranjo | Disponible |
 
 ## 4. Integridad de las evidencias
 
@@ -60,6 +61,9 @@ El 26 de diciembre de 2026 se incorporaron las huellas
 de los resultados finales del cuestionario CC-01 y su
 documento de análisis.
 
+En la misma fecha se incorporó la huella del registro
+de validación VA-01 (EV-16).
+
 | ID | Archivo original | SHA-256 |
 |---|---|---|
 | EV-01 | PI-01_Consentimiento_Firmado.pdf | `1D48F5D6A93A2E0512617DEF15CE73C2529C7DD347AC4A3C5FF9B74B6B02566E` |
@@ -77,6 +81,7 @@ documento de análisis.
 | EV-13 | Transcripcion_Arrendatario_AT-01.pdf | `7D5D38C7DCCC3086814C72EB747065EAF23E309FE1C7BA5D26E138FFFEA03A06` |
 | EV-14 | CC-01_Resultados_Finales_2026-12-26.pdf | `3F35B955703AC96005887F6AD5E7842EFDED9CF21B4462543D437F58783C7B3B` |
 | EV-15 | ANALISIS_FINAL.md | `E24FB48C42FD9705CD6E05E8C43E9BD5C3D56603B19AC4DC843C771D88B29B8E` |
+| EV-16 | VA-01_Registro_Validacion.md | `4642EB0A6B67FDD8FDCE0BD18A91E3BE3D418DFA06FA7776A52E0262A697A97B` |
 
 ### 4.1. Comandos de verificación
 
@@ -111,6 +116,12 @@ Verificación del análisis final:
 
 ```powershell
 Get-FileHash -LiteralPath ".\ANALISIS_FINAL.md" -Algorithm SHA256 | Format-List
+```
+
+Verificación del registro de validación:
+
+```powershell
+Get-FileHash -LiteralPath ".\VA-01_Registro_Validacion.md" -Algorithm SHA256 | Format-List
 ```
 
 ### 4.2. Herramientas de verificación
@@ -389,6 +400,7 @@ directamente con las partes interesadas.
 | EV-09 | AT-01 | Autorización de participación y grabación |
 | EV-10 y EV-13 | AT-01 | Necesidades relacionadas con la búsqueda de alojamiento y condiciones del arriendo |
 | EV-14 y EV-15 | CC-01 | Resultados finales y análisis de necesidades complementarias |
+| EV-16 | VA-01 | Conformidad de PI-01 con las resoluciones de CP-01 y CP-02, comunicada por Mayra Córdova; sin capturas por privacidad |
 
 Las evidencias administrativas y los instrumentos
 respaldan la autorización y ejecución de las
@@ -493,6 +505,7 @@ para el docente durante la revisión de la entrega.
 | 26/12/2026 | Incorporación del análisis final EV-15 | Mayra Córdova |
 | 26/12/2026 | Actualización de las huellas SHA-256 de EV-14 y EV-15 | Mayra Córdova |
 | 26/12/2026 | Actualización de la trazabilidad del cuestionario con cinco respuestas | Mayra Córdova |
+| 26/12/2026 | Incorporación de EV-16, registro de validación VA-01, y de su huella SHA-256 | Anderson Naranjo |
 
 ### 9.1. Comprobaciones pendientes
 

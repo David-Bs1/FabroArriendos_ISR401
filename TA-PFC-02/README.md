@@ -242,9 +242,13 @@ de resolución, el análisis de dependencias,
 la completitud y la evaluación de calidad de
 los requisitos funcionales.
 
-Las propuestas de resolución no deben interpretarse
-como acuerdos aprobados mientras permanezca
-pendiente su validación con las partes interesadas.
+Las resoluciones de CP-01 y CP-02 fueron acordadas por
+el equipo y validadas mediante el registro
+[VA-01](evidencias/VA-01_Registro_Validacion.md) (EV-16).
+Las propuestas de resolución de AM-01, AM-02 y TE-01
+no deben interpretarse como acuerdos aprobados mientras
+permanezca pendiente su validación con las partes
+interesadas.
 
 ## 11. Modelado de casos de uso
 
@@ -314,7 +318,7 @@ y se registran en el manifiesto junto con sus fechas,
 responsables, nombres de archivo y huellas SHA-256.
 
 La actualización del 26 de diciembre contiene
-15 evidencias identificadas de EV-01 a EV-15.
+16 evidencias identificadas de EV-01 a EV-16.
 
 ### 13.1. Documentos de trazabilidad
 
@@ -513,7 +517,8 @@ forma de revisión de los resultados.
 - [x] Matriz de trazabilidad.
 - [x] Identificación y análisis de conflictos.
 - [x] Documentación de alternativas de resolución.
-- [ ] Validación de las resoluciones propuestas.
+- [x] Validación de las resoluciones de CP-01 y CP-02 mediante VA-01.
+- [ ] Validación de las resoluciones de AM-01, AM-02 y TE-01.
 - [x] Análisis de dependencias.
 - [x] Análisis de completitud.
 - [x] Priorización MoSCoW.

@@ -1114,6 +1114,7 @@ Exportación del instrumento CC-01 y cálculo de su huella SHA-256. &
 AE-07 & Exportación y análisis del corte preliminar de CC-01 (EV-05 y EV-06). & 24/12/2026 \\ \hline
 AE-08 & Incorporación al manifiesto de las fuentes complementarias PI-02 y AT-01. & 25/12/2026 \\ \hline
 AE-09 & Registro y análisis del corte final de CC-01 (EV-14 y EV-15); actualización de la matriz de trazabilidad. & 26/12/2026 \\ \hline
+AE-10 & Validación por chat de las resoluciones de CP-01 y CP-02 con la propietaria de PI-01; confirmación comunicada por Mayra Córdova al equipo y registrada en VA-01 (EV-16). & 26/12/2026 \\ \hline
 
 \end{longtable}
 
@@ -1253,6 +1254,7 @@ EV-12 & Transcripción PI-02 & Análisis complementario & Restringido \\ \hline
 EV-13 & Transcripción AT-01 & Análisis complementario & Restringido \\ \hline
 EV-14 & Resultados finales CC-01 & Corte de cinco respuestas & Público \\ \hline
 EV-15 & Análisis final CC-01 & Frecuencias y trazabilidad & Público \\ \hline
+EV-16 & Registro de validación VA-01 & Conformidad con CP-01 y CP-02 & Público \\ \hline
 \end{longtable}
 
 Las grabaciones, firmas y transcripciones que contienen
@@ -1833,9 +1835,13 @@ El sistema deberá permitir a la propietaria
 programar visitas de personas interesadas en
 arrendar una habitación, indicando la fecha y
 la hora de la visita y la habitación relacionada.
+Si el horario coincide con otra visita programada,
+mostrará una advertencia y permitirá reprogramar la
+visita o confirmar una visita conjunta autorizada
+(CP-02).
 \\ \hline
 
-Fuente & Entrevista PI-01 \\ \hline
+Fuente & Entrevista PI-01. La advertencia ante horarios coincidentes y sus opciones proceden de la validación del 26/12/2026, registrada en VA-01 (EV-16). \\ \hline
 
 Hallazgo & H-03 \\ \hline
 
@@ -1844,7 +1850,10 @@ Intervalo & 06:19--07:16 \\ \hline
 Verificación &
 Programar una visita y comprobar que pueda
 consultarse posteriormente con su fecha, hora
-y habitación relacionada.
+y habitación relacionada. Programar otra visita
+a la misma hora y comprobar que se muestra la
+advertencia y que es posible reprogramarla o
+confirmarla como visita conjunta autorizada.
 \\ \hline
 
 Prioridad & Could (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
@@ -1866,9 +1875,9 @@ pendientes de validación con la propietaria:
 
     \item Los estados que podrá tener una visita.
 
-    \item Las advertencias ante visitas programadas
-    en horarios coincidentes y cualquier regla
-    asociada a dichos conflictos de horario (CP-02).
+    \item La duración de una visita para detectar
+    coincidencias parciales y quién autoriza una
+    visita conjunta.
 
     \item Los datos de contacto de la persona
     interesada que sea necesario registrar,
@@ -1876,6 +1885,11 @@ pendientes de validación con la propietaria:
     personales.
 
 \end{itemize}
+
+La advertencia ante horarios coincidentes y sus
+opciones de reprogramar o confirmar una visita
+conjunta autorizada corresponden a la resolución de
+CP-02, con la conformidad registrada en VA-01.
 
 \subsubsection{Módulo de mantenimiento}
 
@@ -2162,8 +2176,8 @@ H-07, RF-13 y RF-14 &
 Conflicto reportado entre partes interesadas
 sobre la distribución de los costos de servicios
 básicos. &
-Pendiente de validación \\ \hline
-CP-02 & H-03, RF-08 y CU-08 & Posible conflicto operativo: visitas coincidentes que requieren la atención de la misma propietaria. & Pendiente de validación \\ \hline
+\raggedright Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01 \tabularnewline \hline
+CP-02 & H-03, RF-08 y CU-08 & Posible conflicto operativo: visitas coincidentes que requieren la atención de la misma propietaria. & \raggedright Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01 \tabularnewline \hline
 AM-01 &
 RF-06, RF-07 y H-03 &
 Ambigüedad sobre las reservas y la disponibilidad
@@ -2185,7 +2199,7 @@ Pendiente de validación \\ \hline
 \end{longtable}
 
 \noindent
-\textbf{Alcance del análisis.} La sección~\ref{subsec:contraste-cc01} recoge los resultados finales de CC-01 relacionados con CP-01, AM-02 y TE-01. Las alternativas propuestas requieren validación con las personas afectadas.
+\textbf{Alcance del análisis.} La sección~\ref{subsec:contraste-cc01} recoge los resultados finales de CC-01 relacionados con CP-01, AM-02 y TE-01. CP-01 y CP-02 cuentan con una resolución acordada y respaldada en el registro de validación VA-01 (EV-16). Las alternativas de AM-01, AM-02 y TE-01 requieren validación con las personas afectadas.
 
 % ==========================================
 % CP-01
@@ -2210,7 +2224,8 @@ CC-01 y hallazgo complementario HC-06; requisitos
 RF-13 y RF-14. \\ \hline
 
 Evidencia de origen & Entrevista PI-01,
-hallazgo H-07. \\ \hline
+hallazgo H-07. Contexto complementario: resultados
+finales de CC-01 (EV-14 y EV-15). \\ \hline
 
 Hechos documentados & Según PI-01 (EV-03, líneas 49--53), el reparto varía por inmueble. A veces se divide el gasto entre arrendatarios y otras se incluye una cantidad fija en el arriendo. En una casa se reparte el excedente de agua y luz sobre un límite. La propietaria indica que carece de una fórmula exacta y de medidores individuales. \\ \hline
 
@@ -2222,6 +2237,8 @@ distribución sin validarlo, el conflicto podría
 trasladarse a la solución y originar nuevos
 reclamos. RF-13 y RF-14 separan el registro del gasto de la decisión de reparto. \\ \hline
 
+Estado & Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01. \\ \hline
+
 \end{tabularx}
 
 \Needspace{11\baselineskip}
@@ -2229,7 +2246,9 @@ reclamos. RF-13 y RF-14 separan el registro del gasto de la decisión de reparto
 
 \textbf{Evidencia.} En EV-03, línea 35 (H-03), la propietaria explica que en ocasiones llegan varios interesados al mismo tiempo y no puede atenderlos a todos. También describe cancelaciones de última hora.
 
-\textbf{Efecto sobre RF-08 y CU-08.} Dos visitas individuales a habitaciones distintas pueden requerir a la misma persona a la misma hora. Revisar solo la habitación dejaría pasar esa coincidencia. Se desconoce si las llegadas simultáneas se debieron a citas duplicadas, retrasos o visitas sin cita. La regla de agenda es una propuesta pendiente de validación.
+\textbf{Efecto sobre RF-08 y CU-08.} Dos visitas individuales a habitaciones distintas pueden requerir a la misma persona a la misma hora. Revisar solo la habitación dejaría pasar esa coincidencia. Se desconoce si las llegadas simultáneas se debieron a citas duplicadas, retrasos o visitas sin cita.
+
+\textbf{Estado.} Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01.
 
 % ==========================================
 % AM-01
@@ -2374,10 +2393,16 @@ se conservarán. \\ \hline
 
 \subsection{Resolución de conflictos}
 
-Las alternativas y resoluciones que se presentan
-son propuestas del equipo. No han sido aprobadas
-por la propietaria y no modifican los requisitos
-formulados por los demás integrantes.
+Las resoluciones de CP-01 y CP-02 fueron acordadas
+por los cuatro integrantes del equipo. Según la
+confirmación que Mayra Córdova comunicó al equipo, la
+propietaria de PI-01 expresó su conformidad con ambas
+por chat el 26/12/2026. El registro de validación VA-01
+(EV-16) documenta esa confirmación; no incluye capturas
+porque la propietaria no autorizó compartirlas por
+privacidad. Las alternativas de AM-01, AM-02 y TE-01
+siguen siendo propuestas del equipo que no han sido
+aprobadas por la propietaria.
 
 % ==========================================
 % RESOLUCIÓN CP-01
@@ -2429,19 +2454,144 @@ Es sencillo y uniforme. &
 Requiere un acuerdo previo sobre el criterio y
 podría mantener la discrepancia. \\ \hline
 
+A4 &
+Registrar el total del gasto, el criterio aplicado en
+el inmueble y los importes asignados por la
+propietaria, sin calcularlos en el sistema. &
+Explica cada cobro sin imponer una fórmula; es la
+capacidad que ya describen RF-13 y RF-14. &
+El sistema no comprueba si el reparto es
+equitativo; depende de que se consignen los
+importes. \\ \hline
+
 \end{longtable}
 
-\noindent\textbf{Propuesta para revisión.} Conservar el total, el criterio aplicado en ese inmueble y los importes anotados por la propietaria, incluido el monto cubierto por el arriendo cuando corresponda. Así se puede explicar el cobro sin imponer una fórmula ni inferir consumos individuales. Si falta el detalle, RF-14 deberá indicarlo. La propuesta parte de A1 y atenúa su limitación al conservar el criterio y el total; no adopta el cálculo configurable de A2 ni el criterio único de A3 mientras CP-01 siga abierto.
+\noindent\textbf{Resolución adoptada: A4.} Registrar el importe
+total del servicio, el criterio de distribución de cada
+inmueble y las cuotas correspondientes, sin imponer una
+fórmula única.
 
-\noindent\textbf{Validación pendiente.} Revisar con la propietaria y los arrendatarios un ejemplo de gasto incluido y otro con excedente. Confirmar qué parte corresponde a cada persona y quién puede consultar el detalle. HC-06 recoge preferencias sobre el contrato y deja abierto CP-01.
+\begin{itemize}
 
-\subsubsection{Propuesta de resolución de CP-02}
+    \item \textbf{Fundamento.} PI-01 indica que el criterio
+    cambia según el inmueble y que no existe una fórmula
+    exacta ni medidores individuales (EV-03, líneas 49--53).
+    En el corte final de CC-01, cuatro de cinco respuestas
+    remiten el cálculo a las condiciones del contrato y
+    ninguna elige el consumo individual o el reparto
+    equitativo (EV-15). Con estas fuentes, A3 fijaría un
+    criterio que ninguna de ellas respalda y A2 exigiría un
+    catálogo de criterios admisibles que no está
+    documentado. A4 supera la limitación de A1 porque
+    conserva el criterio y el total, y hace visible el
+    origen de cada importe, que es lo que motiva los
+    reclamos de H-07.
 
-Permitir todas las citas deja a la propietaria la revisión manual de coincidencias. Bloquear toda coincidencia impediría organizar una visita conjunta si se admitiera esa modalidad. Una tercera opción es advertir antes de guardar y permitir reprogramar o confirmar una visita conjunta autorizada.
+    \item \textbf{Requisitos afectados.} RF-13 y RF-14 no
+    requieren cambios de redacción, porque ya admiten
+    criterio, monto incluido, cuotas y reparto pendiente.
+    La resolución se refleja en CU-11 y CU-02. Se mantiene
+    que anotar un gasto no genera obligaciones de pago
+    (RF-02), según el análisis de dependencias.
 
-\noindent\textbf{Prueba propuesta.} Agendar dos visitas individuales a habitaciones distintas para la misma propietaria, el mismo día y a la misma hora. Al registrar la segunda, comprobar que aparece la advertencia y que cambiar la hora conserva la primera cita y el estado de ambas habitaciones.
+    \item \textbf{Aspectos no comprendidos en la
+    resolución.} La conformidad registrada no define
+    quién autoriza las cuotas ni cómo distinguir un gasto
+    cubierto por el arriendo de uno pendiente de reparto
+    (aspectos por validar de RF-13), ni quién puede
+    consultar el detalle (RF-14, TE-01 y HC-09). Tampoco
+    incorpora la versión de los arrendatarios que
+    originaron los reclamos de H-07, que solo consta en
+    el relato de la propietaria.
 
-\noindent\textbf{Validación pendiente.} Acordar con la propietaria y el responsable de RF-08 si se admiten visitas conjuntas, cuánto dura una visita y cómo detectar solapamientos parciales. Hasta entonces, la advertencia se mantiene como alternativa.
+\end{itemize}
+
+\noindent\textbf{Estado.} Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01.
+
+\Needspace{12\baselineskip}
+\subsubsection{Resolución de CP-02}
+
+\begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
+
+\caption{Alternativas propuestas para CP-02.}
+\label{tab:alternativas-cp02}\\
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endfirsthead
+
+\hline
+\rowcolor{petroleo}
+\textcolor{white}{\textbf{ID}} &
+\textcolor{white}{\textbf{Alternativa}} &
+\textcolor{white}{\textbf{Ventajas}} &
+\textcolor{white}{\textbf{Limitaciones}} \\ \hline
+\endhead
+
+A1 &
+Permitir cualquier visita sin comprobar
+coincidencias. &
+No añade reglas al registro. &
+Deja a la propietaria la revisión manual que hoy
+falla. \\ \hline
+
+A2 &
+Impedir el registro de visitas coincidentes. &
+Evita la coincidencia en la agenda. &
+Impediría una visita conjunta, si se admitiera esa
+modalidad. \\ \hline
+
+A3 &
+Advertir antes de guardar una visita que coincide
+con otra y permitir reprogramarla o confirmar una
+visita conjunta autorizada. &
+Detecta la coincidencia sin imponer una regla no
+validada. &
+Requiere definir la duración de una visita para
+detectar solapamientos. \\ \hline
+
+\end{longtable}
+
+\noindent\textbf{Resolución adoptada: A3.} Mostrar una advertencia
+ante la coincidencia de horarios y permitir reprogramar
+la visita o confirmar una visita conjunta autorizada.
+
+\begin{itemize}
+
+    \item \textbf{Fundamento.} En PI-01 la propietaria no
+    alcanza a atender a varios interesados que llegan al
+    mismo tiempo y describe cancelaciones de última hora
+    (EV-03, línea 35). La comprobación debe hacerse por
+    persona que atiende y no por habitación, porque dos
+    visitas a habitaciones distintas también coinciden. A2
+    supondría una regla que ninguna fuente establece, y A1
+    no cambia la situación descrita.
+
+    \item \textbf{Requisitos afectados.} RF-08 y CU-08. La
+    advertencia y sus dos opciones se incorporan a la
+    descripción y a la verificación de RF-08. También se
+    relaciona con DP-04
+    (habitación registrada mediante RF-05), AM-01 (la
+    visita no implica reserva) y TE-01 (datos mínimos de
+    contacto para reprogramar).
+
+    \item \textbf{Aspectos no comprendidos en la
+    resolución.} La conformidad registrada no define la
+    duración de una visita, necesaria para detectar
+    solapamientos parciales, ni quién autoriza una visita
+    conjunta. Tampoco establece si las cancelaciones se
+    registran como estado de la visita. Las llegadas sin
+    cita quedan fuera del alcance de RF-08.
+
+\end{itemize}
+
+\noindent\textbf{Prueba de aceptación.} Agendar dos visitas individuales a habitaciones distintas para la misma propietaria, el mismo día y a la misma hora. Al registrar la segunda, comprobar que aparece la advertencia y que cambiar la hora conserva la primera cita y el estado de ambas habitaciones. Repetir el caso y confirmar la segunda visita como conjunta autorizada; comprobar que se conservan ambas citas.
+
+\noindent\textbf{Estado.} Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01.
 
 % ==========================================
 % RESOLUCIÓN AM-01
@@ -2743,24 +2893,26 @@ HC-09 & Sugerencia sobre privacidad & 1 respuesta & 1 respuesta \\ \hline
     cuatro de cinco respuestas (80\%) eligieron determinar
     los cobros según las condiciones acordadas en el contrato;
     una (20\%) seleccionó «No aplica / no tengo preferencia».
-    Además, dos respuestas señalaron dificultad para
-    aclarar cobros de servicios básicos (P-03) y dos
-    consideraron útil consultar su desglose (P-04).
+    Ninguna eligió el consumo individual ni el reparto
+    equitativo. Además, dos de cinco respuestas (40\%)
+    señalaron dificultad para aclarar cobros de servicios
+    básicos (P-03) y dos (40\%) consideraron útil
+    consultar su desglose (P-04).
 
     \item \textbf{Interpretación:} los participantes no
     eligieron un método de cálculo concreto, sino
     remitirlo al contrato, lo que es compatible con no
     fijar un criterio único en el sistema. El interés por
-    el desglose se aproxima a la visibilidad del cálculo
-    de la alternativa A2. El resultado no documenta la
+    el desglose se atiende con la consulta de importes de
+    la alternativa A4 (RF-14). El resultado no documenta la
     posición de la propietaria ni la de quienes
-    originaron los reclamos de H-07; no resuelve CP-01.
+    originaron los reclamos de H-07; por sí solo no
+    resuelve CP-01.
 
-    \item \textbf{Propuesta pendiente de validación:}
-    validar con la propietaria si sus contratos
-    establecen el criterio de distribución y coordinar
-    con el responsable de RF-13 a RF-16 antes de
-    seleccionar una alternativa.
+    \item \textbf{Resolución:} la alternativa A4, acordada
+    por el equipo y con la conformidad de PI-01 registrada
+    en VA-01. CC-01 aporta contexto, pero no es el
+    respaldo de esa conformidad.
 
 \end{itemize}
 
@@ -2789,10 +2941,10 @@ HC-09 & Sugerencia sobre privacidad & 1 respuesta & 1 respuesta \\ \hline
 
 \end{itemize}
 
-Los resultados no modifican el estado de validación
-de CP-01, AM-02 ni TE-01, no constituyen acuerdos ni
+Los resultados de CC-01 no constituyen acuerdos ni
 resoluciones aprobadas y no alteran los requisitos ni
-las prioridades MoSCoW. Los hallazgos HC-01 a HC-03
+las prioridades MoSCoW. El estado de CP-01 procede de
+VA-01; AM-02 y TE-01 siguen pendientes de validación. Los hallazgos HC-01 a HC-03
 no se relacionan con estos elementos y se registran
 en la matriz de trazabilidad; HC-07 y HC-08 se
 evalúan en la cobertura de hallazgos; el posible
@@ -3076,11 +3228,12 @@ realizar la consulta por inmueble. &
 Requiere aclaración \\ \hline
 
 RF-08 &
-Fecha, hora y habitación de la visita;
-criterio de verificación definido. &
-Estados de la visita, advertencias por horarios
-coincidentes y datos de contacto, ya señalados
-en RF-08 (CP-02 y TE-01). &
+Fecha, hora y habitación de la visita; advertencia
+ante horarios coincidentes (CP-02); criterio de
+verificación definido. &
+Estados de la visita, duración de una visita,
+autorización de visitas conjuntas y datos de
+contacto, ya señalados en RF-08 (TE-01). &
 Requiere aclaración \\ \hline
 
 RF-09 &
@@ -3187,9 +3340,10 @@ Los requisitos permiten registrar, actualizar y
 consultar la disponibilidad de las habitaciones. \\ \hline
 
 H-03 & RF-08 & Parcialmente cubierto &
-RF-08 permite programar visitas, pero la advertencia
-de horarios coincidentes y los estados de la visita
-son propuestas pendientes de validación (CP-02). Pedir una reserva no implica su aceptación (AM-01). \\ \hline
+RF-08 permite programar visitas y advierte de los
+horarios coincidentes (CP-02, VA-01). Los estados de
+la visita y su duración siguen pendientes de
+validación. Pedir una reserva no implica su aceptación (AM-01). \\ \hline
 
 H-04 & -- & Sin cobertura &
 Ningún requisito atiende el seguimiento del vencimiento de los contratos. \\ \hline
@@ -3201,7 +3355,7 @@ H-06 & RF-03 & Cubierto &
 RF-03 atiende la necesidad de recordatorios, con la
 ambigüedad AM-02 pendiente de resolver. \\ \hline
 
-H-07 & RF-13, RF-14 & Parcialmente cubierto & Se puede consultar el origen del importe. Resolver la discrepancia del reparto exige validar CP-01. \\ \hline
+H-07 & RF-13, RF-14 & Parcialmente cubierto & Se puede consultar el total, el criterio y las cuotas de cada gasto, según la resolución de CP-01 (VA-01). Falta contrastar los reclamos con los arrendatarios afectados. \\ \hline
 H-08 & RF-15, RF-16 & Parcialmente cubierto & El archivo permite recuperar avisos. No se ha acordado importar mensajes de otros canales o confirmar su lectura. \\ \hline
 
 H-09 & RF-09, RF-10, RF-12 & Cubierto &
@@ -3574,13 +3728,13 @@ CU-11 & Registrar un gasto de servicios & RF-13 & H-07 \\ \hline
 CU-12 & Consultar avisos registrados & RF-16 & H-08 \\ \hline
 \end{tabularx}
 \end{center}
-CU-07 comprende registrar la habitación, actualizar su estado y consultar disponibilidad. CU-09 agrupa el reporte, el seguimiento y las fotografías opcionales de la solicitud. Para CU-05 falta acordar el destinatario del recordatorio, el momento y el canal (AM-02). El vínculo con la propietaria representa su interés en el seguimiento del cobro.
+CU-07 comprende registrar la habitación, actualizar su estado y consultar disponibilidad. CU-08 incluye la advertencia ante horarios coincidentes, con las opciones de reprogramar la visita o confirmar una visita conjunta autorizada (CP-02, VA-01). CU-09 agrupa el reporte, el seguimiento y las fotografías opcionales de la solicitud. Para CU-05 falta acordar el destinatario del recordatorio, el momento y el canal (AM-02). El vínculo con la propietaria representa su interés en el seguimiento del cobro.
 
 \Needspace{13\baselineskip}
 \section{Resultados obtenidos}
-El catálogo reúne 16 requisitos candidatos y doce casos de uso. Las tres fichas detalladas recorren el registro de un pago, la consulta de servicios y el archivo de un aviso. Se propusieron cinco requisitos Must, ocho Should y tres Could. Las cinco respuestas de CC-01 aportan indicios para revisar estas decisiones, con el alcance limitado descrito en el análisis. Las fuentes PI-02 y AT-01 complementan el contexto de PI-01. El manifiesto registra quince evidencias con sus respectivas huellas declaradas o calculadas; el cotejo de los originales pendientes no se da por concluido.
+El catálogo reúne 16 requisitos candidatos y doce casos de uso. Las tres fichas detalladas recorren el registro de un pago, la consulta de servicios y el archivo de un aviso. Se propusieron cinco requisitos Must, ocho Should y tres Could. Las cinco respuestas de CC-01 aportan indicios para revisar estas decisiones, con el alcance limitado descrito en el análisis. Las fuentes PI-02 y AT-01 complementan el contexto de PI-01. El manifiesto registra dieciséis evidencias con sus respectivas huellas declaradas o calculadas; el cotejo de los originales pendientes no se da por concluido.
 
-El contraste con PI-01 permitió distinguir el gasto total del importe asignado a cada arrendatario y separar los avisos generales de los individuales. El desacuerdo sobre los servicios (CP-01) sigue abierto. La coincidencia de visitas (CP-02) se documenta como posible conflicto operativo. Las dos ambigüedades y la tensión de privacidad también requieren validación.
+El contraste con PI-01 permitió distinguir el gasto total del importe asignado a cada arrendatario y separar los avisos generales de los individuales. El desacuerdo sobre los servicios (CP-01) y la coincidencia de visitas (CP-02) se resolvieron por acuerdo del equipo, con la conformidad de la propietaria de PI-01 confirmada por chat el 26/12/2026 (VA-01). Las dos ambigüedades y la tensión de privacidad siguen pendientes de validación.
 
 \section{Conclusiones}
 El registro de un pago, por sí solo, no permite saber cuánto se debía ni cuándo vencía la obligación. Para usar los recordatorios será necesario aclarar de dónde se obtendrán las deudas y qué sucede al recibir un abono. Del mismo modo, conservar un aviso no demuestra que el inquilino lo haya recibido. Conviene validar ambos recorridos con ejemplos concretos antes de incorporar automatizaciones.

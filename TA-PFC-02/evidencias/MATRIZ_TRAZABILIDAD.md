@@ -202,6 +202,7 @@ análisis documental.
 | EV-13 | Transcripción AT-01 | Contexto de RF-01, RF-07, RF-13 y RF-14 |
 | EV-14 | Resultados finales CC-01 | RF-02, RF-03, RF-07, RF-09, RF-10, RF-13, RF-14, CP-01, AM-02 y TE-01 |
 | EV-15 | Análisis final CC-01 | RF-02, RF-03, RF-07, RF-09, RF-10, RF-13, RF-14, CP-01, AM-02 y TE-01 |
+| EV-16 | Registro de validación VA-01 | CP-01 (RF-13, RF-14, CU-11 y CU-02) y CP-02 (RF-08 y CU-08) |
 
 Los vínculos administrativos permiten identificar
 las actividades autorizadas, pero no constituyen
@@ -214,8 +215,8 @@ la trazabilidad detallada de los hallazgos de PI-01.
 
 | Identificador | Elemento analizado | Evidencia | Hallazgo | Estado |
 |---|---|---|---|---|
-| CP-01 | Distribución de servicios entre arrendatarios, RF-13 y RF-14 | EV-03, líneas 49–53; EV-05, EV-06, EV-14 y EV-15 | H-07, HC-06 | Pendiente de validación de la resolución |
-| CP-02 | Coincidencia de visitas, RF-08 y CU-08 | EV-03, línea 35 | H-03 | Posible conflicto operativo por validar |
+| CP-01 | Distribución de servicios entre arrendatarios, RF-13 y RF-14 | EV-03, líneas 49–53; EV-05, EV-06, EV-14 y EV-15; EV-16 | H-07, HC-06 | Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01 |
+| CP-02 | Coincidencia de visitas, RF-08 y CU-08 | EV-03, línea 35; EV-16 | H-03 | Resuelto: acuerdo del equipo y conformidad de PI-01 confirmada por chat el 26/12/2026; respaldo: VA-01 |
 | AM-01 | Reservas y disponibilidad, RF-06 y RF-07 | EV-03, líneas 31–35 | H-02, H-03 | Pendiente de validación |
 | AM-02 | Recordatorios y fechas de pago | EV-03, líneas 45–49; EV-05, EV-06, EV-14 y EV-15 | H-06, HC-04, HC-05 | Pendiente de validación |
 | TE-01 | Información personal y privacidad | EV-05, EV-06, EV-14 y EV-15 | HC-09 | Pendiente de validación |
@@ -225,6 +226,24 @@ el análisis de los conflictos y ambigüedades.
 
 No constituyen una aprobación formal de las soluciones
 por parte de la propietaria.
+
+Las resoluciones de CP-01 y CP-02 fueron acordadas por
+los cuatro integrantes. La conformidad de la propietaria
+de PI-01 se registra en VA-01 (EV-16), según la
+confirmación comunicada por Mayra Córdova al equipo;
+no se adjuntan capturas porque la propietaria no
+autorizó compartirlas por privacidad.
+
+- CP-01: registrar el importe total del servicio, el
+  criterio de distribución de cada inmueble y las cuotas
+  correspondientes, sin imponer una fórmula única.
+- CP-02: mostrar una advertencia ante la coincidencia de
+  horarios y permitir reprogramar la visita o confirmar
+  una visita conjunta autorizada.
+
+AM-01, AM-02 y TE-01 siguen pendientes de validación.
+
+[Consultar el registro de validación VA-01](VA-01_Registro_Validacion.md)
 
 ## 6. Priorización de requisitos funcionales
 
@@ -288,7 +307,7 @@ diagrama general del sistema.
 | Casos de uso generales | 12 | 12 registrados |
 | Casos de uso detallados | 3 | 3 registrados |
 | Hallazgos complementarios del cuestionario | 9 | 9 actualizados |
-| Evidencias registradas en el manifiesto | 15 | 15 relacionadas |
+| Evidencias registradas en el manifiesto | 16 | 16 relacionadas |
 
 La cobertura indicada corresponde a las relaciones
 documentadas dentro de la matriz.
@@ -356,6 +375,7 @@ definitiva de reparto de servicios.
 | 26/12/2026 | Comparación de resultados preliminares y finales | Mayra Córdova |
 | 26/12/2026 | Actualización de la correspondencia entre evidencias y requisitos | Mayra Córdova |
 | 26/12/2026 | Registro de la cobertura documental de requisitos y casos de uso | Mayra Córdova |
+| 26/12/2026 | Resolución de CP-01 y CP-02 con respaldo en VA-01 (EV-16) | Anderson Naranjo |
 
 ---
 
