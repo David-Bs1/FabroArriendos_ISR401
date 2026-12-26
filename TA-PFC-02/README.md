@@ -16,6 +16,7 @@
 | Apertura | 21 de diciembre de 2026 |
 | Fecha límite | 26 de diciembre de 2026, 23:59 |
 | Peso | 1,00 punto del primer corte |
+| Última actualización | 26 de diciembre de 2026 |
 
 ## 2. Integrantes
 
@@ -43,6 +44,7 @@ mediante MoSCoW y el modelado de casos de uso.
 - Registrar evidencias reales y verificables.
 - Formular al menos 15 requisitos funcionales candidatos.
 - Identificar y analizar al menos dos conflictos.
+- Documentar las alternativas de resolución de conflictos.
 - Analizar las dependencias y completitud de los requisitos.
 - Priorizar todos los requisitos mediante MoSCoW.
 - Elaborar un diagrama general de casos de uso.
@@ -50,48 +52,147 @@ mediante MoSCoW y el modelado de casos de uso.
 - Mantener la trazabilidad entre evidencias, requisitos
   y casos de uso.
 
-## 5. Distribución de responsabilidades
+## 5. Actualización de la entrega 1
+
+La primera entrega del Proyecto Fin de Curso no fue
+presentada en el SGA dentro del plazo correspondiente.
+
+Por esta razón, las actualizaciones realizadas corresponden
+a la recuperación, organización y revisión interna de
+sus artefactos, sin atribuirlas a una retroalimentación
+docente que no se recibió.
+
+La documentación de la primera entrega se encuentra en:
+
+[PFC/E1](../PFC/E1/)
+
+Entre los artefactos incorporados se encuentran:
+
+- Caracterización de la organización.
+- Descripción del problema.
+- Visión del sistema.
+- Objetivos de negocio.
+- Alcance y restricciones.
+- Registro del primer contacto.
+- Plan e instrumentos de elicitación.
+- Identificación de partes interesadas.
+- Diagrama de contexto.
+- Modelo de consentimiento informado.
+- Manifiesto de evidencias.
+
+## 6. Distribución de responsabilidades
 
 ### Mayra Lucila Córdova Carreño
 
 - Documentar las actualizaciones de la entrega 1.
+- Participar en la entrevista PI-01.
 - Organizar las evidencias de elicitación.
+- Administrar la carpeta compartida de Google Drive.
 - Elaborar y actualizar el manifiesto de evidencias.
 - Formular los requisitos RF-01 a RF-04.
-- Elaborar la matriz de trazabilidad entre evidencias
-  y requisitos.
+- Diseñar y aplicar el cuestionario complementario CC-01.
+- Documentar los resultados preliminares y finales del cuestionario.
+- Elaborar y actualizar la matriz de trazabilidad.
 - Integrar y revisar el documento principal en LaTeX.
 
 ### Anderson Jeampiere Naranjo Flores
 
+- Participar en la entrevista PI-01.
 - Formular los requisitos RF-05 a RF-08.
-- Identificar al menos dos conflictos entre requisitos.
-- Documentar las alternativas y resoluciones de conflictos.
+- Identificar y analizar los conflictos.
+- Documentar las alternativas de resolución.
 - Analizar las dependencias entre requisitos.
 - Evaluar la completitud y calidad de los requisitos.
+- Revisar las ambigüedades y restricciones identificadas.
 
 ### Erick Adalberto Alvia Villegas
 
+- Realizar y documentar las entrevistas PI-02 y AT-01.
+- Organizar las evidencias correspondientes a sus entrevistas.
 - Formular los requisitos RF-09 a RF-12.
 - Fundamentar el método de priorización MoSCoW.
-- Priorizar todos los requisitos funcionales candidatos.
-- Justificar las prioridades mediante el valor de negocio
-  y el riesgo.
+- Priorizar los requisitos funcionales candidatos.
+- Justificar las prioridades mediante valor de negocio y riesgo.
 - Documentar los resultados de la priorización.
 
 ### David Octavio Vaca Romero
 
 - Formular los requisitos RF-13 a RF-16.
 - Identificar los actores del sistema.
-- Elaborar el diagrama general de casos de uso,
-  incluyendo el límite del sistema.
-- Elaborar al menos tres casos de uso detallados.
-- Documentar las precondiciones, postcondiciones,
-  flujos principales y flujos alternativos.
+- Elaborar el diagrama general de casos de uso.
+- Representar el límite del sistema.
+- Elaborar las tres especificaciones detalladas de casos de uso.
+- Documentar precondiciones, postcondiciones,
+  flujos principales y alternativos.
 - Establecer la trazabilidad entre requisitos y casos de uso.
-- Incorporar los archivos fuente y las figuras del modelado.
+- Incorporar los archivos fuente y figuras del modelado.
 
-## 6. Distribución de requisitos funcionales
+La distribución establece las responsabilidades del
+equipo. Los aportes individuales se respaldan mediante
+el historial de commits y los artefactos correspondientes.
+
+## 7. Actividades de elicitación
+
+| Código | Técnica | Fecha | Participante | Responsables |
+|---|---|---|---|---|
+| PI-01 | Entrevista semiestructurada virtual | 05/12/2026 | Propietaria | Mayra Córdova y Anderson Naranjo |
+| PI-02 | Entrevista semiestructurada presencial | 03/12/2026 | Propietaria / arrendadora | Erick Alvia |
+| AT-01 | Entrevista semiestructurada presencial | Fecha indicada: 03/12/2026 | Arrendatario | Erick Alvia |
+| CC-01 | Cuestionario virtual | 22/12/2026 al 26/12/2026, período documentado | Cinco participantes | Mayra Córdova |
+
+Las evidencias de las entrevistas incluyen consentimientos,
+grabaciones y transcripciones registradas en el manifiesto.
+
+Los resultados del cuestionario complementan los hallazgos
+de las entrevistas.
+
+### 7.1. Resultados del cuestionario CC-01
+
+| Campo | Información |
+|---|---|
+| Plataforma | Google Forms |
+| Número de preguntas | 9 |
+| Fecha de publicación | 22/12/2026 |
+| Corte preliminar | 24/12/2026 |
+| Respuestas preliminares | 4 |
+| Corte final | 26/12/2026 |
+| Respuestas finales | 5 |
+| Consentimientos registrados | 5 |
+
+Los resultados finales tienen carácter exploratorio
+debido al tamaño de la muestra y a que tres participantes
+no se identificaron con las situaciones de arriendo previstas.
+
+### 7.2. Archivos del cuestionario
+
+- [Instrumento CC-01](evidencias/CC-01/CC-01_Instrumento_Cuestionario.pdf)
+- [Resultados preliminares](evidencias/CC-01/CC-01_Resultados_Preliminares_2026-12-24.pdf)
+- [Análisis preliminar](evidencias/CC-01/ANALISIS_PRELIMINAR.md)
+- [Resultados finales](evidencias/CC-01/CC-01_Resultados_Finales_2026-12-26.pdf)
+- [Análisis final](evidencias/CC-01/ANALISIS_FINAL.md)
+
+## 8. Catálogo de requisitos funcionales
+
+| ID | Requisito | Prioridad propuesta |
+|---|---|---|
+| RF-01 | Registrar pagos de arriendo | Must |
+| RF-02 | Consultar obligaciones pendientes | Must |
+| RF-03 | Generar recordatorios de pago | Should |
+| RF-04 | Consultar historial de pagos | Should |
+| RF-05 | Registrar habitaciones | Must |
+| RF-06 | Actualizar la disponibilidad de habitaciones | Must |
+| RF-07 | Consultar habitaciones disponibles | Should |
+| RF-08 | Programar visitas de interesados | Could |
+| RF-09 | Registrar solicitudes de mantenimiento | Must |
+| RF-10 | Actualizar el seguimiento de mantenimiento | Should |
+| RF-11 | Consultar historial de mantenimiento | Should |
+| RF-12 | Adjuntar evidencias fotográficas de daños | Could |
+| RF-13 | Registrar un gasto de servicios | Should |
+| RF-14 | Consultar el detalle de servicios | Should |
+| RF-15 | Registrar un aviso | Should |
+| RF-16 | Consultar avisos registrados | Could |
+
+### 8.1. Distribución de requisitos
 
 | Integrante | Identificadores | Cantidad |
 |---|---|---:|
@@ -99,22 +200,92 @@ mediante MoSCoW y el modelado de casos de uso.
 | Anderson Naranjo | RF-05 a RF-08 | 4 |
 | Erick Alvia | RF-09 a RF-12 | 4 |
 | David Vaca | RF-13 a RF-16 | 4 |
-| **Total previsto** | **RF-01 a RF-16** | **16** |
+| **Total** | **RF-01 a RF-16** | **16** |
 
-Cada requisito deberá incluir:
+El catálogo contiene 16 requisitos funcionales candidatos,
+superando el mínimo de 15 solicitado en la actividad.
 
-- Identificador único.
-- Nombre.
-- Descripción clara y verificable.
-- Fuente de información.
-- Evidencia asociada.
-- Prioridad MoSCoW.
-- Justificación de la prioridad.
+Su especificación y análisis se encuentran en el
+documento principal.
 
-Los requisitos serán revisados conjuntamente para evitar
-duplicidades, inconsistencias y contradicciones.
+## 9. Priorización MoSCoW
 
-## 7. Estructura prevista del directorio
+| Categoría | Cantidad | Porcentaje |
+|---|---:|---:|
+| Must Have | 5 | 31,25 % |
+| Should Have | 8 | 50 % |
+| Could Have | 3 | 18,75 % |
+| Won't Have | 0 | 0 % |
+| **Total** | **16** | **100 %** |
+
+La priorización considera el valor de negocio
+y el riesgo de omisión de cada requisito.
+
+Los porcentajes representan la cantidad de requisitos
+por categoría y no el esfuerzo de implementación.
+
+La clasificación constituye una propuesta de análisis
+sujeta a validación con las partes interesadas.
+
+## 10. Análisis de requisitos
+
+| Identificador | Elemento analizado |
+|---|---|
+| CP-01 | Distribución de los costos de servicios básicos |
+| CP-02 | Coincidencia de visitas y capacidad de atención |
+| AM-01 | Reservas y disponibilidad de habitaciones |
+| AM-02 | Recordatorios y fechas de pago |
+| TE-01 | Información personal y privacidad |
+
+El documento principal contiene las alternativas
+de resolución, el análisis de dependencias,
+la completitud y la evaluación de calidad de
+los requisitos funcionales.
+
+Las propuestas de resolución no deben interpretarse
+como acuerdos aprobados mientras permanezca
+pendiente su validación con las partes interesadas.
+
+## 11. Modelado de casos de uso
+
+El modelo contiene 12 casos de uso generales
+relacionados con los 16 requisitos funcionales.
+
+| ID | Caso de uso |
+|---|---|
+| CU-01 | Registrar un pago |
+| CU-02 | Consultar el detalle de servicios |
+| CU-03 | Registrar un aviso |
+| CU-04 | Consultar obligaciones pendientes |
+| CU-05 | Generar recordatorios de pago |
+| CU-06 | Consultar el historial de pagos |
+| CU-07 | Gestionar la disponibilidad |
+| CU-08 | Programar una visita |
+| CU-09 | Gestionar una solicitud de reparación |
+| CU-10 | Consultar el historial de reparaciones |
+| CU-11 | Registrar un gasto de servicios |
+| CU-12 | Consultar avisos registrados |
+
+### 11.1. Casos de uso detallados
+
+- CU-01 — Registrar un pago.
+- CU-02 — Consultar el detalle de servicios.
+- CU-03 — Registrar un aviso.
+
+Cada especificación incluye actor principal,
+objetivo, precondiciones, postcondiciones,
+flujo principal y alternativas.
+
+Los ejemplos de comprobación corresponden a
+escenarios previstos para el sistema futuro
+y no a pruebas ejecutadas sobre software implementado.
+
+### 11.2. Archivos del modelado
+
+- [Diagrama general en PDF](figuras/Diagrama_Casos_de_Uso.pdf)
+- [Archivo fuente editable](figuras/Diagrama_Casos_de_Uso.drawio)
+
+## 12. Estructura del directorio
 
 ```text
 TA-PFC-02/
@@ -124,13 +295,80 @@ TA-PFC-02/
 ├── referencias.bib
 ├── evidencias/
 │   ├── MANIFIESTO.md
-│   └── MATRIZ_TRAZABILIDAD.md
+│   ├── MATRIZ_TRAZABILIDAD.md
+│   └── CC-01/
+│       ├── CC-01_Instrumento_Cuestionario.pdf
+│       ├── CC-01_Resultados_Preliminares_2026-12-24.pdf
+│       ├── CC-01_Resultados_Finales_2026-12-26.pdf
+│       ├── ANALISIS_PRELIMINAR.md
+│       └── ANALISIS_FINAL.md
 └── figuras/
     ├── Diagrama_Casos_de_Uso.drawio
     └── Diagrama_Casos_de_Uso.pdf
 ```
 
-## 8. Cronograma de trabajo
+## 13. Gestión de evidencias
+
+Las evidencias se identifican mediante códigos únicos
+y se registran en el manifiesto junto con sus fechas,
+responsables, nombres de archivo y huellas SHA-256.
+
+La actualización del 26 de diciembre contiene
+15 evidencias identificadas de EV-01 a EV-15.
+
+### 13.1. Documentos de trazabilidad
+
+- [Manifiesto de evidencias](evidencias/MANIFIESTO.md)
+- [Matriz de trazabilidad](evidencias/MATRIZ_TRAZABILIDAD.md)
+
+### 13.2. Repositorio privado de evidencias
+
+| Campo | Información |
+|---|---|
+| Plataforma | Google Drive |
+| Carpeta | TA-PFC-02 — Evidencias FabroArriendos |
+| Administración | Mayra Córdova |
+| Acceso general | Restringido |
+| Acceso del docente | Lector |
+
+Enlace:
+
+https://drive.google.com/drive/u/1/folders/1l8dOamMQ7HgL4nOkSwOgEw8y0IjXH0a6
+
+### 13.3. Organización de la carpeta compartida
+
+```text
+TA-PFC-02 — Evidencias FabroArriendos/
+├── 01-PI-PROPIETARIOS/
+├── 02-AT-ARRENDATARIO/
+├── 03-MT-MANTENIMIENTO/
+└── 04-HERRAMIENTAS/
+```
+
+Las grabaciones, consentimientos firmados y documentos
+que contienen información personal se conservan
+bajo acceso restringido.
+
+Los documentos administrativos respaldan la autorización
+y participación de las partes interesadas, sin
+considerarse por sí solos fuentes de requisitos.
+
+### 13.4. Verificación de integridad
+
+Para comprobar las huellas SHA-256 de los archivos
+se puede utilizar Windows PowerShell:
+
+```powershell
+Get-ChildItem -File | Get-FileHash -Algorithm SHA256 | Format-List
+```
+
+Las huellas obtenidas deben compararse con los valores
+registrados en el manifiesto de evidencias.
+
+Las huellas declaradas por los integrantes que aún
+requieren cotejo se identifican en dicho manifiesto.
+
+## 14. Cronograma de trabajo
 
 | Fecha | Actividad prevista | Responsable |
 |---|---|---|
@@ -140,59 +378,41 @@ TA-PFC-02/
 | 24/12/2026 | Priorización MoSCoW | Erick |
 | 25/12/2026 | Modelado y especificación de casos de uso | David |
 | 25/12/2026 | Integración del documento principal | Mayra |
-| 26/12/2026 | Revisión, compilación y entrega definitiva | Equipo |
+| 26/12/2026 | Revisión, compilación y entrega | Equipo |
 
-## 9. Gestión de evidencias
+Las fechas del cronograma corresponden a la planificación
+del equipo. Las fechas efectivas de los aportes pueden
+consultarse en el historial de commits.
 
-Las evidencias recopiladas serán identificadas mediante
-códigos únicos y registradas en el archivo `MANIFIESTO.md`.
+## 15. Control de versiones
 
-Cada evidencia de elicitación deberá vincularse con los
-requisitos funcionales que respalde.
+Cada integrante incorpora sus aportes mediante
+commits realizados desde su cuenta de GitHub.
 
-Los documentos administrativos, como cartas de aceptación
-y consentimientos, se identificarán como evidencias de
-autorización y participación, sin atribuirles requisitos
-que no se deriven de su contenido.
+Los mensajes de los commits permiten identificar
+las actividades realizadas y los archivos modificados.
 
-Las grabaciones, consentimientos firmados y documentos
-que contengan información personal se conservarán en
-una carpeta institucional privada de Google Drive,
-con acceso autorizado para el docente.
+La contribución individual se respalda mediante
+el historial del repositorio y los artefactos
+correspondientes.
 
-El manifiesto registrará los nombres de los archivos,
-fechas, responsables, duración cuando corresponda y
-huellas de integridad SHA-256.
+## 16. Instrucciones de compilación
 
-## 10. Control de versiones
-
-Cada integrante realizará commits desde su propia cuenta
-de GitHub, incorporando sus aportes de manera progresiva.
-
-Los mensajes de los commits deberán describir claramente
-las actividades realizadas.
-
-Ejemplos:
-
-- Incorporar requisitos funcionales RF-01 a RF-04.
-- Documentar análisis de conflictos entre requisitos.
-- Aplicar priorización MoSCoW al catálogo de requisitos.
-- Incorporar diagrama general de casos de uso.
-- Actualizar matriz de trazabilidad de evidencias.
-
-## 11. Instrucciones de compilación
-
-### Requisitos
+### 16.1. Requisitos
 
 - Distribución LaTeX: TeX Live o MiKTeX.
 - Compilador: pdfLaTeX.
 - Gestor bibliográfico: BibTeX.
 - Archivo principal: `main.tex`.
 - Archivo bibliográfico: `referencias.bib`.
+- Estilo bibliográfico: `IEEEtran.bst`.
+- Figura requerida: `figuras/Diagrama_Casos_de_Uso.pdf`.
 
-Paquetes principales:
+### 16.2. Paquetes y dependencias
 
-- babel
+- inputenc
+- fontenc
+- babel, con soporte para español
 - lmodern
 - geometry
 - graphicx
@@ -207,10 +427,12 @@ Paquetes principales:
 - microtype
 - float
 - hyperref
-- etoolbox, needspace y xurl
-- Estilo numérico IEEE de BibTeX `ieeetr.bst`
+- etoolbox
+- needspace
+- xurl
+- IEEEtran, estilo bibliográfico para BibTeX
 
-### Compilación local
+### 16.3. Compilación local
 
 Clonar el repositorio:
 
@@ -224,58 +446,122 @@ Acceder al directorio de la actividad:
 cd FabroArriendos_ISR401/TA-PFC-02
 ```
 
-Ejecutar los comandos siguientes en orden.
+Ejecutar los siguientes comandos en orden:
 
 ```bash
-pdflatex main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
 bibtex main
-pdflatex main.tex
-pdflatex main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-El resultado final será el archivo `main.pdf`.
+El resultado será el archivo `main.pdf`.
 
-Conservar la figura `figuras/Diagrama_Casos_de_Uso.pdf` junto a su fuente `figuras/Diagrama_Casos_de_Uso.drawio`. Al cambiar el modelo, exportar el PDF de nuevo y comprobar las asociaciones de la sección de trazabilidad.
+Para compilar mediante latexmk, si está instalado:
 
-### Compilación en Overleaf
+```bash
+latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+```
+
+### 16.4. Compilación en Overleaf
 
 1. Crear un proyecto en Overleaf.
-2. Cargar el archivo `main.tex`.
-3. Incorporar `referencias.bib` y la carpeta `figuras/`.
-4. Seleccionar pdfLaTeX como compilador.
-5. Recompilar el documento.
-6. Verificar que las figuras, tablas, citas y referencias
-   se visualicen correctamente.
-7. Descargar el archivo `main.pdf`.
+2. Incorporar `main.tex`.
+3. Incorporar `referencias.bib`.
+4. Crear la carpeta `figuras/`.
+5. Incorporar `Diagrama_Casos_de_Uso.pdf` en dicha carpeta.
+6. Seleccionar pdfLaTeX como compilador.
+7. Recompilar el documento.
+8. Comprobar las referencias, citas, tablas y figuras.
+9. Descargar el PDF generado.
 
-## 12. Lista de verificación de entregables
+La versión integrada del 26 de diciembre de 2026
+fue compilada en Overleaf y contiene 55 páginas.
 
-- [ ] Registro de actualizaciones de la entrega 1.
-- [ ] Evidencias reales de elicitación.
-- [ ] Manifiesto de evidencias.
-- [ ] Al menos 15 requisitos funcionales candidatos.
-- [ ] Matriz de trazabilidad.
-- [ ] Análisis y resolución de dos conflictos.
-- [ ] Análisis de dependencias.
-- [ ] Análisis de completitud.
-- [ ] Priorización MoSCoW.
-- [ ] Justificación por valor de negocio y riesgo.
-- [ ] Diagrama general de casos de uso.
-- [ ] Tres casos de uso detallados.
-- [ ] Referencias bibliográficas en estilo IEEE.
-- [ ] Declaración de uso de inteligencia artificial.
-- [ ] Documento principal en LaTeX.
-- [ ] PDF compilado y actualizado.
-- [ ] Verificación de compilación del repositorio.
-- [ ] PDF de identificación de una página para el SGA.
-- [ ] Verificación de acceso al repositorio.
+### 16.5. Documentos principales
 
-## 13. Repositorio del proyecto
+- [Código fuente LaTeX](main.tex)
+- [Documento compilado](main.pdf)
+- [Archivo bibliográfico](referencias.bib)
+
+## 17. Referencias e integridad académica
+
+El documento principal incluye referencias
+relacionadas con los siguientes fundamentos:
+
+- ISO/IEC/IEEE 29148:2018.
+- Priorización MoSCoW.
+- UML 2.5.1.
+
+Las referencias se gestionan mediante BibTeX
+con el estilo IEEEtran.
+
+La declaración de uso de inteligencia artificial
+se encuentra al final del documento principal.
+
+Cada integrante debe comprobar que su declaración
+identifica las herramientas utilizadas, sus versiones,
+las actividades en las que fueron empleadas y la
+forma de revisión de los resultados.
+
+## 18. Lista de verificación de entregables
+
+- [x] Registro de actualizaciones de la entrega 1.
+- [x] Evidencias de entrevistas y cuestionario registradas.
+- [x] Manifiesto de evidencias.
+- [x] Catálogo de 16 requisitos funcionales candidatos.
+- [x] Matriz de trazabilidad.
+- [x] Identificación y análisis de conflictos.
+- [x] Documentación de alternativas de resolución.
+- [ ] Validación de las resoluciones propuestas.
+- [x] Análisis de dependencias.
+- [x] Análisis de completitud.
+- [x] Priorización MoSCoW.
+- [x] Justificación por valor de negocio y riesgo.
+- [x] Diagrama general de casos de uso.
+- [x] Tres casos de uso detallados.
+- [x] Referencias mediante IEEEtran.
+- [ ] Confirmación de las declaraciones individuales de IA.
+- [x] Documento principal en LaTeX.
+- [x] PDF actualizado y compilado en Overleaf.
+- [ ] Cotejo final de las evidencias privadas.
+- [ ] Comprobación de actas, fotografías fechadas y documentos de la organización.
+- [ ] Verificación de compilación desde un clon del repositorio.
+- [ ] Verificación final del PDF de identificación para el SGA.
+- [ ] Comprobación de acceso al repositorio.
+- [ ] Entrega en el SGA.
+
+## 19. Resumen de artefactos
+
+| Artefacto | Cantidad |
+|---|---:|
+| Entrevistas registradas | 3 |
+| Cuestionarios complementarios | 1 |
+| Respuestas finales del cuestionario | 5 |
+| Evidencias registradas | 15 |
+| Requisitos funcionales candidatos | 16 |
+| Requisitos priorizados | 16 |
+| Conflictos o posibles conflictos analizados | 2 |
+| Ambigüedades identificadas | 2 |
+| Tensiones identificadas | 1 |
+| Casos de uso generales | 12 |
+| Casos de uso detallados | 3 |
+| Páginas del documento compilado al 26/12/2026 | 55 |
+
+## 20. Repositorio del proyecto
+
+**Repositorio principal:**
 
 https://github.com/David-Bs1/FabroArriendos_ISR401
 
+**Directorio de la entrega 2:**
+
+https://github.com/David-Bs1/FabroArriendos_ISR401/tree/main/TA-PFC-02
+
 ---
 
-Universidad Técnica Estatal de Quevedo — 2026
+**Universidad Técnica Estatal de Quevedo — 2026**
 
-Equipo ACNV-Fabro-Arriendos
+**Equipo ACNV-Fabro-Arriendos**
+
+**Proyecto FabroArriendos**
