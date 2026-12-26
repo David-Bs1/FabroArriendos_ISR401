@@ -300,6 +300,7 @@ TA-PFC-02/
 ├── evidencias/
 │   ├── MANIFIESTO.md
 │   ├── MATRIZ_TRAZABILIDAD.md
+│   ├── VA-01_Registro_Validacion.md
 │   └── CC-01/
 │       ├── CC-01_Instrumento_Cuestionario.pdf
 │       ├── CC-01_Resultados_Preliminares_2026-12-24.pdf
@@ -324,6 +325,7 @@ La actualización del 26 de diciembre contiene
 
 - [Manifiesto de evidencias](evidencias/MANIFIESTO.md)
 - [Matriz de trazabilidad](evidencias/MATRIZ_TRAZABILIDAD.md)
+- [Registro de validación VA-01](evidencias/VA-01_Registro_Validacion.md)
 
 ### 13.2. Repositorio privado de evidencias
 
@@ -347,6 +349,8 @@ TA-PFC-02 — Evidencias FabroArriendos/
 ├── 02-AT-ARRENDATARIO/
 ├── 03-MT-MANTENIMIENTO/
 └── 04-HERRAMIENTAS/
+    ├── CUESTIONARIO/
+    └── ENTREVISTA/
 ```
 
 Las grabaciones, consentimientos firmados y documentos
@@ -359,18 +363,35 @@ considerarse por sí solos fuentes de requisitos.
 
 ### 13.4. Verificación de integridad
 
-Para comprobar las huellas SHA-256 de los archivos
-se puede utilizar Windows PowerShell:
+El 26 de diciembre de 2026 se cotejaron las huellas
+SHA-256 de los archivos descargados de Google Drive
+mediante Windows PowerShell 5.1.
 
 ```powershell
-Get-ChildItem -File | Get-FileHash -Algorithm SHA256 | Format-List
+Get-ChildItem -Recurse -File | Get-FileHash -Algorithm SHA256 | Format-List
 ```
 
-Las huellas obtenidas deben compararse con los valores
-registrados en el manifiesto de evidencias.
+| Evidencias | Cantidad | Resultado |
+|---|---:|---|
+| EV-01 a EV-05 | 5 | Huellas coincidentes |
+| EV-07 a EV-13 | 7 | Huellas coincidentes |
+| EV-14 y EV-15 | 2 | Huellas coincidentes |
+| EV-06 y EV-16 | 2 | Pendientes de cotejo independiente |
+| **Total** | **16** | **14 cotejadas y 2 pendientes** |
 
-Las huellas declaradas por los integrantes que aún
-requieren cotejo se identifican en dicho manifiesto.
+Las huellas de los siete archivos adicionales de
+entrevistas y transcripciones (EV-07 a EV-13)
+coinciden con el manifiesto. Se comprobó que la grabación AT-01
+(EV-10) coincide en nombre y huella SHA-256 con el
+archivo `Entrevista_Audio_AT-01.mp4`.
+
+El cotejo de huellas confirma la correspondencia de
+los archivos con el manifiesto. La revisión de su
+contenido y de los permisos individuales de Google
+Drive se realiza de forma separada.
+
+Los resultados se encuentran registrados en el
+[manifiesto de evidencias](evidencias/MANIFIESTO.md).
 
 ## 14. Cronograma de trabajo
 
@@ -480,7 +501,10 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
 9. Descargar el PDF generado.
 
 La versión integrada del 26 de diciembre de 2026
-fue compilada en Overleaf y contiene 55 páginas.
+compilada en Overleaf registró 55 páginas antes
+de las actualizaciones posteriores del equipo.
+La extensión del PDF vigente debe comprobarse
+en la revisión final.
 
 ### 16.5. Documentos principales
 
@@ -526,15 +550,19 @@ forma de revisión de los resultados.
 - [x] Diagrama general de casos de uso.
 - [x] Tres casos de uso detallados.
 - [x] Referencias mediante IEEEtran.
-- [ ] Confirmación de las declaraciones individuales de IA.
+- [x] Confirmación de las declaraciones de IA.
 - [x] Documento principal en LaTeX.
 - [x] PDF actualizado y compilado en Overleaf.
-- [ ] Cotejo final de las evidencias privadas.
+- [x] Cotejo SHA-256 de las 14 evidencias registradas en el manifiesto y descargadas de Google Drive.
+- [x] Confirmación del nombre y SHA-256 de la grabación AT-01 (EV-10).
+- [ ] Cotejo SHA-256 independiente de EV-06 y EV-16.
+- [ ] Comprobación del contenido de la grabación AT-01, si no se ha revisado directamente.
+- [ ] Comprobación de los permisos efectivos de las evidencias privadas en Google Drive.
 - [ ] Comprobación de actas, fotografías fechadas y documentos de la organización.
 - [ ] Verificación de compilación desde un clon del repositorio.
-- [ ] Verificación final del PDF de identificación para el SGA.
+- [x] Verificación final del PDF de identificación para el SGA.
 - [ ] Comprobación de acceso al repositorio.
-- [ ] Entrega en el SGA.
+- [x] Entrega en el SGA.
 
 ## 19. Resumen de artefactos
 
@@ -543,7 +571,9 @@ forma de revisión de los resultados.
 | Entrevistas registradas | 3 |
 | Cuestionarios complementarios | 1 |
 | Respuestas finales del cuestionario | 5 |
-| Evidencias registradas | 15 |
+| Evidencias registradas | 16 |
+| Evidencias cotejadas mediante SHA-256 | 14 |
+| Evidencias pendientes de cotejo SHA-256 | 2 |
 | Requisitos funcionales candidatos | 16 |
 | Requisitos priorizados | 16 |
 | Conflictos o posibles conflictos analizados | 2 |
@@ -551,7 +581,7 @@ forma de revisión de los resultados.
 | Tensiones identificadas | 1 |
 | Casos de uso generales | 12 |
 | Casos de uso detallados | 3 |
-| Páginas del documento compilado al 26/12/2026 | 55 |
+| Páginas de la versión integrada en Overleaf del 26/12/2026 (antes de actualizaciones posteriores) | 55 |
 
 ## 20. Repositorio del proyecto
 
