@@ -57,4 +57,18 @@ Las evidencias que contengan datos personales se custodiarán en un espacio priv
 
 ## Compilación
 
-Archivo principal previsto: `main.tex`. Las instrucciones exactas de compilación, el compilador y las dependencias se incorporarán después de comprobar que el documento se genera correctamente.
+Se necesita una instalación de MiKTeX o TeX Live con pdfLaTeX, BibTeX y el estilo `ieeetr.bst`. Desde la raíz del repositorio, ejecuta los comandos en orden. Si alguno falla, corrige el error antes de continuar.
+
+```sh
+cd PFC/E1
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+bibtex main
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+El resultado es `PFC/E1/main.pdf`. El archivo `referencias.bib` debe estar junto a `main.tex`. La figura se importa desde `figuras/Diagrama_Contexto.pdf`. Si editas `modelos/Diagrama_Contexto.drawio`, vuelve a exportar el diagrama en esa ruta antes de compilar.
+
+El documento utiliza inputenc, fontenc, babel con español, etoolbox, lmodern, geometry, graphicx, xcolor, array, tabularx, longtable, enumitem, titlesec, fancyhdr, setspace, microtype, needspace e hyperref. Si falta un paquete, instálalo con el administrador de tu distribución.
+
+Para verificar la generación desde cero, compila en una copia limpia sin archivos auxiliares. Comprueba que el PDF contiene el diagrama de contexto, las tablas de gestión y las cinco referencias numeradas. Revisa `main.log` y `main.blg` para descartar citas o referencias sin resolver.

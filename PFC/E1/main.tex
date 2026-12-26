@@ -1,4 +1,4 @@
-\documentclass[12pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 
 % ==========================================
 % PAQUETES
@@ -6,7 +6,14 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[spanish,es-tabla]{babel}
+\IfFileExists{spanish.ldf}{
+  \usepackage[spanish,es-tabla,es-noshorthands]{babel}
+}{
+  \usepackage{babel}
+  \babelprovide[main,import]{spanish}
+  \renewcommand{\tablename}{Tabla}
+}
+\usepackage{etoolbox}
 \usepackage{lmodern}
 \usepackage{geometry}
 \usepackage{graphicx}
@@ -18,14 +25,14 @@
 \usepackage{setspace}
 \usepackage{microtype}
 \usepackage{needspace}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
 
 % ==========================================
 % CONFIGURACIÓN GENERAL
 % ==========================================
 
 \geometry{margin=2.5cm}
-\onehalfspacing
+\setstretch{1.08}
 
 % Paleta de colores
 \definecolor{petroleo}{HTML}{164E63}
@@ -51,10 +58,17 @@
 \setlength{\headheight}{15pt}
 
 % Configuración de tablas y párrafos
-\renewcommand{\arraystretch}{1.35}
-\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.17}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{3em}
+\setlist{nosep,topsep=3pt}
+\setcounter{tocdepth}{2}
+\AtBeginEnvironment{longtable}{\small\singlespacing\setlength{\tabcolsep}{4pt}}
+\AtBeginEnvironment{tabularx}{\small\singlespacing}
 
 \begin{document}
+\sloppy
 
 % ==========================================
 % PORTADA
@@ -167,7 +181,7 @@ Aproximadamente 10 \\ \hline
 Fuente &
 Entrevista PI-01 \\ \hline
 
-\end{tabularx}
+\end{tabularx}\par
 
 \subsection{Contexto organizacional}
 
@@ -1353,7 +1367,7 @@ Decisión pendiente \\ \hline
 
 \subsection{Método, fuentes y límites del análisis}
 
-Se identifican las partes interesadas de \textbf{FabroArriendos} considerando su relación con los procesos incluidos en el alcance AL-01 a AL-08, su capacidad de influir en decisiones y sus necesidades de información. La identificación se apoya en las entrevistas \textbf{PI-01}, \textbf{PI-02} y \textbf{AT-01}, además de la caracterización del proyecto y sus restricciones. Conforme a ISO/IEC/IEEE 29148:2018 y al \emph{BABOK Guide} (IIBA, 2015), la identificación de interesados no se limita a los usuarios que operarán el sistema: incluye actores que participan, condicionan o evalúan su ciclo de vida.
+Se identifican las partes interesadas de \textbf{FabroArriendos} considerando su relación con los procesos incluidos en el alcance AL-01 a AL-08, su capacidad de influir en decisiones y sus necesidades de información. La identificación se apoya en las entrevistas \textbf{PI-01}, \textbf{PI-02} y \textbf{AT-01}, además de la caracterización del proyecto y sus restricciones. Conforme a ISO/IEC/IEEE 29148:2018~\cite{ieee29148} y al \emph{BABOK Guide}~\cite{babok}, la identificación de interesados no se limita a los usuarios que operarán el sistema: incluye actores que participan, condicionan o evalúan su ciclo de vida.
 
 \subsection{Registro de partes interesadas}
 
@@ -1381,7 +1395,7 @@ ST-09 & Representantes institucionales UTEQ (potenciales) & Condiciones para eve
 
 \subsection{Matriz poder--interés}
 
-La matriz clasifica el \emph{nivel de poder} y el \emph{nivel de interés} para definir el esfuerzo de participación que se llevara a cabo. Para esta representación, los valores \emph{medio} y \emph{alto} de poder se distinguen en el registro anterior; únicamente \emph{alto} se considera poder alto en la matriz. En interés, \emph{alto} corresponde al eje alto y los niveles medio y bajo se ubican en el eje bajo. Esta regla simplifica la visualización sin sustituir como tal la evaluación individual.
+La matriz clasifica el \emph{nivel de poder} y el \emph{nivel de interés} para definir el esfuerzo de participación que se llevará a cabo~\cite{mendelow}. Para esta representación, los valores \emph{medio} y \emph{alto} de poder se distinguen en el registro anterior; únicamente \emph{alto} se considera poder alto en la matriz. En interés, \emph{alto} corresponde al eje alto y los niveles medio y bajo se ubican en el eje bajo. Esta regla simplifica la visualización sin sustituir como tal la evaluación individual.
 
 \begin{table}[htbp]\centering\small
 \begin{tabularx}{\textwidth}{|p{2.35cm}|X|X|}
@@ -1389,7 +1403,7 @@ La matriz clasifica el \emph{nivel de poder} y el \emph{nivel de interés} para 
 \rowcolor{petroleo} & \textcolor{white}{\textbf{Interés bajo / medio}} & \textcolor{white}{\textbf{Interés alto}} \\ \hline
 \textbf{Poder alto} & \emph{Mantener satisfechos}. No se identifican actores en este cuadrante por ahora. & \emph{Gestionar de cerca}: ST-01, ST-07, ST-08. \\ \hline
 \textbf{Poder medio / bajo} & \emph{Supervisar y consultar según necesidad}: ST-05, ST-06, ST-09. & \emph{Mantener informados e involucrar}: ST-02, ST-03, ST-04. \\ \hline
-\end{tabularx}
+\end{tabularx}\par
 \caption{Matriz poder--interés preliminar. Los cuadrantes representan decisiones de participación, no resultados de encuesta.}\label{tab:poder-interes}
 \end{table}
 
@@ -1467,20 +1481,22 @@ El diagrama representa entradas al negocio y consultas administrativas. La propi
 
 \section{Gestión del proyecto}
 \subsection{Roles y revisión cruzada}
-La distribución procede de los archivos README de las dos entregas. Las revisiones de la última columna se proponen para evitar que un cambio en el catálogo deje sin actualizar los modelos o las evidencias. La planificación separa la elaboración de cada producto de su verificación \cite{swebok}.
-\begin{tabularx}{\linewidth}{|p{2.9cm}|X|X|}\hline
+La distribución procede de los archivos README de las dos entregas. Las revisiones de la última columna se proponen para evitar que un cambio en el catálogo deje sin actualizar los modelos o las evidencias. La planificación separa la elaboración de cada producto de su verificación~\cite{swebok}.
+
+\noindent\begin{tabularx}{\linewidth}{|p{2.9cm}|X|X|}\hline
 \rowcolor{fondo}\textbf{Integrante}&\textbf{Responsabilidad}&\textbf{Comprobación propuesta}\\\hline
 Mayra Córdova & Organización, alcance, consentimiento, evidencias, RF-01 a RF-04 e integración de E2. & Verificar que el manifiesto y la matriz identifiquen las mismas fuentes.\\\hline
 Anderson Naranjo & Plan e instrumentos, custodia, RF-05 a RF-08 y análisis. & Revisar dependencias, contradicciones y cuestiones abiertas de cada módulo.\\\hline
 Erick Alvia & Interesados, contexto, RF-09 a RF-12 y priorización. & Justificar cada prioridad y recalcular totales si cambia el catálogo.\\\hline
 David Vaca & Contexto gráfico, gestión e integración técnica de E1, RF-13 a RF-16 y casos de uso de E2. & Contrastar el diagrama con las fichas, comprobar los vínculos RF--CU y compilar desde una copia limpia.\\\hline
-\end{tabularx}
+\end{tabularx}\par
 
 \Needspace{15\baselineskip}
 \subsection{Cronograma hasta la semana 17}
 Las primeras semanas agrupan actividades de referencia. No se dispone de un registro semanal completo que confirme su ejecución. La semana 9 corresponde al cierre de TA-PFC-02. Las semanas posteriores constituyen una propuesta de trabajo sujeta al calendario docente y a la disponibilidad de participantes.
 
-\begin{tabularx}{\linewidth}{|p{1.6cm}|X|p{5.8cm}|}\hline
+
+\noindent\begin{tabularx}{\linewidth}{|p{1.6cm}|X|p{5.8cm}|}\hline
 \rowcolor{fondo}\textbf{Semana}&\textbf{Actividad y responsable}&\textbf{Producto que permite verificarla}\\\hline
 1 a 3 & Delimitar la organización y el problema. Mayra y equipo. & Contexto, objetivos y alcance inicial.\\\hline
 4 a 6 & Identificar interesados y preparar la elicitación. Erick y Anderson. & Matriz y plan. La primera entrega quedó sin presentar en el plazo inicial.\\\hline
@@ -1494,7 +1510,7 @@ Las primeras semanas agrupan actividades de referencia. No se dispone de un regi
 15 & Auditar fuentes y permisos. Mayra y Anderson. & Matriz y manifiesto revisados.\\\hline
 16 & Integrar y probar las fuentes en otra copia. David y equipo. & PDF reproducible e incidencias registradas.\\\hline
 17 & Revisar la versión de cierre. Equipo. & Documento consolidado y lista de decisiones pendientes.\\\hline
-\end{tabularx}
+\end{tabularx}\par
 
 \subsection{Plan de comunicación propuesto}
 \begin{itemize}
@@ -1506,36 +1522,26 @@ Las primeras semanas agrupan actividades de referencia. No se dispone de un regi
 
 \Needspace{17\baselineskip}
 \subsection{Registro de riesgos}
-Las señales permiten actuar antes de que un problema afecte al documento. Las medidas de control de acceso y respuesta ante exposición de datos se apoyan en el marco del NIST \cite{csf}. Las acciones y responsables son propuestas del plan interno.
-\begin{tabularx}{\linewidth}{|p{3.3cm}|X|X|}\hline
+Las señales permiten actuar antes de que un problema afecte al documento. Las medidas de control de acceso y respuesta ante exposición de datos se apoyan en el marco del NIST~\cite{csf}. Las acciones y responsables son propuestas del plan interno.
+
+\noindent\begin{tabularx}{\linewidth}{|p{3.3cm}|X|X|}\hline
 \rowcolor{fondo}\textbf{Riesgo}&\textbf{Señal e impacto}&\textbf{Prevención y respuesta}\\\hline
 R-01. Evidencia insuficiente & Una regla de cobro carece de acuerdo. Podría atribuirse a la propietaria una decisión ajena. & Anderson contrasta la fuente. Si falta confirmación, registra la duda y evita fijar una fórmula.\\\hline
 R-02. Exposición de datos & Un archivo público contiene una firma, teléfono o grabación identificable. & Mayra revisa antes de publicar. Ante una exposición, restringe el acceso, informa al equipo y gestiona la retirada de copias.\\\hline
 R-03. Pérdida de cambios & Dos personas modifican la misma tabla. Se podrían perder filas o repetir identificadores. & David coordina los archivos, compara las diferencias y recupera los bloques afectados desde el historial.\\\hline
 R-04. Modelo desactualizado & Un RF nuevo carece de CU o prioridad. La cobertura del catálogo queda incompleta. & Erick y David cotejan los identificadores y corrigen la matriz antes de regenerar el PDF.\\\hline
 R-05. Entrega inaccesible & Falla la compilación o el enlace solicita permisos inesperados. Se compromete la evaluación. & El equipo prueba una copia limpia y el acceso al repositorio. Si falla, corrige rutas o permisos sin exponer originales privados.\\\hline
-\end{tabularx}
+\end{tabularx}\par
+
+\subsection*{Declaración de uso de inteligencia artificial}
+En el aporte de David Vaca se utilizó ChatGPT para preparar borradores del diagrama de contexto y de los apartados de gestión, organizar el cronograma, ajustar las citas y probar la compilación de este documento. Las medidas de gestión son propuestas sujetas a revisión del equipo.
 
 \clearpage
 \renewcommand{\refname}{Referencias}
 \phantomsection
 \addcontentsline{toc}{section}{Referencias}
 
-\nocite{ieee29148,babok,mendelow}
 \bibliographystyle{ieeetr}
 \bibliography{referencias}
-
-
-
-% ==========================================
-% APORTES DE LOS DEMÁS INTEGRANTES
-% ==========================================
-
-
-% David Vaca:
-% Diagrama de contexto y gestión del proyecto.
-
-% Los apartados restantes serán integrados
-% conforme se desarrollen los aportes del equipo.
 
 \end{document}
