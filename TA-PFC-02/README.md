@@ -376,14 +376,23 @@ Get-ChildItem -Recurse -File | Get-FileHash -Algorithm SHA256 | Format-List
 | EV-01 a EV-05 | 5 | Huellas coincidentes |
 | EV-07 a EV-13 | 7 | Huellas coincidentes |
 | EV-14 y EV-15 | 2 | Huellas coincidentes |
-| EV-06 y EV-16 | 2 | Pendientes de cotejo independiente |
-| **Total** | **16** | **14 cotejadas y 2 pendientes** |
+| EV-06 y EV-16 | 2 | Huellas coincidentes; archivos descargados de GitHub |
+| **Total** | **16** | **16 cotejadas y 0 pendientes** |
 
 Las huellas de los siete archivos adicionales de
 entrevistas y transcripciones (EV-07 a EV-13)
 coinciden con el manifiesto. Se comprobó que la grabación AT-01
 (EV-10) coincide en nombre y huella SHA-256 con el
 archivo `Entrevista_Audio_AT-01.mp4`.
+
+El mismo día se cotejaron las huellas de EV-06 y EV-16,
+descargadas del repositorio de GitHub. Ambas coincidieron
+con las registradas en el manifiesto. Para ello se empleó
+el siguiente comando:
+
+```powershell
+Get-FileHash -LiteralPath ".\ANALISIS_PRELIMINAR.md", ".\VA-01_Registro_Validacion.md" -Algorithm SHA256 | Format-List
+```
 
 El cotejo de huellas confirma la correspondencia de
 los archivos con el manifiesto. La revisión de su
@@ -555,13 +564,13 @@ forma de revisión de los resultados.
 - [x] PDF actualizado y compilado en Overleaf.
 - [x] Cotejo SHA-256 de las 14 evidencias registradas en el manifiesto y descargadas de Google Drive.
 - [x] Confirmación del nombre y SHA-256 de la grabación AT-01 (EV-10).
-- [ ] Cotejo SHA-256 independiente de EV-06 y EV-16.
+- [x] Cotejo SHA-256 de EV-06 y EV-16 descargadas de GitHub; 16 evidencias verificadas en total.
 - [ ] Comprobación del contenido de la grabación AT-01, si no se ha revisado directamente.
 - [ ] Comprobación de los permisos efectivos de las evidencias privadas en Google Drive.
 - [ ] Comprobación de actas, fotografías fechadas y documentos de la organización.
 - [ ] Verificación de compilación desde un clon del repositorio.
 - [x] Verificación final del PDF de identificación para el SGA.
-- [ ] Comprobación de acceso al repositorio.
+- [x] Comprobación de acceso al repositorio público en GitHub.
 - [x] Entrega en el SGA.
 
 ## 19. Resumen de artefactos
@@ -572,8 +581,8 @@ forma de revisión de los resultados.
 | Cuestionarios complementarios | 1 |
 | Respuestas finales del cuestionario | 5 |
 | Evidencias registradas | 16 |
-| Evidencias cotejadas mediante SHA-256 | 14 |
-| Evidencias pendientes de cotejo SHA-256 | 2 |
+| Evidencias cotejadas mediante SHA-256 | 16 |
+| Evidencias pendientes de cotejo SHA-256 | 0 |
 | Requisitos funcionales candidatos | 16 |
 | Requisitos priorizados | 16 |
 | Conflictos o posibles conflictos analizados | 2 |
