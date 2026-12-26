@@ -13,9 +13,7 @@
 | Equipo | ACNV-Fabro-Arriendos |
 | Actividad | TA-PFC-02 — Entrega 2 |
 | Fecha de registro | 22 de diciembre de 2026 |
-| Última actualización del manifiesto | 25 de diciembre de 2026 |
-| Actualización de carpetas compartidas comunicada | 25 de diciembre de 2026 |
-| Actualización de GitHub comunicada | 23 de diciembre de 2026; alcance de los cambios no comprobado en este manifiesto |
+| Última actualización | 26 de diciembre de 2026 |
 | Fecha límite | 26 de diciembre de 2026 |
 
 ## 2. Integrantes
@@ -31,18 +29,36 @@
 |---|---|---|---|---|
 | EV-01 | Consentimiento informado PI-01 | 05/12/2026 | Mayra Córdova y Anderson Naranjo | Disponible |
 | EV-02 | Grabación de la entrevista PI-01 | 05/12/2026 | Mayra Córdova y Anderson Naranjo | Disponible |
-| EV-03 | Transcripción de la entrevista PI-01 | Pendiente de confirmar | Mayra Córdova y Anderson Naranjo | Disponible |
+| EV-03 | Transcripción de la entrevista PI-01 | Fecha de elaboración pendiente de confirmar | Mayra Córdova y Anderson Naranjo | Disponible |
 | EV-04 | Instrumento del cuestionario CC-01 | 22/12/2026 | Mayra Córdova | Disponible |
 | EV-05 | Resultados preliminares del cuestionario CC-01 | 24/12/2026 | Mayra Córdova | Disponible — 4 respuestas |
-| EV-06 | Análisis preliminar de resultados CC-01 | 24/12/2026 | Mayra Córdova | Disponible — análisis preliminar |
-| EV-07 | Consentimiento informado PI-02 | 03/12/2026, fecha indicada en el consentimiento | Erick Alvia, entrevistador | Archivo visible en carpeta compartida; huella declarada pendiente de cotejo |
-| EV-08 | Grabación de entrevista PI-02 | 03/12/2026, fecha indicada en el consentimiento y en el nombre del archivo | Erick Alvia, entrevistador | Archivo visible en carpeta compartida; SHA-256 pendiente |
-| EV-09 | Consentimiento informado AT-01 | 03/12/2026, fecha indicada en el consentimiento | Erick Alvia, entrevistador | Archivo visible en carpeta compartida; huella declarada pendiente de cotejo |
-| EV-10 | Grabación de entrevista AT-01 | Fecha de realización pendiente de comprobación independiente; consentimiento fechado 03/12/2026 | Erick Alvia, entrevistador | Archivo visible en carpeta compartida con código de nombre inconsistente; SHA-256 pendiente |
+| EV-06 | Análisis preliminar de resultados CC-01 | 24/12/2026 | Mayra Córdova | Disponible |
+| EV-07 | Consentimiento informado PI-02 | 03/12/2026 | Erick Alvia | Registrado — hash declarado |
+| EV-08 | Grabación de entrevista PI-02 | 03/12/2026 | Erick Alvia | Registrado — hash declarado |
+| EV-09 | Consentimiento informado AT-01 | 03/12/2026 | Erick Alvia | Registrado — hash declarado |
+| EV-10 | Grabación de entrevista AT-01 | Fecha indicada: 03/12/2026 | Erick Alvia | Registrado — hash declarado |
+| EV-11 | Transcripción de entrevista PI-01 en PDF | Fecha de elaboración pendiente de confirmar | Equipo | Registrado — hash declarado |
+| EV-12 | Transcripción de entrevista PI-02 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Registrado — hash declarado |
+| EV-13 | Transcripción de entrevista AT-01 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Registrado — hash declarado |
+| EV-14 | Resultados finales del cuestionario CC-01 | 26/12/2026 | Mayra Córdova | Disponible — 5 respuestas |
+| EV-15 | Análisis final de resultados CC-01 | 26/12/2026 | Mayra Córdova | Disponible |
 
 ## 4. Integridad de las evidencias
 
-Los días 22 y 24 de diciembre de 2026 se registraron las huellas SHA-256 de las evidencias EV-01 a EV-06 mediante Windows PowerShell. El 25 de diciembre se recibieron dos huellas adicionales para los consentimientos PI-02 y AT-01. Estas dos huellas son **valores proporcionados por el equipo**; su correspondencia con los archivos exactos de Google Drive todavía necesita cotejarse antes de considerarlas verificadas. Los archivos audiovisuales EV-08 y EV-10 no tienen huellas SHA-256 facilitadas.
+Las huellas SHA-256 permiten identificar los archivos
+registrados y comprobar posteriormente si su contenido
+ha sido modificado.
+
+Las evidencias EV-01 a EV-06 fueron registradas durante
+los días 22 y 24 de diciembre de 2026.
+
+Las huellas de EV-07 a EV-13 corresponden a los valores
+incorporados al manifiesto por el equipo y deberán
+cotejarse con los archivos exactos conservados en Drive.
+
+El 26 de diciembre de 2026 se incorporaron las huellas
+de los resultados finales del cuestionario CC-01 y su
+documento de análisis.
 
 | ID | Archivo original | SHA-256 |
 |---|---|---|
@@ -52,17 +68,19 @@ Los días 22 y 24 de diciembre de 2026 se registraron las huellas SHA-256 de las
 | EV-04 | CC-01_Instrumento_Cuestionario.pdf | `8AE9FFBC9D1B617DE787B7F19BA3C9A8969938CE581AC7FBDDF775A4CB9D43AE` |
 | EV-05 | CC-01_Resultados_Preliminares_2026-12-24.pdf | `D3A4976282E25DDDFFD2CA9CFA9BFBCA7067F114C570A39494C33E47CDFEC538` |
 | EV-06 | ANALISIS_PRELIMINAR.md | `0D9366F729E16360DF3D60A865D547621C4C55A648C7E7E2B3651ACE91FA469D` |
-| EV-07 | PI-02_Consentimiento_Firmado.pdf, nombre visible en Drive | `AAC81C0D04918CB541C98A19FDB0EF6295CC254A90FCB04E0795B7402E51C9DF` |
+| EV-07 | PI-02_Consentimiento_Firmado.pdf | `AAC81C0D04918CB541C98A19FDB0EF6295CC254A90FCB04E0795B7402E51C9DF` |
 | EV-08 | PI-02_Entrevista_Audio_Propietaria_2026-12-03.mp4 | `E5E8991A0603948B55BC5ED5F163230227831907644415F799035C2C9468D9DF` |
-| EV-09 | Consentimiento_AT-01.pdf, nombre visible en Drive | `617FA4E268AFC925C15DE6EFAFB35D834D347885807824A44D4A263FF62B0C1F` |
+| EV-09 | Consentimiento_AT-01.pdf | `617FA4E268AFC925C15DE6EFAFB35D834D347885807824A44D4A263FF62B0C1F` |
 | EV-10 | Entrevista_Audio_AT-01.mp4 | `6300E9C787F10349A007DD6C6992B5B1EEC58FD3160995794EA8F4A10A4768B0` |
 | EV-11 | PI-01_Transcripcion_Propietari@.pdf | `0BA8A42B68EDC0F1165E8296C7DF3A31E52881D005A1A519E07574BBAF6CBCCE` |
 | EV-12 | PI-02_Transcripcion_Propietari@.pdf | `E6F9E91FC56E481F86E333912D31905057F9CEFFCFE698AE759B61EDBE5E6523` |
 | EV-13 | Transcripcion_Arrendatario_AT-01.pdf | `7D5D38C7DCCC3086814C72EB747065EAF23E309FE1C7BA5D26E138FFFEA03A06` |
+| EV-14 | CC-01_Resultados_Finales_2026-12-26.pdf | `3F35B955703AC96005887F6AD5E7842EFDED9CF21B4462543D437F58783C7B3B` |
+| EV-15 | ANALISIS_FINAL.md | `E24FB48C42FD9705CD6E05E8C43E9BD5C3D56603B19AC4DC843C771D88B29B8E` |
 
-### 4.1. Comandos utilizados
+### 4.1. Comandos de verificación
 
-Verificación inicial de archivos:
+Verificación general de archivos:
 
 ```powershell
 Get-ChildItem -File | Get-FileHash -Algorithm SHA256 | Format-List
@@ -74,33 +92,52 @@ Verificación de los resultados preliminares:
 Get-FileHash -LiteralPath ".\CC-01_Resultados_Preliminares_2026-12-24.pdf" -Algorithm SHA256 | Format-List
 ```
 
-Verificación del documento de análisis preliminar:
+Verificación del análisis preliminar:
 
 ```powershell
 Get-FileHash -LiteralPath ".\ANALISIS_PRELIMINAR.md" -Algorithm SHA256 | Format-List
 ```
 
-Verificación pendiente de las nuevas evidencias con los archivos originales descargados de Drive:
+Comprobación de los resultados finales:
 
 ```powershell
-Get-FileHash -LiteralPath ".\PI-02_Consentimiento_Firmado.pdf" -Algorithm SHA256
-Get-FileHash -LiteralPath ".\PI-02_Entrevista_Audio_Propietaria_2026-12-03.mp4" -Algorithm SHA256
-Get-FileHash -LiteralPath ".\Consentimiento_AT-01.pdf" -Algorithm SHA256
-Get-FileHash -LiteralPath ".\Entrevista_Audio_PI-02.mp4" -Algorithm SHA256
+Get-FileHash -LiteralPath ".\CC-01_Resultados_Finales_2026-12-26.pdf" -Algorithm SHA256 | Format-List
 ```
 
-El último nombre de archivo debe comprobarse contra su contenido antes de clasificar la grabación como AT-01. No se deben renombrar originales sin conservar su identificación histórica.
+Este comando permite reproducir la huella registrada
+para EV-14.
+
+Verificación del análisis final:
+
+```powershell
+Get-FileHash -LiteralPath ".\ANALISIS_FINAL.md" -Algorithm SHA256 | Format-List
+```
 
 ### 4.2. Herramientas de verificación
 
 - Sistema operativo: Windows.
-- Herramienta: Windows PowerShell 5.1.
+- Herramienta utilizada por el equipo: Windows PowerShell 5.1.
 - Algoritmo: SHA-256.
-- Fecha de verificación inicial: 22/12/2026.
-- Fecha de verificación complementaria previa: 24/12/2026.
-- Fecha de recepción de hashes adicionales no cotejados: 25/12/2026.
+- Fecha de registro inicial: 22/12/2026.
+- Fecha de actualización preliminar: 24/12/2026.
+- Fecha de recepción de hashes adicionales: 25/12/2026.
+- Fecha de actualización final del cuestionario: 26/12/2026.
 
-## 5. Entrevista PI-01
+### 4.3. Control de versiones
+
+Las transcripciones en TXT y PDF se consideran archivos
+distintos, aunque correspondan a una misma entrevista.
+
+Los documentos originales, las versiones maquetadas
+y las versiones anonimizadas deben conservar sus
+respectivas huellas de integridad.
+
+Cuando se modifica el contenido de un archivo, se
+debe calcular una nueva huella SHA-256.
+
+## 5. Entrevistas realizadas
+
+### 5.1. Entrevista PI-01
 
 | Campo | Información |
 |---|---|
@@ -114,13 +151,13 @@ El último nombre de archivo debe comprobarse contra su contenido antes de clasi
 | Duración | 18 minutos y 45 segundos |
 | Entrevistadores | Mayra Córdova y Anderson Naranjo |
 | Consentimiento informado | Firmado |
-| Evidencias asociadas | EV-01, EV-02 y EV-03 |
+| Evidencias asociadas | EV-01, EV-02, EV-03 y EV-11 |
 
-La entrevista constituye una fuente primaria para la
-identificación de necesidades, problemas y requisitos
-funcionales candidatos del sistema FabroArriendos.
+La entrevista constituye una fuente primaria para
+la identificación de necesidades, problemas y
+requisitos funcionales candidatos de FabroArriendos.
 
-### 5.1. Entrevista PI-02
+### 5.2. Entrevista PI-02
 
 | Campo | Información |
 |---|---|
@@ -128,16 +165,19 @@ funcionales candidatos del sistema FabroArriendos.
 | Técnica | Entrevista semiestructurada |
 | Participante | Propietaria / arrendadora |
 | Lugar | Quevedo, Ecuador |
-| Fecha | 3 de diciembre de 2026 |
+| Fecha indicada | 3 de diciembre de 2026 |
 | Modalidad | Presencial, con grabación de audio |
-| Plataforma | No aplica; grabadora de voz |
-| Duración | 20 minutos |
+| Herramienta | Grabadora de voz |
+| Duración registrada | 20 minutos |
 | Entrevistador | Erick Alvia |
 | Consentimiento informado | Firmado |
-| Evidencias asociadas en Drive | EV-07 y EV-08 |
+| Evidencias asociadas | EV-07, EV-08 y EV-12 |
 
-El contenido de la entrevista aborda arrendamiento de un departamento, contratos, registro de ingresos y egresos, servicios básicos y mantenimiento.
-### 5.2. Entrevista AT-01
+El contenido de la entrevista aborda el arrendamiento
+de un departamento, contratos, registro de ingresos
+y egresos, servicios básicos y mantenimiento.
+
+### 5.3. Entrevista AT-01
 
 | Campo | Información |
 |---|---|
@@ -145,26 +185,32 @@ El contenido de la entrevista aborda arrendamiento de un departamento, contratos
 | Técnica | Entrevista semiestructurada |
 | Participante | Arrendatario / estudiante |
 | Lugar | Quevedo, Ecuador |
-| Fecha | 3 de diciembre de 2026 |
+| Fecha indicada | 3 de diciembre de 2026 |
 | Modalidad | Presencial, con grabación de audio |
-| Plataforma | No aplica; grabadora de voz |
-| Duración | 15:53 minutos |
+| Herramienta | Grabadora de voz |
+| Duración registrada | 15 minutos y 53 segundos |
 | Entrevistador | Erick Alvia |
 | Consentimiento informado | Firmado |
-| Evidencias asociadas en Drive | EV-09 y EV-10 |
+| Evidencias asociadas | EV-09, EV-10 y EV-13 |
 
-La entrevista describe la búsqueda de alojamiento, la influencia del precio y ubicación, la comprobación de condiciones, los comprobantes de pagos y la importancia de información actualizada.
+La entrevista describe la búsqueda de alojamiento,
+la influencia del precio y la ubicación, la comprobación
+de condiciones, los comprobantes de pagos y la
+importancia de disponer de información actualizada.
 
-### 5.3. Organización de la carpeta compartida al 25/12/2026
+### 5.4. Observaciones sobre los registros
 
-| Carpeta | Contenido verificado visualmente |
-|---|---|
-| `01-PI-01-PROPIETARIA` | Carta de aceptación, consentimiento PI-01, video PI-01, consentimiento PI-02, audio PI-02 |
-| `02-AT-ARRENDATARIO` | Consentimiento AT-01 y archivo de audio denominado `Entrevista_Audio_PI-02.mp4` |
-| `03-PI-03-MANTENIMIENTO` | Carpeta visible; **sin contenido inspeccionado ni entrevista acreditada** |
-| `04-CUESTIONARIO` | Carpeta visible; detalle de contenido no inspeccionado en las capturas |
+Durante la revisión del 25 de diciembre se identificó
+una inconsistencia en la nomenclatura del audio de
+AT-01, registrado anteriormente con el nombre
+`Entrevista_Audio_PI-02.mp4`.
 
-La existencia de las carpetas no prueba por sí sola realización de entrevistas adicionales ni incorporación de todos los documentos citados en el manifiesto. No se han verificado fechas de modificación ni permisos específicos de cada archivo.
+El manifiesto actualizado identifica el archivo como
+`Entrevista_Audio_AT-01.mp4`.
+
+La correspondencia entre el contenido de la grabación,
+su identificación y la huella registrada debe
+confirmarse con el archivo definitivo.
 
 ## 6. Cuestionario complementario CC-01
 
@@ -180,173 +226,286 @@ La existencia de las carpetas no prueba por sí sola realización de entrevistas
 | Participación | Voluntaria |
 | Recopilación de nombres y correos | No |
 | Población objetivo | Personas adultas que arriendan, han arrendado o buscan arrendar habitaciones |
-| Respuestas registradas | 4 |
-| Consentimientos registrados | 4 |
+| Respuestas preliminares | 4 |
+| Respuestas finales | 5 |
+| Consentimientos registrados | 5 |
 | Fecha de corte preliminar | 24/12/2026 |
-| Estado | Recolección de respuestas y análisis preliminar |
-| Evidencias asociadas | EV-04, EV-05 y EV-06 |
+| Fecha de corte final | 26/12/2026 |
+| Estado | Resultados y análisis final disponibles |
+| Evidencias asociadas | EV-04, EV-05, EV-06, EV-14 y EV-15 |
 
 ### 6.1. Enlace del instrumento
 
 https://docs.google.com/forms/d/e/1FAIpQLSfjfY6fmQIL81M9aGotr2Vq_W5UB3eaFvfSmDFA9bjap
 
+**Instrumento:**
+
+[CC-01_Instrumento_Cuestionario.pdf](CC-01/CC-01_Instrumento_Cuestionario.pdf)
+
 ### 6.2. Resultados preliminares
 
 El 24 de diciembre de 2026 se registró un corte
-preliminar del cuestionario CC-01, que contiene
-cuatro respuestas recopiladas mediante Google Forms.
+preliminar correspondiente a cuatro respuestas.
 
-El archivo EV-05 contiene los gráficos, frecuencias,
-porcentajes y respuestas abiertas disponibles en la
-fecha de consulta.
+Los resultados y su análisis se conservan como
+parte del historial de ejecución del cuestionario.
 
 | Campo | Información |
 |---|---|
-| Identificador | EV-05 |
-| Archivo | CC-01_Resultados_Preliminares_2026-12-24.pdf |
-| Formato | PDF |
+| Evidencia de resultados | EV-05 |
+| Evidencia de análisis | EV-06 |
 | Fecha de corte | 24/12/2026 |
 | Número de respuestas | 4 |
-| Consentimientos registrados | 4 |
 | Estado | Preliminar |
+
+**Archivos de respaldo:**
+
+- [Resultados preliminares](CC-01/CC-01_Resultados_Preliminares_2026-12-24.pdf)
+- [Análisis preliminar](CC-01/ANALISIS_PRELIMINAR.md)
+
+### 6.3. Resultados finales
+
+El 26 de diciembre de 2026 se registró el corte
+final del cuestionario CC-01, correspondiente a
+cinco respuestas.
+
+Todos los participantes aceptaron voluntariamente
+responder el cuestionario y confirmaron ser mayores
+de edad.
+
+| Campo | Información |
+|---|---|
+| Identificador | EV-14 |
+| Archivo | CC-01_Resultados_Finales_2026-12-26.pdf |
+| Formato | PDF |
+| Fecha de corte | 26/12/2026 |
+| Número de respuestas | 5 |
+| Consentimientos registrados | 5 |
+| Estado | Resultados finales de la entrega |
 | Responsable | Mayra Córdova |
 | Algoritmo de integridad | SHA-256 |
 
-**Archivo de evidencia:**
+**Archivo de respaldo:**
 
-[CC-01_Resultados_Preliminares_2026-12-24.pdf](CC-01/CC-01_Resultados_Preliminares_2026-12-24.pdf)
+[CC-01_Resultados_Finales_2026-12-26.pdf](CC-01/CC-01_Resultados_Finales_2026-12-26.pdf)
 
-### 6.3. Trazabilidad preliminar
+### 6.4. Análisis final de resultados
+
+El análisis final se encuentra documentado en
+la evidencia EV-15.
+
+| Campo | Información |
+|---|---|
+| Identificador | EV-15 |
+| Archivo | ANALISIS_FINAL.md |
+| Formato | Markdown |
+| Fecha de elaboración | 26/12/2026 |
+| Fuente principal | EV-14 |
+| Número de respuestas analizadas | 5 |
+| Método de procesamiento | Estadística descriptiva |
+| Responsable de revisión | Mayra Córdova |
+| Estado | Disponible |
+| Algoritmo de integridad | SHA-256 |
+
+**Archivo de respaldo:**
+
+[ANALISIS_FINAL.md](CC-01/ANALISIS_FINAL.md)
+
+### 6.5. Principales hallazgos
+
+| Hallazgo | Frecuencia | Porcentaje |
+|---|---:|---:|
+| Dificultad para conocer el precio y las condiciones del arriendo | 4 | 80 % |
+| Utilidad de consultar habitaciones disponibles | 4 | 80 % |
+| Preferencia por recordatorios mediante correo electrónico | 5 | 100 % |
+| Preferencia por conservar la fecha original y registrar una prórroga acordada | 3 | 60 % |
+| Preferencia por calcular los servicios según las condiciones del contrato | 4 | 80 % |
+| Interés por consultar el estado y fecha estimada de reparación | 3 | 60 % |
+
+También se obtuvo una sugerencia relacionada con
+la privacidad de los arrendatarios.
+
+Estos resultados proporcionan información complementaria
+para el análisis y refinamiento de los requisitos.
+
+### 6.6. Trazabilidad del cuestionario
 
 | Evidencia | Requisito | Aspecto relacionado |
 |---|---|---|
-| EV-02 y EV-03 | RF-01 a RF-12 | Hallazgos obtenidos durante la entrevista PI-01 |
-| EV-05 y EV-06 | RF-02 | Consulta de obligaciones pendientes |
-| EV-05 y EV-06 | RF-03 | Recordatorios de pago |
-| EV-05 y EV-06 | RF-07 | Consulta de habitaciones disponibles |
-| EV-05 y EV-06 | RF-09 | Registro de solicitudes de mantenimiento |
-| EV-05 y EV-06 | RF-10 | Seguimiento de mantenimiento |
+| EV-05, EV-06, EV-14 y EV-15 | RF-02 | Consulta de obligaciones pendientes |
+| EV-05, EV-06, EV-14 y EV-15 | RF-03 | Recordatorios de pago |
+| EV-05, EV-06, EV-14 y EV-15 | RF-07 | Consulta de habitaciones disponibles |
+| EV-05, EV-06, EV-14 y EV-15 | RF-09 | Registro de solicitudes de mantenimiento |
+| EV-05, EV-06, EV-14 y EV-15 | RF-10 | Seguimiento de mantenimiento |
 
-La trazabilidad deberá ampliarse cuando se incorporen
-los requisitos RF-13 a RF-16 y se actualice el análisis
-del cuestionario con los resultados definitivos.
+La relación entre los resultados del cuestionario
+y los demás requisitos deberá contrastarse con el
+catálogo definitivo del documento principal.
 
-Las evidencias administrativas y los instrumentos de
-elicitación respaldan la ejecución y autorización de las
-actividades, pero no constituyen por sí solos el origen
-de los requisitos funcionales.
+### 6.7. Relación con el análisis de requisitos
 
-La relación detallada entre hallazgos y requisitos
-funcionales se encuentra en:
+Los resultados del cuestionario aportan información
+complementaria para revisar los criterios relacionados
+con la distribución de servicios básicos, las
+preferencias de notificación y las prórrogas de pago.
 
-[MATRIZ_TRAZABILIDAD.md](MATRIZ_TRAZABILIDAD.md)
+El análisis preliminar contempla hallazgos asociados
+al conflicto CP-01, la ambigüedad AM-02 y la tensión
+TE-01.
 
-### 6.4. Limitaciones
+Las interpretaciones deberán contrastarse con las
+entrevistas y con el análisis de requisitos realizado
+por el equipo.
 
-Los resultados registrados corresponden a una muestra
-preliminar de cuatro participantes. Dos de ellos
-seleccionaron la opción «Ninguna de las anteriores»
-en la pregunta sobre su situación respecto al arriendo.
+Las preferencias del cuestionario no sustituyen
+la validación de las decisiones con las partes
+interesadas.
+
+### 6.8. Limitaciones
+
+La muestra final está conformada por cinco participantes.
+
+Uno de ellos arrienda actualmente una habitación,
+otro ha arrendado anteriormente y tres seleccionaron
+la opción «Ninguna de las anteriores».
 
 Por tanto, los resultados tienen carácter exploratorio
 y no pueden generalizarse a toda la población objetivo.
 
-La recolección permanece abierta y los resultados
-podrán actualizarse con nuevas respuestas.
+Los resultados complementan las entrevistas realizadas,
+pero no reemplazan las necesidades identificadas
+directamente con las partes interesadas.
 
-### 6.5. Análisis preliminar de resultados
+## 7. Trazabilidad general de evidencias
 
-El análisis preliminar del cuestionario CC-01 se
-encuentra documentado en la evidencia EV-06.
+| Evidencias | Fuente | Aspecto respaldado |
+|---|---|---|
+| EV-01 | PI-01 | Autorización de participación y grabación |
+| EV-02, EV-03 y EV-11 | PI-01 | Hallazgos y requisitos identificados mediante la entrevista |
+| EV-04 | CC-01 | Instrumento de elicitación |
+| EV-05 y EV-06 | CC-01 | Resultados y análisis preliminar |
+| EV-07 | PI-02 | Autorización de participación y grabación |
+| EV-08 y EV-12 | PI-02 | Necesidades relacionadas con contratos, pagos, servicios y mantenimiento |
+| EV-09 | AT-01 | Autorización de participación y grabación |
+| EV-10 y EV-13 | AT-01 | Necesidades relacionadas con la búsqueda de alojamiento y condiciones del arriendo |
+| EV-14 y EV-15 | CC-01 | Resultados finales y análisis de necesidades complementarias |
 
-El documento contiene las frecuencias, porcentajes,
-hallazgos, trazabilidad con los requisitos funcionales
-y limitaciones correspondientes a las cuatro respuestas
-registradas hasta el 24 de diciembre de 2026.
+Las evidencias administrativas y los instrumentos
+respaldan la autorización y ejecución de las
+actividades de elicitación.
+
+La asociación específica entre evidencias, hallazgos
+y requisitos funcionales se documenta en:
+
+[MATRIZ_TRAZABILIDAD.md](MATRIZ_TRAZABILIDAD.md)
+
+## 8. Custodia y protección de evidencias
+
+Los documentos que contienen firmas, grabaciones
+o información personal se conservan bajo acceso
+restringido en Google Drive.
+
+Los instrumentos, registros anonimizados y resultados
+agregados se organizan dentro del repositorio del
+proyecto.
+
+### 8.1. Carpeta de evidencias privadas
 
 | Campo | Información |
 |---|---|
-| Identificador | EV-06 |
-| Archivo | ANALISIS_PRELIMINAR.md |
-| Formato | Markdown |
-| Fecha de elaboración | 24/12/2026 |
-| Fuente principal | EV-05 |
-| Número de respuestas analizadas | 4 |
-| Método de procesamiento | Estadística descriptiva |
-| Responsable de revisión | Mayra Córdova |
-| Estado | Disponible — análisis preliminar |
-| Algoritmo de integridad | SHA-256 |
+| Plataforma | Google Drive |
+| Carpeta | TA-PFC-02 — Evidencias FabroArriendos |
+| Administración | Mayra Córdova |
+| Acceso general | Restringido |
+| Acceso del docente | Lector |
+| Finalidad | Custodia y revisión académica |
 
-El análisis contempla las necesidades relacionadas
-con los pagos, la disponibilidad de habitaciones,
-el mantenimiento, la distribución de los servicios
-básicos y la privacidad de los arrendatarios.
+**Enlace de acceso:**
 
-También incorpora hallazgos complementarios para
-la revisión del conflicto CP-01, la ambigüedad AM-02
-y la tensión TE-01.
+https://drive.google.com/drive/u/1/folders/1l8dOamMQ7HgL4nOkSwOgEw8y0IjXH0a6
 
-Las interpretaciones y propuestas de refinamiento
-deberán ser revisadas por el equipo y validadas con
-las partes interesadas antes de modificar el catálogo
-definitivo de requisitos.
+### 8.2. Organización de Google Drive
 
-**Archivo de evidencia:**
+Estructura visible al 26 de diciembre de 2026:
 
-[ANALISIS_PRELIMINAR.md](CC-01/ANALISIS_PRELIMINAR.md)
+```text
+TA-PFC-02 — Evidencias FabroArriendos/
+├── 01-PI-PROPIETARIOS/
+├── 02-AT-ARRENDATARIO/
+├── 03-MT-MANTENIMIENTO/
+└── 04-HERRAMIENTAS/
+```
 
-## 7. Custodia y protección de evidencias
+La carpeta de mantenimiento permite organizar
+documentación asociada a dicho proceso.
 
-Los archivos que contienen firmas, grabaciones o información personal deben mantenerse bajo acceso restringido en Google Drive. Las capturas permiten constatar que existen archivos compartidos, pero no verificar los permisos efectivos de acceso.
+Su existencia no constituye por sí sola evidencia
+de una entrevista adicional.
 
-Los instrumentos y resultados agregados que no
-contienen información personal se organizan dentro
-de la carpeta `evidencias/` del repositorio.
+### 8.3. Organización del cuestionario en GitHub
 
-Para la gestión de las evidencias se consideran los
-siguientes criterios:
+```text
+TA-PFC-02/
+└── evidencias/
+    └── CC-01/
+        ├── CC-01_Instrumento_Cuestionario.pdf
+        ├── CC-01_Resultados_Preliminares_2026-12-24.pdf
+        ├── CC-01_Resultados_Finales_2026-12-26.pdf
+        ├── ANALISIS_PRELIMINAR.md
+        └── ANALISIS_FINAL.md
+```
+
+### 8.4. Criterios de protección
 
 - Protección de la identidad de los participantes.
 - Conservación de los archivos originales.
-- Acceso autorizado a las evidencias sensibles.
+- Acceso restringido a las evidencias sensibles.
+- Acceso de lectura para el docente.
 - Uso de la información con fines académicos.
 - Registro de huellas de integridad SHA-256.
 - Trazabilidad entre evidencias, hallazgos y requisitos.
-- Actualización progresiva del manifiesto.
+- Conservación del historial de versiones.
 
-Los archivos originales deberán conservarse sin modificaciones para permitir la comprobación de sus huellas SHA-256. Las versiones maquetadas o anonimizadas se consideran derivados distintos y requieren hashes propios si se registran como nuevas evidencias.
+Los archivos originales deberán conservarse sin
+modificaciones para permitir su comprobación.
 
-Si un archivo se modifica como resultado de una
-actualización, deberá registrarse su nueva huella
-de integridad, conservando el historial de versiones
-correspondiente.
+Los permisos de acceso deberán mantenerse disponibles
+para el docente durante la revisión de la entrega.
 
-## 8. Historial de actualizaciones
-
-**Nota de fechas:** las filas históricas se mantienen tal como estaban registradas. La fecha comunicada para la actualización de GitHub es 23/12/2026 y la actualización de la carpeta compartida es 25/12/2026; esto no modifica las fechas anteriores del cuestionario CC-01.
+## 9. Historial de actualizaciones
 
 | Fecha | Actualización | Responsable |
 |---|---|---|
 | 22/12/2026 | Creación del manifiesto y registro de las evidencias de PI-01 | Mayra Córdova |
 | 22/12/2026 | Registro de las huellas SHA-256 de las evidencias de PI-01 | Mayra Córdova |
 | 22/12/2026 | Incorporación del instrumento del cuestionario CC-01 y su huella de integridad | Mayra Córdova |
-| 24/12/2026 | Incorporación de EV-05, correspondiente a los resultados preliminares del cuestionario CC-01 | Mayra Córdova |
-| 24/12/2026 | Registro de cuatro respuestas, actualización de la trazabilidad y verificación SHA-256 de EV-05 | Mayra Córdova |
-| 24/12/2026 | Incorporación del documento de análisis preliminar EV-06 | Mayra Córdova |
-| 24/12/2026 | Registro de la huella SHA-256 de EV-06 y actualización de la trazabilidad de los resultados | Mayra Córdova |
-| 25/12/2026 | Actualización comunicada de las carpetas compartidas; incorporación al manifiesto de PI-02 y AT-01 como EV-07 a EV-10 | Erick Alvia, actualización del manifiesto |
-| 25/12/2026 | Recepción de dos huellas SHA-256 declaradas para consentimientos PI-02 y AT-01; cotejo pendiente | Erick Alvia, fuente de los valores |
-| 25/12/2026 | Identificación de nombre inconsistente del audio en la carpeta AT-01 y registro de pendientes de verificación | Actualización documental |
-| 23/12/2026 | Fecha de actualización de GitHub informada por el equipo; sin detalle verificado de commits ni archivos modificados | Equipo ACNV-Fabro-Arriendos |
+| 23/12/2026 | Actualización de GitHub comunicada por el equipo, sin detalle de cambios registrado en el manifiesto | Equipo |
+| 24/12/2026 | Incorporación de EV-05, resultados preliminares del cuestionario | Mayra Córdova |
+| 24/12/2026 | Registro de cuatro respuestas y verificación SHA-256 de EV-05 | Mayra Córdova |
+| 24/12/2026 | Incorporación del análisis preliminar EV-06 | Mayra Córdova |
+| 24/12/2026 | Registro de la huella SHA-256 de EV-06 | Mayra Córdova |
+| 25/12/2026 | Incorporación de las entrevistas PI-02 y AT-01 al manifiesto | Erick Alvia |
+| 25/12/2026 | Recepción de las huellas declaradas de los consentimientos PI-02 y AT-01 | Erick Alvia |
+| 25/12/2026 | Identificación de inconsistencia en el nombre de la grabación AT-01 | Equipo |
+| 26/12/2026 | Actualización del registro para incluir EV-11 a EV-13, cuyos hashes constaban en la tabla de integridad | Equipo |
+| 26/12/2026 | Incorporación del enlace y estructura actualizada de Google Drive | Mayra Córdova |
+| 26/12/2026 | Incorporación de los resultados finales EV-14 | Mayra Córdova |
+| 26/12/2026 | Incorporación del análisis final EV-15 | Mayra Córdova |
+| 26/12/2026 | Actualización de las huellas SHA-256 de EV-14 y EV-15 | Mayra Córdova |
+| 26/12/2026 | Actualización de la trazabilidad del cuestionario con cinco respuestas | Mayra Córdova |
 
-### 8.1. Verificaciones pendientes
+### 9.1. Comprobaciones pendientes
 
-1. Calcular los SHA-256 de los audios EV-08 y EV-10 desde los archivos exactos de Google Drive.
-2. Comprobar contra esos mismos archivos si las huellas declaradas de EV-07 y EV-09 son correctas. Los PDF originales aportados en este chat y las versiones Word adaptadas no presentan esas mismas huellas, por lo que **no puede asumirse identidad binaria**.
-3. Confirmar el contenido de `Entrevista_Audio_PI-02.mp4` ubicado en `02-AT-ARRENDATARIO` y corregir su nomenclatura de forma controlada si corresponde a AT-01.
-4. Confirmar la fecha efectiva y duración de AT-01, si existe registro independiente del consentimiento.
-5. Confirmar si las transcripciones PI-02 y AT-01 y sus registros de primer contacto fueron subidos a Drive; solo entonces asignar nuevas claves de evidencia y hashes.
-6. Precisar los archivos modificados en GitHub el 23/12/2026 mediante el historial de commits, sin alterar los registros históricos del 24/12/2026.
+- Cotejar las huellas declaradas de EV-07 a EV-13
+  con sus archivos exactos de Google Drive.
+- Confirmar la identificación definitiva de la
+  grabación AT-01 y su correspondencia con EV-10.
+- Confirmar las fechas de elaboración de las
+  transcripciones cuando exista el registro respectivo.
+- Comprobar los permisos efectivos de los archivos
+  individuales conservados en Drive.
+- Contrastar la matriz de trazabilidad con el
+  catálogo definitivo de requisitos funcionales.
 
 ---
 
