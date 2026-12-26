@@ -32,7 +32,7 @@
 | EV-03 | Transcripción de la entrevista PI-01 | Fecha de elaboración pendiente de confirmar | Mayra Córdova y Anderson Naranjo | Disponible — SHA-256 verificado |
 | EV-04 | Instrumento del cuestionario CC-01 | 22/12/2026 | Mayra Córdova | Disponible — SHA-256 verificado |
 | EV-05 | Resultados preliminares del cuestionario CC-01 | 24/12/2026 | Mayra Córdova | Disponible — 4 respuestas; SHA-256 verificado |
-| EV-06 | Análisis preliminar de resultados CC-01 | 24/12/2026 | Mayra Córdova | Disponible |
+| EV-06 | Análisis preliminar de resultados CC-01 | 24/12/2026 | Mayra Córdova | Disponible — SHA-256 verificado |
 | EV-07 | Consentimiento informado PI-02 | 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
 | EV-08 | Grabación de entrevista PI-02 | 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
 | EV-09 | Consentimiento informado AT-01 | 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
@@ -42,7 +42,7 @@
 | EV-13 | Transcripción de entrevista AT-01 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Disponible — SHA-256 verificado |
 | EV-14 | Resultados finales del cuestionario CC-01 | 26/12/2026 | Mayra Córdova | Disponible — 5 respuestas; SHA-256 verificado |
 | EV-15 | Análisis final de resultados CC-01 | 26/12/2026 | Mayra Córdova | Disponible — SHA-256 verificado |
-| EV-16 | Registro de validación VA-01 de CP-01 y CP-02 | 26/12/2026 | Anderson Naranjo | Disponible |
+| EV-16 | Registro de validación VA-01 de CP-01 y CP-02 | 26/12/2026 | Anderson Naranjo | Disponible — SHA-256 verificado |
 
 ## 4. Integridad de las evidencias
 
@@ -64,9 +64,15 @@ en el manifiesto. El nombre del archivo de la
 grabación AT-01 también coincide con el registrado
 para EV-10.
 
-Se cotejaron 14 de las 16 evidencias registradas.
-Queda pendiente el cotejo independiente de EV-06
-y EV-16, conservadas en el repositorio.
+El mismo día se descargaron del repositorio los archivos
+de EV-06 y EV-16 y se calcularon sus huellas SHA-256.
+Ambas coincidieron con los valores registrados.
+
+Con este último cotejo, las 16 evidencias registradas
+cuentan con huellas coincidentes: 14 archivos descargados
+de Google Drive y 2 del repositorio. La comprobación
+de integridad no sustituye la revisión del contenido
+ni de los permisos de acceso.
 
 | ID | Archivo original | SHA-256 |
 |---|---|---|
@@ -135,6 +141,13 @@ Verificación del registro de validación:
 Get-FileHash -LiteralPath ".\VA-01_Registro_Validacion.md" -Algorithm SHA256 | Format-List
 ```
 
+Cotejo final de los archivos EV-06 y EV-16 descargados
+del repositorio:
+
+```powershell
+Get-FileHash -LiteralPath ".\ANALISIS_PRELIMINAR.md", ".\VA-01_Registro_Validacion.md" -Algorithm SHA256 | Format-List
+```
+
 ### 4.2. Herramientas de verificación
 
 - Sistema operativo: Windows.
@@ -145,6 +158,7 @@ Get-FileHash -LiteralPath ".\VA-01_Registro_Validacion.md" -Algorithm SHA256 | F
 - Fecha de recepción de hashes adicionales: 25/12/2026.
 - Fecha de actualización final del cuestionario: 26/12/2026.
 - Fecha de cotejo de archivos descargados de Google Drive: 26/12/2026.
+- Fecha de cotejo final de EV-06 y EV-16 descargadas del repositorio: 26/12/2026.
 
 ### 4.3. Control de versiones
 
@@ -520,12 +534,11 @@ para el docente durante la revisión de la entrega.
 | 26/12/2026 | Actualización de las huellas SHA-256 de EV-14 y EV-15 | Mayra Córdova |
 | 26/12/2026 | Actualización de la trazabilidad del cuestionario con cinco respuestas | Mayra Córdova |
 | 26/12/2026 | Incorporación de EV-16, registro de validación VA-01, y de su huella SHA-256 | Anderson Naranjo |
-
 | 26/12/2026 | Cotejo SHA-256 de 14 evidencias descargadas de Google Drive y confirmación del nombre y la huella de EV-10 | Mayra Córdova |
+| 26/12/2026 | Cotejo SHA-256 de EV-06 y EV-16 descargadas del repositorio; cierre de la verificación de las 16 huellas registradas | Mayra Córdova |
 
 ### 9.1. Comprobaciones pendientes
 
-- Cotejar las huellas SHA-256 de EV-06 y EV-16.
 - Confirmar el contenido de la grabación AT-01 si no
   se ha revisado directamente.
 - Confirmar las fechas de elaboración de las
