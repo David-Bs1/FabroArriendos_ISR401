@@ -1453,13 +1453,36 @@ PC-08 & Contexto académico y del proyecto & Cuatro integrantes, entrega documen
 
 La descripción previa del proyecto contemplaba dos vertientes: \textbf{búsqueda de alojamiento para estudiantes} y \textbf{administración para arrendadores}. Sin embargo, el alcance vigente de este documento (AL-01 a AL-08) se concentra en la administración de inmuebles y no contempla expresamente anuncios públicos, búsquedas, filtros o comparación entre propiedades. AT-01 sí identifica necesidades vinculadas con esa vertiente. Por tanto, el equipo deberá \textbf{decidir y registrar formalmente} si amplía el alcance o si reserva la búsqueda pública para una versión futura; no corresponde incorporarla tácitamente como requisito aprobado.
 
-\newpage
-\noindent\textbf{Referencias metodológicas:}
-\begin{enumerate}[leftmargin=*]
-  \item ISO, IEC y IEEE. (2018). \emph{ISO/IEC/IEEE 29148:2018: Systems and software engineering---Life cycle processes---Requirements engineering}. International Organization for Standardization. \url{https://www.iso.org/standard/72089.html}.
-  \item International Institute of Business Analysis. (2015). \emph{A Guide to the Business Analysis Body of Knowledge (BABOK Guide)}, versión 3. IIBA. \url{https://www.iiba.org/knowledgehub/business-analysis-body-of-knowledge-babok-guide/}.
-  \item Mendelow, A. L. (1981). \emph{Environmental Scanning: The Impact of the Stakeholder Concept}. Proceedings of the Second International Conference on Information Systems, Cambridge, MA, pp. 407--418. [Referencia histórica de la matriz poder--interés].
-\end{enumerate}
+\clearpage
+\section{Diagrama de contexto}
+Un arrendatario puede informar un daño por teléfono y la propietaria anotarlo después. En ese recorrido, quien comunica el daño es una fuente de información y quien lo registra interactúa directamente con FabroArriendos. Esta separación delimita la responsabilidad del sistema de acuerdo con AL-01 a AL-08 y las exclusiones EX-01 a EX-06.
+
+\begin{center}
+\includegraphics[width=\linewidth]{figuras/Diagrama_Contexto.pdf}
+\par\small\textbf{Figura 1.} Flujos de información del negocio hacia el sistema propuesto.\\
+Fuente: procesos de esta entrega y hallazgos de PI-01, PI-02 y AT-01.
+\end{center}
+El diagrama representa entradas al negocio y consultas administrativas. La propietaria coordina las respuestas a terceros por los medios disponibles. Una visita programada no reserva una habitación, y el registro de un pago no mueve dinero. Queda por validar si el arrendatario necesita una cuenta propia y si la administración de servicios y avisos se incorpora al alcance inicial.
+
+\section{Gestión del proyecto}
+\subsection{Roles y revisión cruzada}
+La distribución procede de los archivos README de las dos entregas. Las revisiones de la última columna se proponen para evitar que un cambio en el catálogo deje sin actualizar los modelos o las evidencias. La planificación separa la elaboración de cada producto de su verificación \cite{swebok}.
+\begin{tabularx}{\linewidth}{|p{2.9cm}|X|X|}\hline
+\rowcolor{fondo}\textbf{Integrante}&\textbf{Responsabilidad}&\textbf{Comprobación propuesta}\\\hline
+Mayra Córdova & Organización, alcance, consentimiento, evidencias, RF-01 a RF-04 e integración de E2. & Verificar que el manifiesto y la matriz identifiquen las mismas fuentes.\\\hline
+Anderson Naranjo & Plan e instrumentos, custodia, RF-05 a RF-08 y análisis. & Revisar dependencias, contradicciones y cuestiones abiertas de cada módulo.\\\hline
+Erick Alvia & Interesados, contexto, RF-09 a RF-12 y priorización. & Justificar cada prioridad y recalcular totales si cambia el catálogo.\\\hline
+David Vaca & Contexto gráfico, gestión e integración técnica de E1, RF-13 a RF-16 y casos de uso de E2. & Contrastar el diagrama con las fichas, comprobar los vínculos RF--CU y compilar desde una copia limpia.\\\hline
+\end{tabularx}
+
+\clearpage
+\renewcommand{\refname}{Referencias}
+\phantomsection
+\addcontentsline{toc}{section}{Referencias}
+
+\nocite{ieee29148,babok,mendelow}
+\bibliographystyle{ieeetr}
+\bibliography{referencias}
 
 
 
