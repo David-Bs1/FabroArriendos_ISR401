@@ -74,6 +74,22 @@ La documentación utiliza códigos para identificar a las personas entrevistadas
 
 [Carpeta institucional de evidencias](https://drive.google.com/drive/u/1/folders/1l8dOamMQ7HgL4nOkSwOgEw8y0IjXH0a6)
 
+### Verificación de integridad
+
+El 26 de diciembre de 2026 se completó el cotejo de las huellas SHA-256 de las 16 evidencias registradas en el manifiesto.
+
+Se verificaron 14 archivos descargados de Google Drive y dos archivos conservados en el repositorio, correspondientes a EV-06 y EV-16.
+
+| Procedencia | Archivos cotejados | Coincidencias |
+| --- | ---: | ---: |
+| Google Drive | 14 | 14 |
+| Repositorio GitHub | 2 | 2 |
+| **Total** | **16** | **16** |
+
+Las 16 huellas calculadas coincidieron con las registradas en el manifiesto. No quedaron evidencias pendientes de cotejo SHA-256.
+
+La comprobación se realizó mediante Windows PowerShell 5.1, utilizando el algoritmo SHA-256.
+
 ## Priorización de requisitos
 
 Los 16 requisitos funcionales candidatos fueron clasificados mediante MoSCoW, considerando su valor de negocio y el riesgo asociado a su omisión.
@@ -140,7 +156,8 @@ Las dependencias específicas de cada documento se encuentran en el README de su
 | Cuestionarios complementarios | 1 |
 | Respuestas finales del cuestionario | 5 |
 | Evidencias registradas en la E2 | 16 |
-| Evidencias cotejadas mediante SHA-256 | 14 |
+| Evidencias cotejadas mediante SHA-256 | 16 |
+| Evidencias pendientes de cotejo SHA-256 | 0 |
 | Requisitos funcionales candidatos | 16 |
 | Requisitos priorizados | 16 |
 | Conflictos resueltos | 2 |
