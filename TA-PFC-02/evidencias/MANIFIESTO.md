@@ -55,7 +55,7 @@ Los días 22 y 24 de diciembre de 2026 se registraron las huellas SHA-256 de las
 | EV-07 | PI-02_Consentimiento_Firmado.pdf, nombre visible en Drive | `AAC81C0D04918CB541C98A19FDB0EF6295CC254A90FCB04E0795B7402E51C9DF` |
 | EV-08 | PI-02_Entrevista_Audio_Propietaria_2026-12-03.mp4 | `E5E8991A0603948B55BC5ED5F163230227831907644415F799035C2C9468D9DF` |
 | EV-09 | Consentimiento_AT-01.pdf, nombre visible en Drive | `617FA4E268AFC925C15DE6EFAFB35D834D347885807824A44D4A263FF62B0C1F` |
-| EV-10 | Entrevista_Audio_PI-02.mp4, nombre visible en la carpeta AT-01; identificación por confirmar | `6300E9C787F10349A007DD6C6992B5B1EEC58FD3160995794EA8F4A10A4768B0` |
+| EV-10 | Entrevista_Audio_AT-01.mp4 | `6300E9C787F10349A007DD6C6992B5B1EEC58FD3160995794EA8F4A10A4768B0` |
 
 ### 4.1. Comandos utilizados
 
@@ -133,8 +133,7 @@ funcionales candidatos del sistema FabroArriendos.
 | Consentimiento informado | Firmado |
 | Evidencias asociadas en Drive | EV-07 y EV-08 |
 
-El contenido de la entrevista aborda arrendamiento de un departamento, contratos, registro de ingresos y egresos, servicios básicos y mantenimiento. La transcripción puede respaldar el análisis de requisitos; se deberá registrar formalmente en el inventario compartido una vez confirmada su ubicación, nombre y huella de integridad.
-
+El contenido de la entrevista aborda arrendamiento de un departamento, contratos, registro de ingresos y egresos, servicios básicos y mantenimiento.
 ### 5.2. Entrevista AT-01
 
 | Campo | Información |
@@ -151,11 +150,9 @@ El contenido de la entrevista aborda arrendamiento de un departamento, contratos
 | Consentimiento informado | Firmado |
 | Evidencias asociadas en Drive | EV-09 y EV-10 |
 
-La entrevista describe la búsqueda de alojamiento, la influencia del precio y ubicación, la comprobación de condiciones, los comprobantes de pagos y la importancia de información actualizada. **Observación de nomenclatura:** en la carpeta `02-AT-ARRENDATARIO` se muestra el archivo `Entrevista_Audio_PI-02.mp4`, aunque el código PI-02 pertenece a la propietaria. Es necesario verificar si el archivo corresponde efectivamente a AT-01 antes de vincularlo de manera definitiva.
+La entrevista describe la búsqueda de alojamiento, la influencia del precio y ubicación, la comprobación de condiciones, los comprobantes de pagos y la importancia de información actualizada.
 
 ### 5.3. Organización de la carpeta compartida al 25/12/2026
-
-Según las capturas proporcionadas, la carpeta `GA-PE-02-SUM-CHR` contiene las subcarpetas siguientes:
 
 | Carpeta | Contenido verificado visualmente |
 |---|---|
