@@ -3447,12 +3447,53 @@ La \textbf{propietaria} es el actor operativo identificado en el catálogo. Regi
 \par\small\textbf{Figura 1.} Asociación de la propietaria con doce objetivos de uso. El rectángulo delimita FabroArriendos. Notación UML \cite{uml251}.
 \end{center}
 
+\clearpage
+\begingroup
+\small\singlespacing
+\setlength{\parindent}{0pt}
+\subsection{CU-01 -- Registrar un pago}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Actor principal & Propietaria. \\ \hline
+Trazabilidad & RF-01. PI-01, H-05. \\ \hline
+Objetivo & Dejar constancia de un pago recibido por un período de arriendo. \\ \hline
+Precondiciones & La propietaria tiene acceso al inmueble y puede identificar al arrendatario. El pago ya se efectuó por un medio externo. \\ \hline
+Inicio & La propietaria recibe la confirmación de un pago. \\ \hline
+Flujo principal & \textbf{1.} La propietaria elige al arrendatario e inicia el registro.\par \textbf{2.} El sistema muestra la ficha seleccionada y solicita importe, fecha, período y método.\par \textbf{3.} La propietaria ingresa los datos y revisa el resumen.\par \textbf{4.} La propietaria confirma. El sistema guarda el pago vinculado al arrendatario y muestra los datos registrados. \\ \hline
+Alternativas & 3a. Si falta el período, el sistema lo señala y conserva los otros campos. La propietaria completa el dato y vuelve al paso 3. Si cancela antes de confirmar, no se añade ningún pago. \\ \hline
+Postcondiciones & Queda registrado un pago recuperable en el historial de RF-04. La actualización automática de obligaciones sigue pendiente de definición. \\ \hline
+Comprobación & Registrar un pago ficticio de USD 90. Corregir el período y confirmar una vez. Comprobar que hay un solo registro y que conserva el valor, la fecha, el período y el método de pago. \\ \hline
+\end{tabularx}
+\clearpage
+\subsection{CU-02 -- Consultar el detalle de servicios}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Actor principal & Propietaria. \\ \hline
+Trazabilidad & RF-14 y datos de RF-13 (propuestos). Hallazgo H-07 de PI-01, pendiente de contraste con la transcripción. \\ \hline
+Objetivo & Explicar qué importes constan en el registro de servicios de un período. \\ \hline
+Precondiciones & La propietaria tiene permiso para consultar el inmueble. El inmueble está registrado. La búsqueda puede devolver cero o más gastos. \\ \hline
+Inicio & Se necesita aclarar una cuota de servicios. \\ \hline
+Flujo principal & \textbf{1.} La propietaria elige el inmueble, el servicio y el período.\par \textbf{2.} El sistema busca gastos que cumplan esos criterios.\par \textbf{3.} La propietaria selecciona el registro que desea revisar.\par \textbf{4.} El sistema muestra el total, el criterio consignado y las cuotas registradas por habitación. \\ \hline
+Alternativas & 2a. Sin coincidencias, se informa del resultado y se vuelve al paso 1. 4a. Si solo consta el total, se muestra el importe y la indicación de reparto pendiente. La consulta termina sin estimar cuotas. \\ \hline
+Postcondiciones & La consulta deja intactos el gasto, los pagos y las obligaciones. La pantalla distingue un reparto pendiente de una cuota con valor cero. \\ \hline
+Comprobación & Comparar dos períodos de prueba, uno con detalle y otro sin él. Verificar que ningún importe se copia entre períodos. \\ \hline
+\end{tabularx}
+\clearpage
+\subsection{CU-03 -- Registrar un aviso}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Actor principal & Propietaria. \\ \hline
+Trazabilidad & RF-15 (propuesto). Hallazgo H-08 de PI-01, pendiente de contraste con la transcripción. \\ \hline
+Objetivo & Conservar un aviso asociado al inmueble o habitación correspondiente. \\ \hline
+Precondiciones & La propietaria tiene acceso y el destino figura en el registro administrativo. \\ \hline
+Inicio & La propietaria necesita dejar constancia de un aviso. \\ \hline
+Flujo principal & \textbf{1.} La propietaria abre un nuevo aviso y selecciona el destino.\par \textbf{2.} El sistema muestra el destino elegido y solicita la fecha, el asunto y el contenido.\par \textbf{3.} La propietaria ingresa los datos, revisa el aviso y confirma.\par \textbf{4.} El sistema guarda el texto con su fecha y destino y muestra el registro. \\ \hline
+Alternativas & 3a. Si el contenido está vacío, el sistema indica qué falta y conserva el borrador en pantalla. La propietaria puede corregirlo y repetir el paso 3 o cancelar sin crear un registro. \\ \hline
+Postcondiciones & El aviso queda disponible para RF-16. El registro no acredita envío ni lectura por un destinatario. \\ \hline
+Comprobación & Crear un aviso de prueba para una habitación y comprobar que su contenido se recupera sin aparecer como enviado. \\ \hline
+\end{tabularx}
+\par\medskip
+\noindent\textbf{Uso de inteligencia artificial.} Se utilizó ChatGPT para preparar los borradores de estas tres fichas y probar su formato en LaTeX. Las comprobaciones descritas son pruebas propuestas para el sistema.
+\par
+\endgroup
 
-\subsection{Especificación del caso de uso CU-01}
-
-\subsection{Especificación del caso de uso CU-02}
-
-\subsection{Especificación del caso de uso CU-03}
 
 \subsection{Trazabilidad entre requisitos y casos de uso}
 
