@@ -27,42 +27,46 @@
 
 | ID | Evidencia | Fecha | Responsable | Estado |
 |---|---|---|---|---|
-| EV-01 | Consentimiento informado PI-01 | 05/12/2026 | Mayra Córdova y Anderson Naranjo | Disponible |
-| EV-02 | Grabación de la entrevista PI-01 | 05/12/2026 | Mayra Córdova y Anderson Naranjo | Disponible |
-| EV-03 | Transcripción de la entrevista PI-01 | Fecha de elaboración pendiente de confirmar | Mayra Córdova y Anderson Naranjo | Disponible |
-| EV-04 | Instrumento del cuestionario CC-01 | 22/12/2026 | Mayra Córdova | Disponible |
-| EV-05 | Resultados preliminares del cuestionario CC-01 | 24/12/2026 | Mayra Córdova | Disponible — 4 respuestas |
+| EV-01 | Consentimiento informado PI-01 | 05/12/2026 | Mayra Córdova y Anderson Naranjo | Disponible — SHA-256 verificado |
+| EV-02 | Grabación de la entrevista PI-01 | 05/12/2026 | Mayra Córdova y Anderson Naranjo | Disponible — SHA-256 verificado |
+| EV-03 | Transcripción de la entrevista PI-01 | Fecha de elaboración pendiente de confirmar | Mayra Córdova y Anderson Naranjo | Disponible — SHA-256 verificado |
+| EV-04 | Instrumento del cuestionario CC-01 | 22/12/2026 | Mayra Córdova | Disponible — SHA-256 verificado |
+| EV-05 | Resultados preliminares del cuestionario CC-01 | 24/12/2026 | Mayra Córdova | Disponible — 4 respuestas; SHA-256 verificado |
 | EV-06 | Análisis preliminar de resultados CC-01 | 24/12/2026 | Mayra Córdova | Disponible |
-| EV-07 | Consentimiento informado PI-02 | 03/12/2026 | Erick Alvia | Registrado — hash declarado |
-| EV-08 | Grabación de entrevista PI-02 | 03/12/2026 | Erick Alvia | Registrado — hash declarado |
-| EV-09 | Consentimiento informado AT-01 | 03/12/2026 | Erick Alvia | Registrado — hash declarado |
-| EV-10 | Grabación de entrevista AT-01 | Fecha indicada: 03/12/2026 | Erick Alvia | Registrado — hash declarado |
-| EV-11 | Transcripción de entrevista PI-01 en PDF | Fecha de elaboración pendiente de confirmar | Equipo | Registrado — hash declarado |
-| EV-12 | Transcripción de entrevista PI-02 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Registrado — hash declarado |
-| EV-13 | Transcripción de entrevista AT-01 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Registrado — hash declarado |
-| EV-14 | Resultados finales del cuestionario CC-01 | 26/12/2026 | Mayra Córdova | Disponible — 5 respuestas |
-| EV-15 | Análisis final de resultados CC-01 | 26/12/2026 | Mayra Córdova | Disponible |
+| EV-07 | Consentimiento informado PI-02 | 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
+| EV-08 | Grabación de entrevista PI-02 | 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
+| EV-09 | Consentimiento informado AT-01 | 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
+| EV-10 | Grabación de entrevista AT-01 | Fecha indicada: 03/12/2026 | Erick Alvia | Disponible — SHA-256 verificado |
+| EV-11 | Transcripción de entrevista PI-01 en PDF | Fecha de elaboración pendiente de confirmar | Equipo | Disponible — SHA-256 verificado |
+| EV-12 | Transcripción de entrevista PI-02 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Disponible — SHA-256 verificado |
+| EV-13 | Transcripción de entrevista AT-01 | Fecha de elaboración pendiente de confirmar | Erick Alvia | Disponible — SHA-256 verificado |
+| EV-14 | Resultados finales del cuestionario CC-01 | 26/12/2026 | Mayra Córdova | Disponible — 5 respuestas; SHA-256 verificado |
+| EV-15 | Análisis final de resultados CC-01 | 26/12/2026 | Mayra Córdova | Disponible — SHA-256 verificado |
 | EV-16 | Registro de validación VA-01 de CP-01 y CP-02 | 26/12/2026 | Anderson Naranjo | Disponible |
 
 ## 4. Integridad de las evidencias
 
 Las huellas SHA-256 permiten identificar los archivos
-registrados y comprobar posteriormente si su contenido
-ha sido modificado.
+registrados y comprobar si su contenido ha sido
+modificado posteriormente.
 
 Las evidencias EV-01 a EV-06 fueron registradas durante
-los días 22 y 24 de diciembre de 2026.
+los días 22 y 24 de diciembre de 2026. Las huellas
+de EV-07 a EV-13 fueron incorporadas por el equipo.
+El 26 de diciembre se registraron también las huellas
+de EV-14, EV-15 y EV-16.
 
-Las huellas de EV-07 a EV-13 corresponden a los valores
-incorporados al manifiesto por el equipo y deberán
-cotejarse con los archivos exactos conservados en Drive.
+El 26 de diciembre de 2026 se cotejaron los archivos
+descargados de Google Drive mediante Windows
+PowerShell 5.1. Las huellas de EV-01 a EV-05 y
+EV-07 a EV-15 coincidieron con los valores registrados
+en el manifiesto. El nombre del archivo de la
+grabación AT-01 también coincide con el registrado
+para EV-10.
 
-El 26 de diciembre de 2026 se incorporaron las huellas
-de los resultados finales del cuestionario CC-01 y su
-documento de análisis.
-
-En la misma fecha se incorporó la huella del registro
-de validación VA-01 (EV-16).
+Se cotejaron 14 de las 16 evidencias registradas.
+Queda pendiente el cotejo independiente de EV-06
+y EV-16, conservadas en el repositorio.
 
 | ID | Archivo original | SHA-256 |
 |---|---|---|
@@ -89,6 +93,13 @@ Verificación general de archivos:
 
 ```powershell
 Get-ChildItem -File | Get-FileHash -Algorithm SHA256 | Format-List
+```
+
+Cotejo de archivos descargados de Google Drive, incluidas
+las subcarpetas:
+
+```powershell
+Get-ChildItem -Recurse -File | Get-FileHash -Algorithm SHA256 | Format-List
 ```
 
 Verificación de los resultados preliminares:
@@ -133,6 +144,7 @@ Get-FileHash -LiteralPath ".\VA-01_Registro_Validacion.md" -Algorithm SHA256 | F
 - Fecha de actualización preliminar: 24/12/2026.
 - Fecha de recepción de hashes adicionales: 25/12/2026.
 - Fecha de actualización final del cuestionario: 26/12/2026.
+- Fecha de cotejo de archivos descargados de Google Drive: 26/12/2026.
 
 ### 4.3. Control de versiones
 
@@ -219,9 +231,11 @@ AT-01, registrado anteriormente con el nombre
 El manifiesto actualizado identifica el archivo como
 `Entrevista_Audio_AT-01.mp4`.
 
-La correspondencia entre el contenido de la grabación,
-su identificación y la huella registrada debe
-confirmarse con el archivo definitivo.
+El 26 de diciembre de 2026 se comprobó que el archivo
+descargado de Google Drive coincide en nombre y
+huella SHA-256 con EV-10. Este cotejo verifica la
+integridad del archivo respecto al manifiesto, pero
+no sustituye la revisión del contenido de la grabación.
 
 ## 6. Cuestionario complementario CC-01
 
@@ -507,12 +521,13 @@ para el docente durante la revisión de la entrega.
 | 26/12/2026 | Actualización de la trazabilidad del cuestionario con cinco respuestas | Mayra Córdova |
 | 26/12/2026 | Incorporación de EV-16, registro de validación VA-01, y de su huella SHA-256 | Anderson Naranjo |
 
+| 26/12/2026 | Cotejo SHA-256 de 14 evidencias descargadas de Google Drive y confirmación del nombre y la huella de EV-10 | Mayra Córdova |
+
 ### 9.1. Comprobaciones pendientes
 
-- Cotejar las huellas declaradas de EV-07 a EV-13
-  con sus archivos exactos de Google Drive.
-- Confirmar la identificación definitiva de la
-  grabación AT-01 y su correspondencia con EV-10.
+- Cotejar las huellas SHA-256 de EV-06 y EV-16.
+- Confirmar el contenido de la grabación AT-01 si no
+  se ha revisado directamente.
 - Confirmar las fechas de elaboración de las
   transcripciones cuando exista el registro respectivo.
 - Comprobar los permisos efectivos de los archivos
