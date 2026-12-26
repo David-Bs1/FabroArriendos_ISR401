@@ -1847,7 +1847,7 @@ pendientes de validación con la propietaria:
 
     \item Las advertencias ante visitas programadas
     en horarios coincidentes y cualquier regla
-    asociada a dichos conflictos de horario.
+    asociada a dichos conflictos de horario (CP-02).
 
     \item Los datos de contacto de la persona
     interesada que sea necesario registrar,
@@ -2126,7 +2126,7 @@ Conflicto reportado entre partes interesadas
 sobre la distribución de los costos de servicios
 básicos. &
 Pendiente de validación \\ \hline
-CP-02 & H-03, RF-08 y CU-08 & Coincidencia de visitas que requieren la atención de la misma propietaria. & Propuesta por validar \\ \hline
+CP-02 & H-03, RF-08 y CU-08 & Posible conflicto operativo: visitas coincidentes que requieren la atención de la misma propietaria. & Pendiente de validación \\ \hline
 AM-01 &
 RF-06, RF-07 y H-03 &
 Ambigüedad sobre las reservas y la disponibilidad
@@ -2190,7 +2190,7 @@ reclamos. RF-13 y RF-14 separan el registro del gasto de la decisión de reparto
 \Needspace{11\baselineskip}
 \subsubsection{CP-02 -- Coincidencia de visitas y capacidad de atención}
 
-\textbf{Evidencia.} En EV-03, líneas 31--35 (H-03), la propietaria explica que en ocasiones llegan varios interesados al mismo tiempo y no puede atenderlos a todos. También describe cancelaciones de última hora.
+\textbf{Evidencia.} En EV-03, línea 35 (H-03), la propietaria explica que en ocasiones llegan varios interesados al mismo tiempo y no puede atenderlos a todos. También describe cancelaciones de última hora.
 
 \textbf{Efecto sobre RF-08 y CU-08.} Dos visitas individuales a habitaciones distintas pueden requerir a la misma persona a la misma hora. Revisar solo la habitación dejaría pasar esa coincidencia. Se desconoce si las llegadas simultáneas se debieron a citas duplicadas, retrasos o visitas sin cita. La regla de agenda es una propuesta pendiente de validación.
 
@@ -2394,7 +2394,7 @@ podría mantener la discrepancia. \\ \hline
 
 \end{longtable}
 
-\noindent\textbf{Propuesta para revisión.} Conservar el total, el criterio aplicado en ese inmueble y los importes anotados por la propietaria, incluido el monto cubierto por el arriendo cuando corresponda. Así se puede explicar el cobro sin imponer una fórmula ni inferir consumos individuales. Si falta el detalle, RF-14 deberá indicarlo.
+\noindent\textbf{Propuesta para revisión.} Conservar el total, el criterio aplicado en ese inmueble y los importes anotados por la propietaria, incluido el monto cubierto por el arriendo cuando corresponda. Así se puede explicar el cobro sin imponer una fórmula ni inferir consumos individuales. Si falta el detalle, RF-14 deberá indicarlo. La propuesta parte de A1 y atenúa su limitación al conservar el criterio y el total; no adopta el cálculo configurable de A2 ni el criterio único de A3 mientras CP-01 siga abierto.
 
 \noindent\textbf{Validación pendiente.} Revisar con la propietaria y los arrendatarios un ejemplo de gasto incluido y otro con excedente. Confirmar qué parte corresponde a cada persona y quién puede consultar el detalle. HC-06 recoge preferencias sobre el contrato y deja abierto CP-01.
 
@@ -2864,8 +2864,8 @@ cuyo registro corresponde a RF-09. &
 RF-09 debe implementarse antes que RF-12. &
 Identificada \\ \hline
 
-DP-09 & RF-14 depende de RF-13 & Datos & La consulta recupera el gasto y el detalle consignado. & Probar gastos con y sin cuotas. & Propuesta \\ \hline
-DP-10 & RF-16 depende de RF-15 & Datos & El filtro utiliza la fecha y el destino del aviso. & Probar el registro antes de la consulta. & Propuesta \\ \hline
+DP-09 & RF-14 depende de RF-13 & Datos & La consulta recupera el gasto y el detalle consignado mediante RF-13. & El detalle solo será completo si se consignan el criterio y las cuotas. & Identificada \\ \hline
+DP-10 & RF-16 depende de RF-15 & Datos & El filtro utiliza la fecha, el tipo y el destino de los avisos registrados mediante RF-15. & La consulta solo recupera avisos registrados mediante RF-15. & Identificada \\ \hline
 \end{longtable}
 }
 
@@ -3027,7 +3027,7 @@ Fecha, hora y habitación de la visita;
 criterio de verificación definido. &
 Estados de la visita, advertencias por horarios
 coincidentes y datos de contacto, ya señalados
-en RF-08 (TE-01). &
+en RF-08 (CP-02 y TE-01). &
 Requiere aclaración \\ \hline
 
 RF-09 &
@@ -3069,10 +3069,10 @@ señalados como pendientes en el módulo; protección
 de los datos que puedan contener (RE-04). &
 Requiere aclaración \\ \hline
 
-RF-13 & Inmueble, servicio, período, total y detalle opcional. & Identificar al arrendatario y distinguir un importe cubierto de un reparto pendiente. & Requiere aclaración \\ \hline
-RF-14 & Consulta del total y las cuotas consignadas. & Definir permisos y tratamiento de diferencias entre importes. & Requiere aclaración \\ \hline
-RF-15 & Fecha, asunto, contenido, tipo y destino. & Precisar acceso y conservación de avisos individuales. & Requiere aclaración \\ \hline
-RF-16 & Filtro por tipo, destino y fechas. & Definir acceso al historial al finalizar el arriendo. & Requiere aclaración \\ \hline
+RF-13 & Inmueble, servicio, período, total y detalle opcional. & Registro de los inmuebles y los arrendatarios; distinguir un importe cubierto de un reparto pendiente. & Requiere aclaración \\ \hline
+RF-14 & Consulta del total y las cuotas consignadas. & Definir permisos y tratamiento de diferencias entre importes; aspectos heredados de RF-13 (DP-09). & Requiere aclaración \\ \hline
+RF-15 & Fecha, asunto, contenido, tipo y destino. & Registro de los inmuebles y los arrendatarios; acceso y conservación de avisos individuales. & Requiere aclaración \\ \hline
+RF-16 & Filtro por tipo, destino y fechas. & Definir acceso al historial al finalizar el arriendo; aspectos heredados de RF-15 (DP-10). & Requiere aclaración \\ \hline
 \end{longtable}
 }
 
@@ -3319,7 +3319,8 @@ Cada requisito responde a una necesidad registrada
 en los hallazgos, y RF-08 separa los aspectos
 confirmados de las propuestas del equipo. El módulo
 de mantenimiento declara que RF-09 a RF-12 son
-propuestas derivadas de PI-01. Su
+propuestas derivadas de PI-01, y RF-13 a RF-16
+registran sus aspectos por validar. Su
 adecuación a las necesidades reales solo podrá
 confirmarse mediante la validación con la
 propietaria. &
