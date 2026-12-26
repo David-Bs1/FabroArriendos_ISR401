@@ -25,6 +25,10 @@
 | RF-10 | Actualizar el seguimiento de mantenimiento | PI-01 | H-09, H-10 | 12:35–13:36 y 13:42–14:52 |
 | RF-11 | Consultar historial de mantenimiento | PI-01 | H-10 | 13:42–14:52 |
 | RF-12 | Adjuntar evidencias fotográficas de daños | PI-01 | H-09 | 12:35–13:36 |
+| RF-13 | Registrar un gasto de servicios | PI-01 | H-07 | 10:32–11:35 |
+| RF-14 | Consultar el detalle de servicios | PI-01 | H-07 | 10:32–11:35 |
+| RF-15 | Registrar un aviso | PI-01 | H-08 | 11:43–12:27 |
+| RF-16 | Consultar avisos registrados | PI-01 | H-08 | 11:43–12:27 |
 
 ### 2.1. Fuente de información
 
@@ -96,41 +100,74 @@ La siguiente matriz relaciona los hallazgos preliminares del cuestionario comple
 | RF-10 | PI-01 | CC-01; PI-02 | H-09, H-10, HC-07, HC-08 |
 | RF-11 | PI-01 | No identificada | H-10 |
 | RF-12 | PI-01 | No identificada | H-09 |
+| RF-13 | PI-01 | CC-01 (contexto de CP-01) | H-07 |
+| RF-14 | PI-01 | CC-01 (contexto de CP-01) | H-07 |
+| RF-15 | PI-01 | No identificada | H-08 |
+| RF-16 | PI-01 | No identificada | H-08 |
 
 La fuente principal de RF-09 a RF-12 es PI-01. PI-02 aporta información contextual sobre reportes de mantenimiento y su registro en el teléfono. AT-01 describe experiencias con interrupciones de agua y luz. Los resultados complementarios de CC-01 se presentan en la sección 3.
 
 ## 5. Trazabilidad de conflictos y ambigüedades
 
-| Identificador | Elemento analizado | Evidencia complementaria | Hallazgo | Estado |
+| Identificador | Elemento analizado | Evidencia | Hallazgo | Estado |
 |---|---|---|---|---|
-| CP-01 | Distribución de los costos de servicios básicos | EV-05, EV-06 | HC-06 | Pendiente de resolución |
-| AM-02 | Recordatorios y fechas de pago | EV-05, EV-06 | HC-04, HC-05 | Pendiente de validación |
+| CP-01 | Distribución de servicios entre arrendatarios, RF-13 y RF-14 | EV-03, líneas 49–53, EV-05 y EV-06 | H-07 y HC-06 | Pendiente de resolución |
+| CP-02 | Coincidencia de visitas, RF-08 y CU-08 | EV-03, línea 35 | H-03 | Posible conflicto operativo por validar |
+| AM-01 | Reservas y disponibilidad, RF-06 y RF-07 | EV-03, líneas 31–35 | H-02 y H-03 | Pendiente de validación |
+| AM-02 | Recordatorios y fechas de pago | EV-03, líneas 45–49, EV-05 y EV-06 | H-06, HC-04, HC-05 | Pendiente de validación |
 | TE-01 | Información personal y privacidad | EV-05, EV-06 | HC-09 | Pendiente de validación |
 
 Los resultados complementarios aportan información para analizar estos elementos, pero no constituyen una resolución formal ni una aprobación por parte de la propietaria.
 
 ## 6. Estado y limitaciones de la trazabilidad
 
-Los requisitos RF-01 a RF-12 corresponden al catálogo de requisitos funcionales candidatos documentado en el LaTeX de TA-PFC-02. La fuente primaria registrada es PI-01; CC-01 proporciona los hallazgos complementarios indicados en la sección 3. PI-02 y AT-01 aportan contexto adicional al módulo de mantenimiento, según la descripción incluida en el LaTeX.
+Los requisitos RF-01 a RF-16 corresponden al catálogo de requisitos funcionales candidatos documentado en el LaTeX de TA-PFC-02. La fuente primaria registrada es PI-01; CC-01 proporciona los hallazgos complementarios indicados en la sección 3. PI-02 y AT-01 aportan contexto adicional al módulo de mantenimiento, según la descripción incluida en el LaTeX.
 
 Los resultados de CC-01 corresponden a cuatro respuestas, de las cuales dos pertenecen a personas que no se identificaron con las situaciones de arrendamiento previstas. Por ello, los hallazgos tienen carácter exploratorio y no son generalizables a toda la población objetivo.
 
-El catálogo documentado en el LaTeX comprende RF-01 a RF-12; RF-13 a RF-16 no aparecen formulados en esa versión. La relación entre requisitos y casos de uso se incorporará con los modelos correspondientes.
+Se cotejó el archivo de texto EV-03 con la huella SHA-256 del manifiesto. La numeración incluye líneas en blanco. Los tiempos provienen de la tabla de hallazgos y siguen pendientes de contraste con el audio EV-02.
+
+| Pasaje de EV-03 | Hallazgo | Aplicación |
+|---|---|---|
+| Líneas 41–45 | H-05 | RF-01 y CU-01. Comprobar la ficha ante nombres similares. |
+| Líneas 49–53 | H-07 | RF-13 y RF-14, CU-11 y CU-02. Conservar el criterio y las cuotas por arrendatario cuando consten. |
+| Líneas 55–59 y 77 | H-08 | RF-15 y RF-16, CU-03 y CU-12. Separar avisos por inmueble de avisos individuales. |
+
+Los campos, filtros y prioridades son propuestas por validar. HC-06 no determina una fórmula de reparto.
 
 ### 6.1. Actividad de análisis adicional: priorización preliminar MoSCoW
 
-La **priorización preliminar MoSCoW** se elaboró como análisis documental a partir del catálogo RF-01 a RF-12, de los hallazgos PI-01 y de las restricciones ya recogidas en las entregas del proyecto. No es una actividad adicional de elicitación con participantes y no generó por sí misma grabaciones, consentimientos, encuestas ni resultados empíricos nuevos.
+La **priorización preliminar MoSCoW** se elaboró como análisis documental a partir del catálogo RF-01 a RF-16, de los hallazgos PI-01 y de las restricciones ya recogidas en las entregas del proyecto. No es una actividad adicional de elicitación con participantes y no generó por sí misma grabaciones, consentimientos, encuestas ni resultados empíricos nuevos.
 
 | Categoría propuesta | Requisitos | Cantidad |
 |---|---|---|
 | Must Have | RF-01, RF-02, RF-05, RF-06, RF-09 | 5 |
-| Should Have | RF-03, RF-04, RF-07, RF-10, RF-11 | 5 |
-| Could Have | RF-08, RF-12 | 2 |
+| Should Have | RF-03, RF-04, RF-07, RF-10, RF-11, RF-13, RF-14, RF-15 | 8 |
+| Could Have | RF-08, RF-12, RF-16 | 3 |
 | Won't Have | Ninguno en el catálogo analizado | 0 |
 
-**Fundamento documental:** apartado «Priorización de requisitos» del archivo LaTeX de la Entrega 2, que contiene la valoración cualitativa de valor de negocio, riesgo de omisión y justificación para cada RF. La clasificación es un resultado del análisis documental, no una respuesta de los participantes. El 41,7 % corresponde a la cantidad de requisitos Must (5 de 12), no al esfuerzo de implementación.
+**Fundamento documental:** apartado «Priorización de requisitos» del archivo LaTeX de la Entrega 2, que contiene la valoración cualitativa de valor de negocio, riesgo de omisión y justificación para cada RF. La clasificación es un resultado del análisis documental, no una respuesta de los participantes. El 31,25 % corresponde a la cantidad de requisitos Must (5 de 16), no al esfuerzo de implementación.
 
 **Documento de análisis:** sección «Priorización de requisitos» del LaTeX TA-PFC-02. Las evidencias de origen de RF-09 a RF-12 son EV-02 y EV-03, correspondientes a PI-01.
+
+### 6.2. Cobertura por caso de uso
+
+| Caso | Objetivo | Requisitos | Hallazgos de PI-01 |
+|---|---|---|---|
+| CU-01 | Registrar un pago | RF-01 | H-05 |
+| CU-02 | Consultar el detalle de servicios | RF-14 | H-07 |
+| CU-03 | Registrar un aviso | RF-15 | H-08 |
+| CU-04 | Consultar obligaciones pendientes | RF-02 | H-13 |
+| CU-05 | Generar recordatorios de pago | RF-03 | H-06, H-12 |
+| CU-06 | Consultar el historial de pagos | RF-04 | H-12, H-13 |
+| CU-07 | Gestionar la disponibilidad | RF-05, RF-06, RF-07 | H-02 |
+| CU-08 | Programar una visita | RF-08 | H-03 |
+| CU-09 | Gestionar una solicitud de reparación | RF-09, RF-10, RF-12 | H-09, H-10 |
+| CU-10 | Consultar el historial de reparaciones | RF-11 | H-10 |
+| CU-11 | Registrar un gasto de servicios | RF-13 | H-07 |
+| CU-12 | Consultar avisos registrados | RF-16 | H-08 |
+
+Las fichas de CU-01, CU-02 y CU-03 están en el documento principal. El resto se representa en el [diagrama general](../figuras/Diagrama_Casos_de_Uso.pdf).
 
 ## 7. Historial de actualizaciones
 
@@ -142,6 +179,7 @@ La **priorización preliminar MoSCoW** se elaboró como análisis documental a p
 | 24/12/2026 | Vinculación de EV-05 y EV-06 con los requisitos, conflictos y ambigüedades correspondientes | Mayra Córdova |
 | 25/12/2026 | Ampliación de la matriz con RF-09 a RF-12, H-09 y H-10 y sus intervalos de entrevista | Erick Alvia |
 | 25/12/2026 | Registro de la clasificación MoSCoW preliminar y de sus límites de evidencia y validación | Erick Alvia |
+| 25/12/2026 | Propuesta de ampliación con RF-13 a RF-16, prioridades y vínculos RF–CU para revisión | Apartado de David Vaca |
 
 ---
 

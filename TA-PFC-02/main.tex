@@ -6,7 +6,18 @@
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[spanish,es-tabla]{babel}
+\IfFileExists{spanish.ldf}{\usepackage[spanish,es-tabla,es-noshorthands]{babel}}{
+  \usepackage{babel}
+  \babelprovide[main,import]{spanish}
+  \renewcommand{\tablename}{Tabla}
+}
+\usepackage{etoolbox}
+\usepackage{needspace}
+\usepackage{xurl}
+\setlength{\emergencystretch}{3em}
+\AtBeginEnvironment{longtable}{\footnotesize\singlespacing\setlength{\tabcolsep}{4pt}}
+\AtBeginEnvironment{tabularx}{\footnotesize\singlespacing}
+\AtBeginEnvironment{itemize}{\setlength{\itemsep}{1pt}}
 \usepackage{lmodern}
 \usepackage{geometry}
 \usepackage{graphicx}
@@ -18,7 +29,7 @@
 \usepackage{setspace}
 \usepackage{microtype}
 \usepackage{float}
-\usepackage[hidelinks]{hyperref}
+\usepackage[hidelinks,hypertexnames=false]{hyperref}
 
 % ==========================================
 % CONFIGURACIÓN GENERAL
@@ -61,13 +72,16 @@
 
 % Configuración de tablas y párrafos
 
-\renewcommand{\arraystretch}{1.35}
-\setlength{\parskip}{5pt}
+\renewcommand{\arraystretch}{1.17}
+\setlength{\parskip}{3pt}
 \setlength{\LTcapwidth}{\textwidth}
 \setlength{\LTpre}{6pt}
 \setlength{\LTpost}{6pt}
 
+\setlist{nosep,topsep=3pt}
+\setcounter{tocdepth}{2}
 \begin{document}
+\sloppy\setlength{\parindent}{0pt}
 
 % ==========================================
 % PORTADA
@@ -149,9 +163,10 @@ VACA ROMERO DAVID OCTAVIO
 Quevedo -- Ecuador -- 2026
 
 \end{titlepage}
+\hypersetup{pageanchor=true}
 
 \onehalfspacing
-\setlength{\parskip}{5pt}
+\setlength{\parskip}{3pt}
 
 % ==========================================
 % ÍNDICE
@@ -310,11 +325,11 @@ Organización del manifiesto de evidencias
 e incorporación de huellas SHA-256. &
 22/12/2026 \\ \hline
 
+AC-08 & Contexto y gestión & Propuesta de diagrama editable, roles, planificación hasta la semana 17, comunicación y riesgos. & 25/12/2026 \\ \hline
 \end{longtable}
 
 \noindent
-\textbf{Responsable de los apartados registrados:}
-Mayra Lucila Córdova Carreño.
+\textbf{Distribución.} AC-01 a AC-07 corresponden a Mayra Córdova. AC-08 es el borrador de integración para el apartado asignado a David Vaca.
 
 \subsection{Verificación de las actualizaciones}
 
@@ -322,11 +337,7 @@ Las actualizaciones se respaldan mediante los
 archivos incorporados al repositorio y el
 historial de cambios registrado en GitHub.
 
-La revisión de la primera entrega continuará
-con la integración de los aportes correspondientes
-al plan de elicitación, la identificación de
-partes interesadas, el diagrama de contexto y
-la planificación del proyecto.
+La versión de trabajo incorpora el plan de elicitación, los interesados, el diagrama de contexto y la planificación. La revisión conjunta sigue pendiente.
 
 Las actualizaciones descritas no constituyen
 correcciones derivadas de una evaluación docente,
@@ -336,7 +347,6 @@ realizados por el equipo.
 % ==========================================
 % FUNDAMENTACIÓN CONCEPTUAL
 % ==========================================
-
 
 % ==================================================
 % FUNDAMENTACIÓN CONCEPTUAL
@@ -861,7 +871,6 @@ real, conservando su respaldo y evitando presentar
 suposiciones como evidencia obtenida de los
 participantes.
 
-
 % ==========================================
 % ELICITACIÓN Y EVIDENCIAS
 % Responsable: Mayra
@@ -945,8 +954,7 @@ no a una nueva sesión de elicitación.
 
 El 22 de diciembre de 2026 se publicó el cuestionario
 CC-01 dirigido a arrendatarios actuales, anteriores
-y potenciales. La recolección se encuentra en curso;
-los resultados se incorporarán después del procesamiento.
+y potenciales. El corte del 24 de diciembre contiene cuatro respuestas y se considera preliminar.
 
 \subsection{Participantes}
 
@@ -1120,8 +1128,7 @@ disponibilidad de habitaciones. &
 05:39--06:13 \\ \hline
 
 H-03 &
-Dificultades para coordinar visitas de
-personas interesadas en arrendar habitaciones. &
+Cancelaciones de última hora y visitas simultáneas que la propietaria no alcanza a atender. &
 06:19--07:16 \\ \hline
 
 H-04 &
@@ -1130,8 +1137,7 @@ oportuno. &
 07:23--08:18 \\ \hline
 
 H-05 &
-Errores en el registro manual y seguimiento
-de pagos. &
+Omisiones al anotar transferencias y un pago asignado a otro arrendatario de nombre parecido. &
 08:34--09:31 \\ \hline
 
 H-06 &
@@ -1140,13 +1146,11 @@ recordatorios. &
 09:39--10:25 \\ \hline
 
 H-07 &
-Reclamos relacionados con la distribución
-de los costos de servicios básicos. &
+Reclamos por diferencias de consumo al repartir los costos entre arrendatarios. El criterio varía según el inmueble. &
 10:32--11:35 \\ \hline
 
 H-08 &
-Dispersión de mensajes y avisos en los
-canales de comunicación. &
+Los avisos generales se pierden en los grupos de cada casa. La propietaria trata asuntos individuales en privado. &
 11:43--12:27 \\ \hline
 
 H-09 &
@@ -1396,8 +1400,8 @@ encuentra en el manifiesto de evidencias del proyecto.
 \textcolor{white}{\textbf{Evidencia}} &
 \textcolor{white}{\textbf{Estado}} \\ \hline
 EV-04 & Instrumento del cuestionario CC-01. & Disponible \\ \hline
-EV-05 & Archivo de respuestas recopiladas. & En recolección \\ \hline
-EV-06 & Documento de análisis de resultados. & Pendiente \\ \hline
+EV-05 & Resultados del corte del 24 de diciembre. & Preliminar \\ \hline
+EV-06 & Análisis del corte de CC-01. & Preliminar \\ \hline
 \end{tabularx}
 \caption{Registro de evidencias del cuestionario CC-01.}
 \label{tab:evidencias-cc01}
@@ -1413,9 +1417,7 @@ necesidades adicionales expresadas por los participantes.
 Los resultados se contrastarán con los hallazgos de PI-01
 para identificar coincidencias, diferencias y posibles
 necesidades de refinamiento de los requisitos funcionales.
-Los resultados se encuentran pendientes hasta finalizar
-la aplicación del instrumento.
-
+El corte del 24 de diciembre reúne cuatro respuestas. Los resultados preliminares se analizan en la sección~\ref{subsec:contraste-cc01}.
 
 % ==========================================
 % REQUISITOS FUNCIONALES
@@ -1463,6 +1465,7 @@ definitiva de los requisitos.
 % RF-01
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-01 -- Registrar pagos de arriendo}
 
 \noindent
@@ -1492,7 +1495,7 @@ y comprobar que su valor, fecha, período y
 método de pago puedan consultarse posteriormente.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Must (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Mayra Córdova \\ \hline
@@ -1506,6 +1509,7 @@ Estado & Candidato pendiente de validación
 % RF-02
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-02 -- Consultar obligaciones pendientes}
 
 \noindent
@@ -1535,7 +1539,7 @@ pendiente y comprobar que se muestre el
 valor adeudado y su fecha de vencimiento.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Must (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Mayra Córdova \\ \hline
@@ -1549,6 +1553,7 @@ Estado & Candidato pendiente de validación
 % RF-03
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-03 -- Generar recordatorios de pago}
 
 \noindent
@@ -1579,7 +1584,7 @@ cuando una obligación pendiente cumpla la
 condición de aviso previamente configurada.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Should (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Mayra Córdova \\ \hline
@@ -1597,6 +1602,7 @@ definirse durante la validación del requisito.
 % RF-04
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-04 -- Consultar historial de pagos}
 
 \noindent
@@ -1628,7 +1634,7 @@ muestre sus fechas, valores y períodos
 correspondientes.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Should (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Mayra Córdova \\ \hline
@@ -1642,12 +1648,14 @@ Estado & Candidato pendiente de validación
 % REQUISITOS DE LOS DEMÁS INTEGRANTES
 % ==========================================
 
+\Needspace{19\baselineskip}
 \subsubsection{Módulo de inmuebles y arrendamientos}
 
 % ==========================================
 % RF-05
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-05 -- Registrar habitaciones}
 
 \noindent
@@ -1676,7 +1684,7 @@ y comprobar que pueda consultarse posteriormente
 con su estado de ocupación.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Must (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Anderson Naranjo \\ \hline
@@ -1696,6 +1704,7 @@ propietaria.
 % RF-06
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-06 -- Actualizar la disponibilidad de habitaciones}
 
 \noindent
@@ -1725,7 +1734,7 @@ a ocupada, y viceversa, y comprobar que el nuevo
 estado se refleje en las consultas posteriores.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Must (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Anderson Naranjo \\ \hline
@@ -1743,6 +1752,7 @@ durante la validación del requisito.
 % RF-07
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-07 -- Consultar habitaciones disponibles}
 
 \noindent
@@ -1772,7 +1782,7 @@ y comprobar que la consulta muestre únicamente
 aquellas cuyo estado sea disponible.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Should (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Anderson Naranjo \\ \hline
@@ -1786,6 +1796,7 @@ Estado & Candidato pendiente de validación
 % RF-08
 % ==========================================
 
+\Needspace{14\baselineskip}
 \paragraph{RF-08 -- Programar visitas de interesados}
 
 \noindent
@@ -1815,7 +1826,7 @@ consultarse posteriormente con su fecha, hora
 y habitación relacionada.
 \\ \hline
 
-Prioridad & Pendiente de clasificación MoSCoW
+Prioridad & Could (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}.
 \\ \hline
 
 Responsable & Anderson Naranjo \\ \hline
@@ -1849,6 +1860,7 @@ pendientes de validación con la propietaria:
 
 \noindent\textbf{Criterio de formulación:} los siguientes requisitos son propuestas del equipo derivadas de la entrevista PI-01. No representan funcionalidades aprobadas por la participante. Las reglas de clasificación, los estados detallados y las restricciones de archivos quedan sujetos a validación.
 
+\Needspace{14\baselineskip}
 \paragraph{RF-09 -- Registrar solicitudes de mantenimiento}
 \noindent
 \begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
@@ -1859,11 +1871,12 @@ Fuente & Entrevista PI-01 \\ \hline
 Hallazgo & H-09 \\ \hline
 Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
 Verificación & Registrar una solicitud y comprobar que se conserva asociada al inmueble o habitación correspondiente. \\ \hline
-Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Prioridad & Must (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}. \\ \hline
 Responsable de formulación & Erick Alvia \\ \hline
 Estado & Candidato pendiente de validación \\ \hline
 \end{tabularx}
 
+\Needspace{14\baselineskip}
 \paragraph{RF-10 -- Actualizar el seguimiento de mantenimiento}
 \noindent
 \begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
@@ -1874,11 +1887,12 @@ Fuente & Entrevista PI-01 \\ \hline
 Hallazgo & H-09, H-10 \\ \hline
 Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
 Verificación & Modificar el estado de atención de una solicitud existente y comprobar que la consulta presenta el estado actualizado. \\ \hline
-Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Prioridad & Should (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}. \\ \hline
 Responsable de formulación & Erick Alvia \\ \hline
 Estado & Candidato pendiente de validación \\ \hline
 \end{tabularx}
 
+\Needspace{14\baselineskip}
 \paragraph{RF-11 -- Consultar historial de mantenimiento}
 \noindent
 \begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
@@ -1889,11 +1903,12 @@ Fuente & Entrevista PI-01 \\ \hline
 Hallazgo & H-10 \\ \hline
 Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
 Verificación & Consultar el historial de una habitación con solicitudes registradas y verificar la visualización de sus fechas y estados. \\ \hline
-Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Prioridad & Should (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}. \\ \hline
 Responsable de formulación & Erick Alvia \\ \hline
 Estado & Candidato pendiente de validación \\ \hline
 \end{tabularx}
 
+\Needspace{14\baselineskip}
 \paragraph{RF-12 -- Adjuntar evidencias fotográficas de daños}
 \noindent
 \begin{tabularx}{\textwidth}{|>{\columncolor{fondo}\bfseries}p{3.5cm}|X|}
@@ -1904,19 +1919,65 @@ Fuente & Entrevista PI-01 \\ \hline
 Hallazgo & H-09 \\ \hline
 Referencia de origen & Transcripción PI-01, pasajes relativos a registro de daños, fotografías y reparaciones. \\ \hline
 Verificación & Adjuntar una imagen a una solicitud y comprobar que permanece asociada y puede consultarse posteriormente. \\ \hline
-Prioridad & Clasificación preliminar en la sección de priorización. \\ \hline
+Prioridad & Could (provisional). Véase la justificación en la tabla~\ref{tab:justificacion-prioridades}. \\ \hline
 Responsable de formulación & Erick Alvia \\ \hline
 Estado & Candidato pendiente de validación \\ \hline
 \end{tabularx}
 
 \noindent\textbf{Contraste con las otras entrevistas:} PI-02 confirma que el mantenimiento se comunica por el inquilino y que la propietaria registra avisos en el celular; AT-01 relata interrupciones anteriores de agua y luz y destaca la comunicación con el arrendador. Estos testimonios aportan contexto para RF-09 y RF-10, pero no prueban que se hayan solicitado las cuatro funcionalidades específicas.\par\medskip\noindent\textbf{Aspectos pendientes de validación:} definición de los estados permitidos para la atención de solicitudes, datos mínimos para identificar una reparación, formatos y límites de archivos adjuntos, usuarios autorizados para su consulta y criterios de conservación de imágenes.
 
-
+\clearpage
 \subsubsection{Módulo de comunicación y servicios}
 
-% David Vaca:
-% Incorporar los requisitos RF-13 a RF-16.
+% Inicio de RF-13 a RF-16
+PI-01 describe reclamos por servicios y avisos que se pierden en los grupos de cada casa. Se proponen los siguientes registros y consultas para validación. Los importes de prueba son ficticios. Las líneas de EV-03 incluyen las líneas en blanco del original.
+\Needspace{19\baselineskip}
+\paragraph{RF-13 -- Registrar un gasto de servicios}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Identificador & RF-13 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria registrar el inmueble, el servicio, el período y el gasto total. Podrá anotar el criterio aplicado, el monto incluido en el arriendo y las cuotas por arrendatario cuando los conozca. Si el reparto aún no se ha definido, podrá guardar el gasto como pendiente de reparto sin generar deudas. \\ \hline
+Fuente & PI-01, H-07. Transcripción EV-03, líneas 49--53. \\ \hline
+Verificación & Guardar un gasto de agua de USD 40 sin cuotas. Al abrirlo, comprobar el inmueble, el período, el total y el estado pendiente de reparto. Verificar que no se crearon obligaciones individuales. \\ \hline
+Prioridad & Should provisional. Centraliza el importe que origina un reclamo. Mientras se valida el reparto se puede conservar la factura y el detalle por separado. Aplazarlo mantiene dispersos los respaldos. \\ \hline
+Por validar & Precisar quién autoriza las cuotas y cómo distinguir un gasto cubierto por el arriendo de uno pendiente de reparto. \\ \hline
+Responsable & David Vaca. Requisito candidato pendiente de validación. \\ \hline
+\end{tabularx}
+\Needspace{15\baselineskip}
+\paragraph{RF-14 -- Consultar el detalle de servicios}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Identificador & RF-14 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria consultar los gastos por inmueble, servicio y período. Mostrará el total y, cuando consten, el criterio, el monto incluido y las cuotas por arrendatario. Si el reparto está pendiente, lo indicará sin estimar importes. \\ \hline
+Fuente & PI-01, H-07. Transcripción EV-03, líneas 49--53. \\ \hline
+Verificación & Consultar un gasto de USD 40 con USD 10 incluidos en el arriendo y dos cuotas de USD 15 anotadas manualmente. Verificar cada dato. Repetir con otro mes sin reparto y comprobar que no se copian las cuotas. \\ \hline
+Prioridad & Should provisional. Permite explicar de dónde sale cada importe. Si se posterga, habrá que reconstruir el detalle manualmente durante un reclamo. Depende de RF-13. \\ \hline
+Por validar & Acordar quién puede ver el detalle y cómo señalar diferencias entre el gasto total y la suma de los importes consignados. \\ \hline
+Responsable & David Vaca. Requisito candidato pendiente de validación. \\ \hline
+\end{tabularx}
+\clearpage
+\paragraph{RF-15 -- Registrar un aviso}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Identificador & RF-15 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria guardar un aviso con fecha, asunto y contenido. Un aviso general tendrá como destino un inmueble y uno individual, un arrendatario. El registro será interno y no enviará mensajes. \\ \hline
+Fuente & PI-01, H-08. Transcripción EV-03, líneas 55--59 y 77. \\ \hline
+Verificación & Guardar un aviso general de corte de agua y otro individual para un arrendatario del mismo inmueble. Comprobar la fecha, el contenido y el destino de cada uno. Rechazar un aviso sin texto. \\ \hline
+Prioridad & Should provisional. Reúne en un solo lugar los avisos que hoy se dispersan. Aplazarlo dificulta reconstruir lo comunicado, aunque todavía se pueden usar los canales habituales. \\ \hline
+Por validar & Precisar los permisos sobre los avisos individuales y el tiempo de conservación de cada tipo de aviso. \\ \hline
+Responsable & David Vaca. Requisito candidato pendiente de validación. \\ \hline
+\end{tabularx}
+\Needspace{19\baselineskip}
+\paragraph{RF-16 -- Consultar avisos registrados}
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+Identificador & RF-16 \\ \hline
+Descripción & El sistema deberá permitir a la propietaria filtrar los avisos por tipo, destino y fechas. Mostrará la fecha, el asunto y el texto de cada coincidencia o indicará que no hay resultados. La consulta general excluirá los avisos individuales. \\ \hline
+Fuente & PI-01, H-08. Transcripción EV-03, líneas 55--59 y 77. \\ \hline
+Verificación & Con ambos tipos de aviso en la misma fecha, buscar los generales del inmueble. Verificar que el individual solo aparece al consultar a su destinatario. Probar otro período sin avisos. \\ \hline
+Prioridad & Could provisional. La búsqueda agiliza la recuperación de mensajes. Se puede aplazar el filtrado si se conserva el registro de cada aviso. El riesgo inicial es dedicar más tiempo a localizarlo. \\ \hline
+Por validar & Acordar si se podrán consultar avisos individuales después de finalizar el arriendo y durante cuánto tiempo. \\ \hline
+Responsable & David Vaca. Requisito candidato pendiente de validación. \\ \hline
+\end{tabularx}
+% Fin de RF-13 a RF-16
 
+\clearpage
 \subsection{Trazabilidad entre evidencias y requisitos}
 
 La trazabilidad permite relacionar cada
@@ -2000,33 +2061,33 @@ RF-09 &
 Registrar solicitudes de mantenimiento &
 PI-01 &
 H-09 &
-Sin marca temporal verificada en la transcripción disponible \\ \hline
+12:35--13:36 \\ \hline
 
 RF-10 &
 Actualizar el seguimiento de mantenimiento &
 PI-01 &
 H-09, H-10 &
-Sin marca temporal verificada en la transcripción disponible \\ \hline
+12:35--13:36 y 13:42--14:52 \\ \hline
 
 RF-11 &
 Consultar historial de mantenimiento &
 PI-01 &
 H-10 &
-Sin marca temporal verificada en la transcripción disponible \\ \hline
+13:42--14:52 \\ \hline
 
 RF-12 &
 Adjuntar evidencias fotográficas de daños &
 PI-01 &
 H-09 &
-Sin marca temporal verificada en la transcripción disponible \\ \hline
+12:35--13:36 \\ \hline
 
+RF-13 & Registrar un gasto de servicios & PI-01 & H-07 & 10:32--11:35 \\ \hline
+RF-14 & Consultar el detalle de servicios & PI-01 & H-07 & 10:32--11:35 \\ \hline
+RF-15 & Registrar un aviso & PI-01 & H-08 & 11:43--12:27 \\ \hline
+RF-16 & Consultar avisos registrados & PI-01 & H-08 & 11:43--12:27 \\ \hline
 \end{longtable}
 
-La matriz de trazabilidad deberá ampliarse
-con los requisitos funcionales formulados
-por los demás integrantes del equipo y
-las evidencias obtenidas durante las
-actividades complementarias.
+Los intervalos provienen de la tabla de hallazgos del equipo. EV-03 permite localizar los pasajes por línea y carece de marcas de tiempo. La comprobación de los tiempos con la grabación EV-02 sigue pendiente.
 
 % ==========================================
 % ANÁLISIS DE REQUISITOS
@@ -2036,27 +2097,7 @@ actividades complementarias.
 
 \subsection{Identificación de conflictos}
 
-Se revisaron los requisitos funcionales candidatos
-RF-01 a RF-12, los hallazgos de la entrevista PI-01
-y las restricciones definidas en la entrega 1. Los
-requisitos RF-13 a RF-16 aún no están disponibles y
-quedan pendientes de evaluación. Los
-resultados se clasifican en cuatro categorías:
-conflictos entre partes interesadas, conflictos entre
-requisitos, ambigüedades y tensiones entre requisitos
-y restricciones.
-
-Se identificó un conflicto reportado entre partes
-interesadas (CP-01). Entre los requisitos formulados
-hasta el momento no se identificaron conflictos
-confirmados, es decir, requisitos cuyo cumplimiento
-simultáneo resulte incompatible. Se identificaron,
-además, dos ambigüedades y una tensión que podrían
-originar conflictos si no se precisan durante la
-validación. La revisión de RF-09 a RF-12 no reveló
-incompatibilidades con los demás requisitos; sus
-indefiniciones se registran como aclaraciones en el
-análisis de completitud.
+La revisión de RF-01 a RF-16 distingue un desacuerdo sobre los cobros (CP-01) y un problema de capacidad al programar visitas (CP-02). El segundo se analiza como posible conflicto operativo. Ninguno demuestra por sí mismo que dos requisitos del catálogo sean incompatibles. También se identificaron dos ambigüedades y una tensión relacionada con la privacidad.
 
 \begin{longtable}{|p{1.5cm}|p{3.6cm}|p{5.2cm}|p{3.4cm}|}
 
@@ -2080,12 +2121,12 @@ análisis de completitud.
 \endhead
 
 CP-01 &
-H-07 &
+H-07, RF-13 y RF-14 &
 Conflicto reportado entre partes interesadas
 sobre la distribución de los costos de servicios
 básicos. &
 Pendiente de validación \\ \hline
-
+CP-02 & H-03, RF-08 y CU-08 & Coincidencia de visitas que requieren la atención de la misma propietaria. & Propuesta por validar \\ \hline
 AM-01 &
 RF-06, RF-07 y H-03 &
 Ambigüedad sobre las reservas y la disponibilidad
@@ -2107,15 +2148,7 @@ Pendiente de validación \\ \hline
 \end{longtable}
 
 \noindent
-\textbf{Nota técnica:} con las evidencias disponibles
-solo se ha identificado un conflicto sustentado. Los
-resultados preliminares del cuestionario CC-01 se
-contrastan con CP-01, AM-02 y TE-01 en la
-sección~\ref{subsec:contraste-cc01}; no originan
-conflictos nuevos. El análisis deberá ampliarse cuando
-se disponga de resultados adicionales de CC-01 y de los
-requisitos RF-13 a RF-16, así como de los demás
-requisitos pendientes de incorporación.
+\textbf{Alcance del análisis.} La sección~\ref{subsec:contraste-cc01} recoge los resultados preliminares de CC-01 relacionados con CP-01, AM-02 y TE-01. Las alternativas propuestas requieren validación con las personas afectadas.
 
 % ==========================================
 % CP-01
@@ -2137,37 +2170,29 @@ interesadas. \\ \hline
 Elementos involucrados &
 Hallazgo H-07; pregunta P-07 del cuestionario
 CC-01 y hallazgo complementario HC-06; requisitos
-RF-13 a RF-16, pendientes de formulación. \\ \hline
+RF-13 y RF-14. \\ \hline
 
 Evidencia de origen & Entrevista PI-01,
 hallazgo H-07. \\ \hline
 
-Hechos documentados &
-H-07 registra reclamos relacionados con la
-distribución de los costos de servicios básicos.
-El hallazgo no precisa quién realizó los reclamos,
-su frecuencia ni los criterios de distribución
-aplicados o preferidos. La pregunta P-07 de CC-01
-indaga preferencias sobre el cálculo de los
-servicios básicos; su resultado preliminar se
-registra como HC-06 y se contrasta en la
-sección~\ref{subsec:contraste-cc01}. \\ \hline
+Hechos documentados & Según PI-01 (EV-03, líneas 49--53), el reparto varía por inmueble. A veces se divide el gasto entre arrendatarios y otras se incluye una cantidad fija en el arriendo. En una casa se reparte el excedente de agua y luz sobre un límite. La propietaria indica que carece de una fórmula exacta y de medidores individuales. \\ \hline
 
-Descripción &
-La existencia de reclamos indica una discrepancia
-sobre la forma de distribuir los costos de los
-servicios básicos entre las partes involucradas
-en el arrendamiento. Las posiciones de cada parte
-no se encuentran documentadas. \\ \hline
+Descripción & La propietaria relata reclamos cuando el uso de aire acondicionado o el tiempo en la casa hacen que algunos inquilinos perciban que pagan consumo ajeno. Se conoce su relato de los reclamos. Falta contrastarlo con los inquilinos afectados. \\ \hline
 
 Impacto para el sistema &
 Si el sistema incorporara un único criterio de
 distribución sin validarlo, el conflicto podría
 trasladarse a la solución y originar nuevos
-reclamos. La definición de RF-13 a RF-16 deberá
-considerar este conflicto. \\ \hline
+reclamos. RF-13 y RF-14 separan el registro del gasto de la decisión de reparto. \\ \hline
 
 \end{tabularx}
+
+\Needspace{11\baselineskip}
+\subsubsection{CP-02 -- Coincidencia de visitas y capacidad de atención}
+
+\textbf{Evidencia.} En EV-03, líneas 31--35 (H-03), la propietaria explica que en ocasiones llegan varios interesados al mismo tiempo y no puede atenderlos a todos. También describe cancelaciones de última hora.
+
+\textbf{Efecto sobre RF-08 y CU-08.} Dos visitas individuales a habitaciones distintas pueden requerir a la misma persona a la misma hora. Revisar solo la habitación dejaría pasar esa coincidencia. Se desconoce si las llegadas simultáneas se debieron a citas duplicadas, retrasos o visitas sin cita. La regla de agenda es una propuesta pendiente de validación.
 
 % ==========================================
 % AM-01
@@ -2195,12 +2220,7 @@ Evidencia de origen & Entrevista PI-01, hallazgos
 H-02 y H-03. \\ \hline
 
 Hechos documentados &
-RF-06 y RF-07 consideran los estados disponible y
-ocupada, y RF-06 deja pendiente la definición de
-otros estados. H-03 registra dificultades para
-coordinar visitas de personas interesadas. Los
-hallazgos registrados no documentan un procedimiento
-de reserva. \\ \hline
+RF-06 y RF-07 distinguen habitaciones disponibles y ocupadas. Algunos interesados piden reservar solo con una foto (EV-03, línea 35). La entrevista no establece cuándo se acepta una reserva ni si cambia la disponibilidad. \\ \hline
 
 Situación analizada &
 No está definido si una habitación puede quedar
@@ -2219,6 +2239,7 @@ la dificultad registrada en H-02. \\ \hline
 % AM-02
 % ==========================================
 
+\Needspace{21\baselineskip}
 \subsubsection{AM-02 -- Recordatorios y fechas de pago}
 
 \noindent
@@ -2244,11 +2265,7 @@ Hechos documentados &
 RF-03 establece que los recordatorios considerarán
 las fechas de vencimiento de las obligaciones y deja
 pendiente el momento, el destinatario y el canal de
-los avisos. H-06 registra retrasos en los pagos y la
-necesidad de recordatorios. La pregunta P-06 de
-CC-01 indaga preferencias sobre retrasos y prórrogas;
-su resultado preliminar se registra como HC-05 y se
-contrasta en la sección~\ref{subsec:contraste-cc01}.
+los avisos. La propietaria menciona que, ante un retraso, puede acordar una fecha en conversación con el arrendatario (EV-03, líneas 45--49). No se precisa si cambia el vencimiento contractual. La sección~\ref{subsec:contraste-cc01} resume las preferencias recogidas en P-06.
 \\ \hline
 
 Situación analizada &
@@ -2268,6 +2285,7 @@ disminuir la confiabilidad de los avisos. \\ \hline
 % TE-01
 % ==========================================
 
+\Needspace{21\baselineskip}
 \subsubsection{TE-01 -- Información personal y privacidad}
 
 \noindent
@@ -2328,6 +2346,7 @@ formulados por los demás integrantes.
 % RESOLUCIÓN CP-01
 % ==========================================
 
+\Needspace{12\baselineskip}
 \subsubsection{Resolución de CP-01}
 
 \begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
@@ -2375,26 +2394,23 @@ podría mantener la discrepancia. \\ \hline
 
 \end{longtable}
 
-\noindent
-\textbf{Propuesta del equipo:} no seleccionar ninguna
-de las alternativas ni establecer un método de
-distribución hasta contar con la validación
-correspondiente. Se sugiere que los requisitos RF-13
-a RF-16 no fijen un criterio único mientras dicha
-validación esté pendiente.
+\noindent\textbf{Propuesta para revisión.} Conservar el total, el criterio aplicado en ese inmueble y los importes anotados por la propietaria, incluido el monto cubierto por el arriendo cuando corresponda. Así se puede explicar el cobro sin imponer una fórmula ni inferir consumos individuales. Si falta el detalle, RF-14 deberá indicarlo.
 
-\noindent
-\textbf{Estado de validación:} pendiente de la
-validación con la propietaria y de la coordinación
-con el responsable de RF-13 a RF-16. El resultado
-preliminar de la pregunta P-07 (HC-06) se contrasta
-en la sección~\ref{subsec:contraste-cc01} y no
-constituye una resolución.
+\noindent\textbf{Validación pendiente.} Revisar con la propietaria y los arrendatarios un ejemplo de gasto incluido y otro con excedente. Confirmar qué parte corresponde a cada persona y quién puede consultar el detalle. HC-06 recoge preferencias sobre el contrato y deja abierto CP-01.
+
+\subsubsection{Propuesta de resolución de CP-02}
+
+Permitir todas las citas deja a la propietaria la revisión manual de coincidencias. Bloquear toda coincidencia impediría organizar una visita conjunta si se admitiera esa modalidad. Una tercera opción es advertir antes de guardar y permitir reprogramar o confirmar una visita conjunta autorizada.
+
+\noindent\textbf{Prueba propuesta.} Agendar dos visitas individuales a habitaciones distintas para la misma propietaria, el mismo día y a la misma hora. Al registrar la segunda, comprobar que aparece la advertencia y que cambiar la hora conserva la primera cita y el estado de ambas habitaciones.
+
+\noindent\textbf{Validación pendiente.} Acordar con la propietaria y el responsable de RF-08 si se admiten visitas conjuntas, cuánto dura una visita y cómo detectar solapamientos parciales. Hasta entonces, la advertencia se mantiene como alternativa.
 
 % ==========================================
 % RESOLUCIÓN AM-01
 % ==========================================
 
+\Needspace{12\baselineskip}
 \subsubsection{Resolución de AM-01}
 
 \begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
@@ -2456,6 +2472,7 @@ de las alternativas adoptar.
 % RESOLUCIÓN AM-02
 % ==========================================
 
+\Needspace{12\baselineskip}
 \subsubsection{Resolución de AM-02}
 
 \begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
@@ -2523,6 +2540,7 @@ confirma por sí mismo la existencia de prórrogas.
 % RESOLUCIÓN TE-01
 % ==========================================
 
+\Needspace{12\baselineskip}
 \subsubsection{Resolución de TE-01}
 
 \begin{longtable}{|p{1.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
@@ -2731,7 +2749,7 @@ corresponde a la priorización.
 \subsection{Dependencias entre requisitos}
 
 Se analizaron las relaciones entre los requisitos
-RF-01 a RF-12. Se registran únicamente las
+RF-01 a RF-16. Se registran únicamente las
 dependencias que se desprenden de la redacción de
 los requisitos, y se consideran dos tipos:
 
@@ -2749,7 +2767,7 @@ los requisitos, y se consideran dos tipos:
 {\small
 \begin{longtable}{|p{1.1cm}|p{1.9cm}|p{2.0cm}|p{3.3cm}|p{2.9cm}|p{2.1cm}|}
 
-\caption{Dependencias entre los requisitos RF-01 a RF-12.}
+\caption{Dependencias entre los requisitos RF-01 a RF-16.}
 \label{tab:dependencias}\\
 
 \hline
@@ -2846,6 +2864,8 @@ cuyo registro corresponde a RF-09. &
 RF-09 debe implementarse antes que RF-12. &
 Identificada \\ \hline
 
+DP-09 & RF-14 depende de RF-13 & Datos & La consulta recupera el gasto y el detalle consignado. & Probar gastos con y sin cuotas. & Propuesta \\ \hline
+DP-10 & RF-16 depende de RF-15 & Datos & El filtro utiliza la fecha y el destino del aviso. & Probar el registro antes de la consulta. & Propuesta \\ \hline
 \end{longtable}
 }
 
@@ -2863,7 +2883,7 @@ requisitos. Por otra parte, se observa lo siguiente:
     RF-01 registra pagos realizados, no obligaciones,
     por lo que no constituye la fuente de esa
     información. Ninguno de los requisitos RF-01 a
-    RF-12 especifica el registro de obligaciones de
+    RF-16 especifica el registro de obligaciones de
     pago.
 
     \item \textbf{Regla de negocio pendiente:} no está
@@ -2910,6 +2930,7 @@ requisitos. Por otra parte, se observa lo siguiente:
     registran como dependencias mientras no se
     confirmen.
 
+\item RF-13 y RF-15 requieren identificar el inmueble. Las cuotas individuales y los avisos privados también requieren identificar al arrendatario. El catálogo aún debe precisar el origen de esos registros. Anotar un gasto no genera una obligación de pago.
 \end{itemize}
 
 \subsection{Análisis de completitud}
@@ -2926,7 +2947,7 @@ propietaria.
 {\small
 \begin{longtable}{|p{1.2cm}|p{4.6cm}|p{5.0cm}|p{2.4cm}|}
 
-\caption{Completitud de los requisitos RF-01 a RF-12.}
+\caption{Completitud de los requisitos RF-01 a RF-16.}
 \label{tab:completitud}\\
 
 \hline
@@ -3048,6 +3069,10 @@ señalados como pendientes en el módulo; protección
 de los datos que puedan contener (RE-04). &
 Requiere aclaración \\ \hline
 
+RF-13 & Inmueble, servicio, período, total y detalle opcional. & Identificar al arrendatario y distinguir un importe cubierto de un reparto pendiente. & Requiere aclaración \\ \hline
+RF-14 & Consulta del total y las cuotas consignadas. & Definir permisos y tratamiento de diferencias entre importes. & Requiere aclaración \\ \hline
+RF-15 & Fecha, asunto, contenido, tipo y destino. & Precisar acceso y conservación de avisos individuales. & Requiere aclaración \\ \hline
+RF-16 & Filtro por tipo, destino y fechas. & Definir acceso al historial al finalizar el arriendo. & Requiere aclaración \\ \hline
 \end{longtable}
 }
 
@@ -3065,7 +3090,7 @@ de este análisis.
 \subsubsection{Cobertura de los hallazgos}
 
 La siguiente tabla contrasta los hallazgos de PI-01
-con los requisitos RF-01 a RF-12. Se incluyen también
+con los requisitos RF-01 a RF-16. Se incluyen también
 los hallazgos HC-07 y HC-08 del cuestionario CC-01,
 pertinentes para el módulo de mantenimiento, con las
 limitaciones indicadas en la
@@ -3080,7 +3105,7 @@ basta para considerar cubierto un hallazgo.
 {\small
 \begin{longtable}{|p{1.7cm}|p{2.2cm}|p{2.3cm}|p{6.9cm}|}
 
-\caption{Cobertura de los hallazgos de PI-01 y de HC-07 y HC-08 por RF-01 a RF-12.}
+\caption{Cobertura de los hallazgos de PI-01 y de HC-07 y HC-08 por RF-01 a RF-16.}
 \label{tab:cobertura-hallazgos}\\
 
 \hline
@@ -3111,32 +3136,20 @@ consultar la disponibilidad de las habitaciones. \\ \hline
 H-03 & RF-08 & Parcialmente cubierto &
 RF-08 permite programar visitas, pero la advertencia
 de horarios coincidentes y los estados de la visita
-son propuestas pendientes de validación. La gestión
-de reservas no forma parte de H-03 (AM-01). \\ \hline
+son propuestas pendientes de validación (CP-02). Pedir una reserva no implica su aceptación (AM-01). \\ \hline
 
 H-04 & -- & Sin cobertura &
-Ningún requisito atiende el seguimiento del
-vencimiento de los contratos, ni corresponde, por su
-denominación, a los módulos pendientes. \\ \hline
+Ningún requisito atiende el seguimiento del vencimiento de los contratos. \\ \hline
 
 H-05 & RF-01, RF-04 & Parcialmente cubierto &
-Los requisitos permiten registrar y consultar los
-pagos, pero no especifican cómo se reducirán los
-errores de registro que menciona el hallazgo. \\ \hline
+CU-01 propone revisar la ficha antes de confirmar. Falta acordar cómo distinguir arrendatarios con nombres similares. \\ \hline
 
 H-06 & RF-03 & Cubierto &
 RF-03 atiende la necesidad de recordatorios, con la
 ambigüedad AM-02 pendiente de resolver. \\ \hline
 
-H-07 & -- & Sin cobertura &
-Por su denominación, correspondería al módulo de
-comunicación y servicios (RF-13 a RF-16), aún no
-incorporado; relacionado con CP-01. \\ \hline
-
-H-08 & -- & Sin cobertura &
-Por su denominación, correspondería al módulo de
-comunicación y servicios (RF-13 a RF-16), aún no
-incorporado. \\ \hline
+H-07 & RF-13, RF-14 & Parcialmente cubierto & Se puede consultar el origen del importe. Resolver la discrepancia del reparto exige validar CP-01. \\ \hline
+H-08 & RF-15, RF-16 & Parcialmente cubierto & El archivo permite recuperar avisos. No se ha acordado importar mensajes de otros canales o confirmar su lectura. \\ \hline
 
 H-09 & RF-09, RF-10, RF-12 & Cubierto &
 RF-09 permite registrar el daño con su descripción y
@@ -3189,15 +3202,7 @@ arrendatarios. \\ \hline
 \end{longtable}
 }
 
-En síntesis, se encuentran cubiertos H-02, H-06 y
-H-09; parcialmente cubiertos, H-03, H-05, H-10, H-12
-y H-13; y sin cobertura, H-01, H-04, H-07, H-08, H-11
-y H-14. H-07 y H-08 podrían atenderse con RF-13 a
-RF-16, pendientes de evaluación. De CC-01, HC-07 y
-HC-08 se encuentran parcialmente cubiertos; la
-incorporación de los arrendatarios como usuarios del
-módulo de mantenimiento es una cuestión pendiente de
-validación, no un requisito aprobado.
+De los catorce hallazgos de PI-01, tres tienen cobertura completa (H-02, H-06 y H-09), siete parcial (H-03, H-05, H-07, H-08, H-10, H-12 y H-13) y cuatro quedan sin cobertura (H-01, H-04, H-11 y H-14). HC-07 y HC-08 de CC-01 tienen cobertura parcial. El acceso directo de arrendatarios al módulo de mantenimiento requiere validación.
 
 \subsection{Verificación de la calidad de los requisitos}
 
@@ -3225,7 +3230,7 @@ relacionados:
 {\small
 \begin{longtable}{|p{2.6cm}|p{2.5cm}|p{4.3cm}|p{3.8cm}|}
 
-\caption{Evaluación de la calidad de los requisitos RF-01 a RF-12.}
+\caption{Evaluación de la calidad de los requisitos RF-01 a RF-16.}
 \label{tab:calidad}\\
 
 \hline
@@ -3265,7 +3270,7 @@ validación. \\ \hline
 
 Completitud &
 Parcial &
-Once de los doce requisitos requieren
+Quince de los dieciséis requisitos requieren
 aclaración, principalmente porque no se
 especifica el registro de arrendatarios,
 inmuebles y obligaciones de pago, ni los
@@ -3306,20 +3311,7 @@ de atención y los resultados esperados. \\ \hline
 
 Trazabilidad &
 Cumple con observaciones &
-Cada requisito se vincula con hallazgos de PI-01
-en la matriz. Para RF-01 a RF-08 coincide con
-\texttt{MATRIZ\_\allowbreak TRAZABILIDAD.md}; los
-intervalos provienen de la tabla de hallazgos y no
-fueron contrastados con la grabación durante este
-análisis. RF-09 a RF-12 figuran sin marca temporal
-verificada, aunque H-09 y H-10 tienen intervalo en
-la tabla de hallazgos, y aún no constan en la
-sección 2 de ese archivo. No existe aún trazabilidad
-hacia los casos de uso. &
-Verificar los intervalos con la grabación (EV-02),
-incorporar RF-09 a RF-12 a la matriz detallada y
-completar la trazabilidad cuando se incorporen
-los casos de uso. \\ \hline
+Cada requisito enlaza con un hallazgo de PI-01 y un caso de uso. Los intervalos proceden de los registros del proyecto. & Contrastar los intervalos con EV-02 y revisar la matriz después de cada cambio. \\ \hline
 
 Corrección &
 Pendiente de confirmación &
@@ -3339,13 +3331,7 @@ propietaria. \\ \hline
 
 En síntesis, RF-06 se considera suficientemente
 especificado para su condición de candidato, mientras
-que los otros once requisitos requieren aclaraciones
-antes de su validación. Las mejoras indicadas
-constituyen recomendaciones del análisis y no
-modifican los requisitos formulados. El análisis
-presentado comprende los requisitos RF-01 a RF-12;
-RF-13 a RF-16 quedan pendientes de evaluación hasta
-que se incorporen al catálogo.
+que los otros quince requieren aclaraciones. En RF-13 y RF-14 se debe comprobar el tratamiento de importes incompletos. En RF-15 y RF-16 falta acordar los permisos y el período de conservación de los avisos individuales.
 
 % ==========================================
 % PRIORIZACIÓN
@@ -3356,11 +3342,11 @@ que se incorporen al catálogo.
 
 \subsection{Criterios de priorización}
 
-La priorización se realiza sobre los requisitos funcionales candidatos RF-01 a RF-12 que figuran en la versión actual del catálogo. Se emplea el método MoSCoW, descrito por el Agile Business Consortium, que distingue funcionalidades indispensables (Must Have), importantes pero aplazables (Should Have), convenientes (Could Have) y no contempladas en la entrega evaluada (Won't Have) \cite{moscow}. Se recomienda limitar el esfuerzo reservado a los Must Have a aproximadamente el 60\% del esfuerzo del incremento, pero esa comprobación requiere estimaciones de esfuerzo que todavía no se han levantado.
+La priorización se realiza sobre los requisitos funcionales candidatos RF-01 a RF-16 que figuran en la versión actual del catálogo. Se emplea el método MoSCoW, descrito por el Agile Business Consortium, que distingue funcionalidades indispensables (Must Have), importantes pero aplazables (Should Have), convenientes (Could Have) y no contempladas en la entrega evaluada (Won't Have) \cite{moscow}. Se recomienda limitar el esfuerzo reservado a los Must Have a aproximadamente el 60\% del esfuerzo del incremento, pero esa comprobación requiere estimaciones de esfuerzo que todavía no se han levantado.
 
 Para el análisis se emplean dos criterios \emph{cualitativos propuestos para revisión del equipo}, no puntuaciones atribuidas a las personas entrevistadas: \textbf{valor de negocio}, entendido como la contribución del requisito a la organización administrativa y a los objetivos documentados; y \textbf{riesgo de omisión}, entendido como el posible perjuicio de aplazar la capacidad dentro del alcance analizado. Cada criterio se valora como alto, medio o bajo, con justificación basada en las entrevistas y en las dependencias de los requisitos. Las estimaciones de esfuerzo y las prioridades definitivas están pendientes de aprobación.
 
-Los requisitos RF-13 a RF-16 aparecen reservados en la plantilla, pero todavía no están formulados. Por tanto, no se los considera requisitos candidatos evaluables y no se les asigna una prioridad ficticia. La clasificación se actualizará cuando el catálogo esté completo.
+Se conserva la propuesta inicial para RF-01 a RF-12 y se añade una propuesta para RF-13 a RF-16 sujeta a revisión del responsable de priorización y del equipo.
 
 \subsection{Clasificación MoSCoW}
 
@@ -3383,6 +3369,10 @@ RF-09 & Registrar solicitudes de mantenimiento & Must & Alto & Alto \\ \hline
 RF-10 & Actualizar seguimiento de mantenimiento & Should & Alto & Medio \\ \hline
 RF-11 & Consultar historial de mantenimiento & Should & Medio & Medio \\ \hline
 RF-12 & Adjuntar evidencias fotográficas & Could & Medio & Bajo \\ \hline
+RF-13 & Registrar un gasto de servicios & Should & Alto & Medio \\ \hline
+RF-14 & Consultar el detalle de servicios & Should & Alto & Medio \\ \hline
+RF-15 & Registrar un aviso & Should & Medio & Medio \\ \hline
+RF-16 & Consultar avisos registrados & Could & Medio & Bajo \\ \hline
 \end{longtable}
 
 \noindent\textbf{Estado:} evaluación preliminar propuesta para revisión del equipo, basada en evidencias documentales; no validada todavía con las partes interesadas. La etiqueta \emph{Must} expresa una propuesta de mínimo funcional, no una aceptación formal.
@@ -3408,11 +3398,16 @@ RF-09 & Must & PI-01 describió reportes de daños que no siempre registra y que
 RF-10 & Should & Actualizar el estado mejora el seguimiento de daños, pero inicialmente puede existir un registro básico de solicitudes antes de formalizar su ciclo de atención (H-09 y H-10). \\ \hline
 RF-11 & Should & La ausencia de historial de reparaciones conduce a dificultades para verificar trabajos previos; es útil, aunque puede implementarse después del registro de solicitudes (H-10). \\ \hline
 RF-12 & Could & PI-01 señaló fotografías de daños dispersas en mensajería; asociarlas a solicitudes ayudaría a conservar evidencia, pero exige precisar protección y almacenamiento (H-09). \\ \hline
+RF-13 & Should & Centraliza el importe que origina un reclamo. Mientras se valida el reparto se puede conservar la factura y el detalle por separado. Aplazarlo mantiene dispersos los respaldos. \\ \hline
+RF-14 & Should & Permite explicar de dónde sale cada importe. Si se posterga, habrá que reconstruir el detalle manualmente durante un reclamo. Depende de RF-13. \\ \hline
+RF-15 & Should & Reúne en un solo lugar los avisos que hoy se dispersan. Aplazarlo dificulta reconstruir lo comunicado, aunque todavía se pueden usar los canales habituales. \\ \hline
+RF-16 & Could & La búsqueda agiliza la recuperación de mensajes. Se puede aplazar el filtrado si se conserva el registro de cada aviso. El riesgo inicial es dedicar más tiempo a localizarlo. \\ \hline
 \end{longtable}
 
+\Needspace{15\baselineskip}
 \subsection{Resultados de la priorización}
 
-En la versión examinada se clasificaron \textbf{12 requisitos disponibles}: cinco Must, cinco Should y dos Could. No se asignaron requisitos a Won't, porque los candidatos analizados forman parte del alcance funcional actualmente propuesto; ello no impide que una validación posterior reclasifique o descarte alguno.
+El catálogo contiene \textbf{16 requisitos candidatos}. La categoría Won't queda vacía en esta propuesta. La distribución refleja el número de requisitos y no estima el esfuerzo de implementación.
 
 \begin{table}[H]
 \centering
@@ -3420,16 +3415,16 @@ En la versión examinada se clasificaron \textbf{12 requisitos disponibles}: cin
 \hline
 \rowcolor{petroleo}\textcolor{white}{\textbf{Categoría}} & \textcolor{white}{\textbf{Cantidad}} & \textcolor{white}{\textbf{Identificadores}} \\ \hline
 Must & 5 & RF-01, RF-02, RF-05, RF-06 y RF-09 \\ \hline
-Should & 5 & RF-03, RF-04, RF-07, RF-10 y RF-11 \\ \hline
-Could & 2 & RF-08 y RF-12 \\ \hline
+Should & 8 & RF-03, RF-04, RF-07, RF-10, RF-11, RF-13, RF-14 y RF-15 \\ \hline
+Could & 3 & RF-08, RF-12 y RF-16 \\ \hline
+
 Won't & 0 & Ninguno en el catálogo actualmente formulado \\ \hline
 \end{tabularx}
 \caption{Resumen numérico de la clasificación preliminar.}
 \label{tab:resumen-moscow}
 \end{table}
 
-\noindent\textbf{Límite de interpretación:} cinco de doce requisitos equivalen al 41,7\% del \emph{número} de requisitos, pero esto no equivale al porcentaje de \emph{esfuerzo}. No existen estimaciones de esfuerzo suficientes para comprobar la orientación de MoSCoW de mantener los Must en no más del 60\% del esfuerzo del incremento \cite{moscow}. Tampoco se dispone de la especificación de RF-13 a RF-16, de los resultados procesados de CC-01 ni de aprobación formal de las personas entrevistadas. Por ello, el resultado es una priorización \emph{propuesta y revisable}, no una decisión definitivamente validada.
-
+Los cinco Must equivalen al 31,25\% del catálogo. Sin estimaciones de esfuerzo, esta proporción no permite evaluar el límite orientativo de esfuerzo sugerido por MoSCoW \cite{moscow}. La clasificación no consta como validada por los participantes.
 
 % ==========================================
 % CASOS DE USO
@@ -3439,78 +3434,114 @@ Won't & 0 & Ninguno en el catálogo actualmente formulado \\ \hline
 \clearpage
 \section{Modelado de casos de uso}
 \subsection{Identificación de actores}
-La \textbf{propietaria} es el actor operativo identificado en el catálogo. Registra pagos, habitaciones, solicitudes, gastos y avisos. El arrendatario, la persona interesada en una visita y el técnico aportan información a través de ella. Por ejemplo, que un inquilino avise de una fuga no prueba que tenga una cuenta. Incorporar el autoservicio exigiría validar permisos y modificar los requisitos correspondientes.
+La \textbf{propietaria} es el actor que opera el sistema en este modelo. El arrendatario, el interesado en una visita y el técnico intervienen en el proceso de arriendo. El catálogo actual no les asigna acceso directo a FabroArriendos. Los pasos de las fichas son propuestas de diseño y sus ejemplos utilizan datos ficticios.
 
 \subsection{Diagrama general de casos de uso}
 \begin{center}
 \includegraphics[width=0.88\linewidth]{figuras/Diagrama_Casos_de_Uso.pdf}
-\par\small\textbf{Figura 1.} Asociación de la propietaria con doce objetivos de uso. El rectángulo delimita FabroArriendos. Notación UML \cite{uml251}.
+\par\small\refstepcounter{figure}\label{fig:casos-uso}\textbf{Figura \thefigure.} Asociación de la propietaria con doce objetivos de uso. El rectángulo delimita FabroArriendos. Notación UML \cite{uml251}.
 \end{center}
 
 \clearpage
 \begingroup
-\small\singlespacing
-\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.46}
 \subsection{CU-01 -- Registrar un pago}
-\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.65cm}|>{\raggedright\arraybackslash}X|}\hline
 Actor principal & Propietaria. \\ \hline
-Trazabilidad & RF-01. PI-01, H-05. \\ \hline
+Trazabilidad & RF-01. PI-01, H-05. EV-03, líneas 41--45. \\ \hline
 Objetivo & Dejar constancia de un pago recibido por un período de arriendo. \\ \hline
 Precondiciones & La propietaria tiene acceso al inmueble y puede identificar al arrendatario. El pago ya se efectuó por un medio externo. \\ \hline
 Inicio & La propietaria recibe la confirmación de un pago. \\ \hline
-Flujo principal & \textbf{1.} La propietaria elige al arrendatario e inicia el registro.\par \textbf{2.} El sistema muestra la ficha seleccionada y solicita importe, fecha, período y método.\par \textbf{3.} La propietaria ingresa los datos y revisa el resumen.\par \textbf{4.} La propietaria confirma. El sistema guarda el pago vinculado al arrendatario y muestra los datos registrados. \\ \hline
-Alternativas & 3a. Si falta el período, el sistema lo señala y conserva los otros campos. La propietaria completa el dato y vuelve al paso 3. Si cancela antes de confirmar, no se añade ningún pago. \\ \hline
+Flujo principal & \textbf{1.} La propietaria selecciona al arrendatario.\par \textbf{2.} El sistema muestra la ficha, el inmueble y la habitación para comprobar la selección.\par \textbf{3.} La propietaria ingresa el valor, la fecha, el período y el método de pago, y revisa el resumen.\par \textbf{4.} Al confirmar, el sistema guarda el pago en la ficha elegida y muestra los datos registrados. \\ \hline
+Alternativas & 2a. Si seleccionó a otra persona de nombre similar, vuelve al paso 1 antes de guardar.\par 3a. Si falta el período, el sistema conserva los demás datos y solicita corregirlo. Si la propietaria cancela antes de confirmar, no se registra el pago. \\ \hline
 Postcondiciones & Queda registrado un pago recuperable en el historial de RF-04. La actualización automática de obligaciones sigue pendiente de definición. \\ \hline
-Comprobación & Registrar un pago ficticio de USD 90. Corregir el período y confirmar una vez. Comprobar que hay un solo registro y que conserva el valor, la fecha, el período y el método de pago. \\ \hline
+Comprobación & Con dos fichas de nombres parecidos, corregir la selección y completar el período. Confirmar una vez un pago ficticio de USD 90. Verificar el valor, la fecha, el período y el método en un único registro de la ficha correcta. \\ \hline
 \end{tabularx}
+
+\textbf{Riesgo observado.} La propietaria tuvo que revisar comprobantes uno por uno para corregir un pago anotado a nombre de otro estudiante. La revisión de la ficha antes de guardar busca detectar el error cuando aún se puede cambiar la selección.
+
+\textbf{Pregunta de validación.} Si dos arrendatarios tienen nombres parecidos, ¿qué dato permite distinguirlos sin exponer información personal innecesaria? Hay que confirmar si el inmueble y la habitación bastan cuando cambia la ocupación.
+
 \clearpage
 \subsection{CU-02 -- Consultar el detalle de servicios}
-\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.65cm}|>{\raggedright\arraybackslash}X|}\hline
 Actor principal & Propietaria. \\ \hline
-Trazabilidad & RF-14 y datos de RF-13 (propuestos). Hallazgo H-07 de PI-01, pendiente de contraste con la transcripción. \\ \hline
+Trazabilidad & RF-14 utiliza los datos de RF-13. PI-01, H-07. EV-03, líneas 49--53. \\ \hline
 Objetivo & Explicar qué importes constan en el registro de servicios de un período. \\ \hline
-Precondiciones & La propietaria tiene permiso para consultar el inmueble. El inmueble está registrado. La búsqueda puede devolver cero o más gastos. \\ \hline
+Precondiciones & La propietaria tiene permiso para consultar el inmueble registrado. La búsqueda puede devolver cero o más gastos. \\ \hline
 Inicio & Se necesita aclarar una cuota de servicios. \\ \hline
-Flujo principal & \textbf{1.} La propietaria elige el inmueble, el servicio y el período.\par \textbf{2.} El sistema busca gastos que cumplan esos criterios.\par \textbf{3.} La propietaria selecciona el registro que desea revisar.\par \textbf{4.} El sistema muestra el total, el criterio consignado y las cuotas registradas por habitación. \\ \hline
+Flujo principal & \textbf{1.} La propietaria elige el inmueble, el servicio y el período.\par \textbf{2.} El sistema busca los gastos correspondientes.\par \textbf{3.} La propietaria selecciona un registro.\par \textbf{4.} El sistema presenta el total y, si constan, el criterio aplicado, el monto incluido en el arriendo y las cuotas por arrendatario. \\ \hline
 Alternativas & 2a. Sin coincidencias, se informa del resultado y se vuelve al paso 1. 4a. Si solo consta el total, se muestra el importe y la indicación de reparto pendiente. La consulta termina sin estimar cuotas. \\ \hline
 Postcondiciones & La consulta deja intactos el gasto, los pagos y las obligaciones. La pantalla distingue un reparto pendiente de una cuota con valor cero. \\ \hline
-Comprobación & Comparar dos períodos de prueba, uno con detalle y otro sin él. Verificar que ningún importe se copia entre períodos. \\ \hline
+Comprobación & Comparar un mes con USD 40 de gasto, USD 10 incluidos y dos cuotas de USD 15 con otro mes sin reparto. Comprobar que no se copian cuotas. Consultar también un período sin gastos. \\ \hline
 \end{tabularx}
+
+\textbf{Interpretación del resultado.} En el ejemplo, los USD 10 incluidos y las dos cuotas de USD 15 proceden del registro. Consultar un total de USD 40 sin esos datos no permite deducir las mismas cuotas para otro inmueble o período.
+
+\textbf{Pregunta de validación.} Si el gasto ya está cubierto por el arriendo, ¿qué constancia permite identificarlo como cubierto y diferenciarlo de un reparto pendiente? La decisión afecta a RF-13, RF-14 y CP-01.
+
 \clearpage
 \subsection{CU-03 -- Registrar un aviso}
-\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.25cm}|>{\raggedright\arraybackslash}X|}\hline
+\begin{tabularx}{\linewidth}{|>{\columncolor{fondo}\bfseries\raggedright\arraybackslash}p{3.65cm}|>{\raggedright\arraybackslash}X|}\hline
 Actor principal & Propietaria. \\ \hline
-Trazabilidad & RF-15 (propuesto). Hallazgo H-08 de PI-01, pendiente de contraste con la transcripción. \\ \hline
-Objetivo & Conservar un aviso asociado al inmueble o habitación correspondiente. \\ \hline
+Trazabilidad & RF-15. PI-01, H-08. EV-03, líneas 55--59 y 77. \\ \hline
+Objetivo & Conservar un aviso general del inmueble o un aviso individual para un arrendatario. \\ \hline
 Precondiciones & La propietaria tiene acceso y el destino figura en el registro administrativo. \\ \hline
 Inicio & La propietaria necesita dejar constancia de un aviso. \\ \hline
-Flujo principal & \textbf{1.} La propietaria abre un nuevo aviso y selecciona el destino.\par \textbf{2.} El sistema muestra el destino elegido y solicita la fecha, el asunto y el contenido.\par \textbf{3.} La propietaria ingresa los datos, revisa el aviso y confirma.\par \textbf{4.} El sistema guarda el texto con su fecha y destino y muestra el registro. \\ \hline
+Flujo principal & \textbf{1.} La propietaria elige el tipo de aviso y selecciona el inmueble o al arrendatario, según corresponda.\par \textbf{2.} El sistema muestra el destino y solicita la fecha, el asunto y el texto.\par \textbf{3.} La propietaria ingresa los datos, revisa el destino y confirma.\par \textbf{4.} El sistema guarda el aviso y muestra su contenido, tipo y destino. \\ \hline
 Alternativas & 3a. Si el contenido está vacío, el sistema indica qué falta y conserva el borrador en pantalla. La propietaria puede corregirlo y repetir el paso 3 o cancelar sin crear un registro. \\ \hline
 Postcondiciones & El aviso queda disponible para RF-16. El registro no acredita envío ni lectura por un destinatario. \\ \hline
-Comprobación & Crear un aviso de prueba para una habitación y comprobar que su contenido se recupera sin aparecer como enviado. \\ \hline
+Comprobación & Registrar un aviso general de corte de agua y uno individual en la misma fecha. Verificar con RF-16 que la consulta general excluye el individual y que ninguno figura como enviado. \\ \hline
 \end{tabularx}
-\par\medskip
-\noindent\textbf{Uso de inteligencia artificial.} Se utilizó ChatGPT para preparar los borradores de estas tres fichas y probar su formato en LaTeX. Las comprobaciones descritas son pruebas propuestas para el sistema.
-\par
-\endgroup
+
+\textbf{Alcance del registro.} Un aviso general puede referirse a un corte de agua en toda la casa. Un acuerdo de horario con un solo arrendatario requiere un registro individual. Archivar ambos permite consultarlos por separado sin publicar el asunto privado en la lista general.
+
+\textbf{Pregunta de validación.} ¿Qué avisos necesita conservar la propietaria cuando termina el arriendo y durante cuánto tiempo? La respuesta determinará las condiciones de consulta de RF-16.
 
 
+\par\endgroup
+\clearpage
 \subsection{Trazabilidad entre requisitos y casos de uso}
+Cada requisito figura una vez bajo su objetivo principal de la figura~\ref{fig:casos-uso}. La consulta de servicios usa información que se registra en CU-11. De forma análoga, CU-12 recupera los avisos creados en CU-03. Estas dependencias de datos no obligan a repetir el registro en cada consulta.
+\begin{center}
+\begin{tabularx}{\linewidth}{|l|X|p{3.9cm}|p{2.7cm}|}\hline
+\rowcolor{fondo}\textbf{Caso}&\textbf{Objetivo}&\textbf{Requisitos}&\textbf{PI-01}\\\hline
+CU-01 & Registrar un pago & RF-01 & H-05 \\ \hline
+CU-02 & Consultar el detalle de servicios & RF-14 & H-07 \\ \hline
+CU-03 & Registrar un aviso & RF-15 & H-08 \\ \hline
+CU-04 & Consultar obligaciones pendientes & RF-02 & H-13 \\ \hline
+CU-05 & Generar recordatorios de pago & RF-03 & H-06, H-12 \\ \hline
+CU-06 & Consultar el historial de pagos & RF-04 & H-12, H-13 \\ \hline
+CU-07 & Gestionar la disponibilidad & RF-05, RF-06, RF-07 & H-02 \\ \hline
+CU-08 & Programar una visita & RF-08 & H-03 \\ \hline
+CU-09 & Gestionar una solicitud de reparación & RF-09, RF-10, RF-12 & H-09, H-10 \\ \hline
+CU-10 & Consultar el historial de reparaciones & RF-11 & H-10 \\ \hline
+CU-11 & Registrar un gasto de servicios & RF-13 & H-07 \\ \hline
+CU-12 & Consultar avisos registrados & RF-16 & H-08 \\ \hline
+\end{tabularx}
+\end{center}
+CU-07 comprende registrar la habitación, actualizar su estado y consultar disponibilidad. CU-09 agrupa el reporte, el seguimiento y las fotografías opcionales de la solicitud. Para CU-05 falta acordar el destinatario del recordatorio, el momento y el canal (AM-02). El vínculo con la propietaria representa su interés en el seguimiento del cobro.
 
-% ==========================================
-% RESULTADOS
-% ==========================================
-
+\Needspace{13\baselineskip}
 \section{Resultados obtenidos}
+El catálogo reúne 16 requisitos candidatos y doce casos de uso. Las tres fichas detalladas recorren el registro de un pago, la consulta de servicios y el archivo de un aviso. Se propusieron cinco requisitos Must, ocho Should y tres Could. Las cuatro respuestas de CC-01 aportan indicios para revisar estas decisiones, con el alcance limitado descrito en el análisis.
+
+El contraste con PI-01 permitió distinguir el gasto total del importe asignado a cada arrendatario y separar los avisos generales de los individuales. El desacuerdo sobre los servicios (CP-01) sigue abierto. La coincidencia de visitas (CP-02) se documenta como posible conflicto operativo. Las dos ambigüedades y la tensión de privacidad también requieren validación.
 
 \section{Conclusiones}
+El registro de un pago, por sí solo, no permite saber cuánto se debía ni cuándo vencía la obligación. Para usar los recordatorios será necesario aclarar de dónde se obtendrán las deudas y qué sucede al recibir un abono. Del mismo modo, conservar un aviso no demuestra que el inquilino lo haya recibido. Conviene validar ambos recorridos con ejemplos concretos antes de incorporar automatizaciones.
 
-\clearpage
+La siguiente revisión debe aclarar cómo se justifica cada cuota de servicios y quién tiene permiso para consultar el detalle. Si se solicita acceso directo para el arrendatario, habrá que revisar el alcance, el diagrama y los datos que puede ver cada persona.
+
+\subsection*{Declaración de uso de inteligencia artificial}
+Se utilizó ChatGPT para contrastar la transcripción EV-03 con los hallazgos, preparar borradores de RF-13 a RF-16, del diagrama, de las fichas y de las matrices, proponer ajustes al análisis, la priorización, los resultados y las conclusiones, y comprobar la compilación en LaTeX. El equipo debe revisar las propuestas. Las pruebas funcionales descritas son ejemplos previstos para un sistema futuro.
+
+\Needspace{10\baselineskip}
 \renewcommand{\refname}{Referencias}
 \phantomsection
 \addcontentsline{toc}{section}{Referencias}
 
-\bibliographystyle{IEEEtran}
+\bibliographystyle{ieeetr}
 \bibliography{referencias}
 
 \end{document}

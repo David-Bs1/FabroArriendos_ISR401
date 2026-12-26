@@ -207,6 +207,8 @@ Paquetes principales:
 - microtype
 - float
 - hyperref
+- etoolbox, needspace y xurl
+- Estilo numérico IEEE de BibTeX `ieeetr.bst`
 
 ### Compilación local
 
@@ -222,7 +224,7 @@ Acceder al directorio de la actividad:
 cd FabroArriendos_ISR401/TA-PFC-02
 ```
 
-Una vez integrada la bibliografía, ejecutar:
+Ejecutar los comandos siguientes en orden.
 
 ```bash
 pdflatex main.tex
@@ -233,9 +235,7 @@ pdflatex main.tex
 
 El resultado final será el archivo `main.pdf`.
 
-Durante la fase inicial, mientras no se haya integrado
-la bibliografía, se podrá compilar únicamente con
-pdfLaTeX.
+Conservar la figura `figuras/Diagrama_Casos_de_Uso.pdf` junto a su fuente `figuras/Diagrama_Casos_de_Uso.drawio`. Al cambiar el modelo, exportar el PDF de nuevo y comprobar las asociaciones de la sección de trazabilidad.
 
 ### Compilación en Overleaf
 
