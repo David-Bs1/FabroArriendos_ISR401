@@ -1059,8 +1059,11 @@ básicos y mantenimiento. AT-01 aporta la perspectiva del
 arrendatario sobre búsqueda de alojamiento, condiciones,
 comprobantes de pago y comunicación. Las evidencias
 asociadas son EV-07, EV-08 y EV-12 para PI-02 y EV-09,
-EV-10 y EV-13 para AT-01; su cotejo definitivo corresponde
-a los archivos originales bajo custodia restringida.
+EV-10 y EV-13 para AT-01. El 26 de diciembre de 2026
+se cotejaron sus huellas SHA-256 con las de los archivos
+descargados de Google Drive. Los valores coincidieron
+con el manifiesto; esta comprobación de integridad
+no equivale a una nueva revisión del contenido.
 
 \subsubsection{Procesamiento de la información}
 
@@ -1115,6 +1118,7 @@ AE-07 & Exportación y análisis del corte preliminar de CC-01 (EV-05 y EV-06). 
 AE-08 & Incorporación al manifiesto de las fuentes complementarias PI-02 y AT-01. & 25/12/2026 \\ \hline
 AE-09 & Registro y análisis del corte final de CC-01 (EV-14 y EV-15); actualización de la matriz de trazabilidad. & 26/12/2026 \\ \hline
 AE-10 & Validación por chat de las resoluciones de CP-01 y CP-02 con la propietaria de PI-01; confirmación comunicada por Mayra Córdova al equipo y registrada en VA-01 (EV-16). & 26/12/2026 \\ \hline
+AE-11 & Cotejo de las huellas SHA-256 de 14 evidencias descargadas de Google Drive y comprobación del nombre y la huella de EV-10. & 26/12/2026 \\ \hline
 
 \end{longtable}
 
@@ -1268,11 +1272,20 @@ los permisos de los archivos individuales antes de entregar.
 \end{center}
 
 Los instrumentos y resultados agregados se conservan
-en \texttt{evidencias/}. El manifiesto distingue las
-huellas obtenidas de las declaradas por el equipo y
-pendientes de cotejo. Los códigos CI-01, PI-01 y TR-01
-del registro inicial corresponden a EV-01, EV-02 y EV-03.
-La versión en PDF EV-11 tiene su propia huella.
+en \texttt{evidencias/}. El 26 de diciembre de 2026
+se calcularon, mediante Windows PowerShell 5.1, las
+huellas SHA-256 de los archivos descargados de Google
+Drive, incluidas sus subcarpetas. Las huellas de EV-01 a
+EV-05 y EV-07 a EV-15 coincidieron con el manifiesto:
+14 de las 16 evidencias registradas. Queda pendiente
+el cotejo independiente de EV-06 y EV-16, conservadas
+en el repositorio. La grabación AT-01 coincide en nombre
+(\texttt{Entrevista\_Audio\_AT-01.mp4}) y huella con EV-10;
+esto no sustituye la revisión de su contenido.
+
+Los códigos CI-01, PI-01 y TR-01 del registro inicial
+corresponden a EV-01, EV-02 y EV-03. La versión en PDF
+EV-11 tiene su propia huella.
 
 El detalle de la asociación entre hallazgos, evidencias y
 requisitos se encuentra en \texttt{evidencias/MATRIZ\_TRAZABILIDAD.md}.
@@ -2131,7 +2144,8 @@ Los intervalos provienen de la tabla de hallazgos del equipo. EV-03 permite loca
 \rowcolor{petroleo}\textcolor{white}{\textbf{Fuente}} & \textcolor{white}{\textbf{Evidencias}} & \textcolor{white}{\textbf{Relación con el catálogo}} \\ \hline
 PI-02 & EV-08, EV-12 & Contexto de RF-09 y RF-10; mantenimiento, servicios y contratos. \\ \hline
 AT-01 & EV-10, EV-13 & Contexto de búsqueda de alojamiento, pagos y servicios; sin intervalos específicos cotejados. \\ \hline
-CC-01 & EV-14, EV-15 & RF-02, RF-03, RF-07, RF-09 y RF-10; contexto para RF-13 y RF-14. \\ \hline
+CC-01 & EV-05, EV-06, EV-14, EV-15 & RF-02, RF-03, RF-07, RF-09 y RF-10; contexto para RF-13 y RF-14. \\ \hline
+VA-01 & EV-16 & Respaldo de la resolución de CP-01 (RF-13 y RF-14) y CP-02 (RF-08). \\ \hline
 \end{tabularx}
 \caption{Fuentes complementarias de elicitación.}
 \end{table}
@@ -3732,7 +3746,7 @@ CU-07 comprende registrar la habitación, actualizar su estado y consultar dispo
 
 \Needspace{13\baselineskip}
 \section{Resultados obtenidos}
-El catálogo reúne 16 requisitos candidatos y doce casos de uso. Las tres fichas detalladas recorren el registro de un pago, la consulta de servicios y el archivo de un aviso. Se propusieron cinco requisitos Must, ocho Should y tres Could. Las cinco respuestas de CC-01 aportan indicios para revisar estas decisiones, con el alcance limitado descrito en el análisis. Las fuentes PI-02 y AT-01 complementan el contexto de PI-01. El manifiesto registra dieciséis evidencias con sus respectivas huellas declaradas o calculadas; el cotejo de los originales pendientes no se da por concluido.
+El catálogo reúne 16 requisitos candidatos y doce casos de uso. Las tres fichas detalladas recorren el registro de un pago, la consulta de servicios y el archivo de un aviso. Se propusieron cinco requisitos Must, ocho Should y tres Could. Las cinco respuestas de CC-01 aportan indicios para revisar estas decisiones, con el alcance limitado descrito en el análisis. Las fuentes PI-02 y AT-01 complementan el contexto de PI-01. El manifiesto registra dieciséis evidencias. El cotejo SHA-256 de los archivos descargados de Google Drive confirmó la coincidencia de catorce de ellas con las huellas registradas. Queda pendiente el cotejo independiente de EV-06 y EV-16.
 
 El contraste con PI-01 permitió distinguir el gasto total del importe asignado a cada arrendatario y separar los avisos generales de los individuales. El desacuerdo sobre los servicios (CP-01) y la coincidencia de visitas (CP-02) se resolvieron por acuerdo del equipo, con la conformidad de la propietaria de PI-01 confirmada por chat el 26/12/2026 (VA-01). Las dos ambigüedades y la tensión de privacidad siguen pendientes de validación.
 
